@@ -1,0 +1,2204 @@
+model,year,price,transmission,mileage,fuelType,tax,mpg,engineSize,brand
+ 5 Series,2014,11200,Automatic,67068,Diesel,125,57.6,2,bmw
+ 6 Series,2018,27000,Automatic,14827,Petrol,145,42.8,2,bmw
+ 5 Series,2016,16000,Automatic,62794,Diesel,160,51.4,3,bmw
+ 1 Series,2017,12750,Automatic,26676,Diesel,145,72.4,1.5,bmw
+ 7 Series,2014,14500,Automatic,39554,Diesel,160,50.4,3,bmw
+ 5 Series,2016,14900,Automatic,35309,Diesel,125,60.1,2,bmw
+ 5 Series,2017,16000,Automatic,38538,Diesel,125,60.1,2,bmw
+ 2 Series,2018,16250,Manual,10401,Petrol,145,52.3,1.5,bmw
+ 4 Series,2017,14250,Manual,42668,Diesel,30,62.8,2,bmw
+ 5 Series,2016,14250,Automatic,36099,Diesel,20,68.9,2,bmw
+ X3,2017,15500,Manual,74907,Diesel,145,52.3,2,bmw
+ 1 Series,2017,11800,Manual,29840,Diesel,20,68.9,2,bmw
+ X3,2016,15500,Automatic,77823,Diesel,125,54.3,2,bmw
+ 2 Series,2015,10500,Manual,31469,Diesel,20,68.9,2,bmw
+ X3,2017,22000,Automatic,19057,Diesel,145,54.3,2,bmw
+ 3 Series,2017,16500,Manual,16570,Diesel,125,58.9,2,bmw
+ 3 Series,2017,14250,Automatic,55594,Other,135,148.7,2,bmw
+ 3 Series,2017,16000,Automatic,45456,Diesel,30,64.2,2,bmw
+ 1 Series,2017,15500,Automatic,22812,Diesel,20,68.9,1.5,bmw
+ 4 Series,2014,14000,Automatic,47348,Diesel,125,60.1,2,bmw
+ 1 Series,2015,9700,Automatic,75124,Diesel,20,70.6,2,bmw
+ 3 Series,2015,12600,Automatic,78957,Diesel,30,62.8,2,bmw
+ 3 Series,2016,15100,Automatic,29213,Diesel,30,64.2,2,bmw
+ 1 Series,2016,9400,Manual,44498,Diesel,0,83.1,1.5,bmw
+ 1 Series,2016,14300,Automatic,22461,Diesel,20,67.3,2,bmw
+ 1 Series,2016,11200,Manual,23005,Petrol,125,53.3,1.5,bmw
+ 3 Series,2019,17800,Automatic,22310,Diesel,145,64.2,2,bmw
+ 3 Series,2016,14400,Automatic,51994,Diesel,30,62.8,2,bmw
+ X5,2016,19750,Automatic,96213,Diesel,165,52.3,2,bmw
+ X3,2015,17400,Automatic,50316,Diesel,200,47.9,3,bmw
+ 4 Series,2017,16800,Automatic,44011,Diesel,150,65.7,2,bmw
+ X4,2017,23000,Automatic,34960,Diesel,150,54.3,2,bmw
+ i3,2016,17100,Automatic,25269,Other,0,470.8,0.6,bmw
+ 1 Series,2017,20500,Automatic,24029,Petrol,145,39.8,3,bmw
+ 1 Series,2017,11900,Manual,22920,Petrol,145,53.3,1.5,bmw
+ 2 Series,2017,13000,Automatic,61818,Other,0,141.2,1.5,bmw
+ 3 Series,2015,11500,Manual,59634,Diesel,125,61.4,2,bmw
+ 1 Series,2016,13500,Manual,29226,Diesel,30,62.8,2,bmw
+ X1,2017,18900,Automatic,33514,Diesel,145,60.1,2,bmw
+ 1 Series,2018,14600,Automatic,6522,Petrol,145,37.2,1.5,bmw
+ 3 Series,2016,15800,Manual,11231,Petrol,145,47.9,2,bmw
+ 1 Series,2016,11400,Manual,21591,Petrol,125,53.3,1.5,bmw
+ X3,2013,12000,Automatic,79972,Diesel,200,47.1,3,bmw
+ 1 Series,2018,17500,Automatic,14037,Petrol,145,54.3,1.5,bmw
+ 5 Series,2017,23500,Automatic,25034,Diesel,200,47.9,3,bmw
+ X1,2016,16700,Automatic,44478,Diesel,125,60.1,2,bmw
+ X3,2017,18000,Automatic,74852,Diesel,150,47.1,3,bmw
+ 4 Series,2016,15500,Automatic,45856,Diesel,30,65.7,2,bmw
+ 1 Series,2016,9200,Manual,48858,Diesel,0,83.1,1.5,bmw
+ 1 Series,2017,11200,Manual,40399,Diesel,145,68.9,2,bmw
+ 1 Series,2016,13200,Manual,17393,Diesel,30,65.7,2,bmw
+ 5 Series,2014,11000,Automatic,84816,Diesel,30,62.8,2,bmw
+ 3 Series,2017,18500,Automatic,27139,Diesel,160,51.4,3,bmw
+ 1 Series,2017,12750,Automatic,91563,Diesel,125,60.1,2,bmw
+ 3 Series,2014,14000,Manual,32139,Petrol,205,43.5,2,bmw
+ X1,2017,14000,Automatic,54120,Diesel,30,65.7,2,bmw
+ X1,2017,14000,Manual,20925,Diesel,150,68.9,2,bmw
+ 3 Series,2016,12750,Manual,30521,Diesel,20,68.9,2,bmw
+ X1,2018,18000,Manual,16066,Petrol,150,51.4,1.5,bmw
+ 1 Series,2015,11100,Manual,11524,Diesel,0,83.1,1.5,bmw
+ 1 Series,2017,12700,Manual,21809,Petrol,145,53.3,1.5,bmw
+ 1 Series,2017,14500,Automatic,27245,Diesel,145,68.9,2,bmw
+ 3 Series,2013,12750,Automatic,35736,Diesel,125,58.9,2,bmw
+ X1,2017,14100,Automatic,55782,Diesel,145,65.7,2,bmw
+ 1 Series,2016,10800,Manual,26404,Petrol,125,53.3,1.5,bmw
+ 1 Series,2016,13000,Manual,26631,Petrol,125,52.3,1.5,bmw
+ 1 Series,2016,12500,Manual,24111,Petrol,145,47.1,1.6,bmw
+ 3 Series,2017,13600,Manual,22763,Petrol,145,48.7,2,bmw
+ 3 Series,2016,12700,Manual,17385,Diesel,20,72.4,2,bmw
+ 5 Series,2016,15600,Automatic,35474,Diesel,125,60.1,2,bmw
+ 4 Series,2016,15250,Manual,16584,Diesel,30,62.8,2,bmw
+ 1 Series,2018,11700,Manual,30273,Diesel,145,53.3,1.5,bmw
+ 2 Series,2017,10900,Manual,62021,Diesel,145,65.7,2,bmw
+ 5 Series,2016,14400,Automatic,51552,Diesel,30,62.8,2,bmw
+ 1 Series,2016,11100,Manual,29508,Petrol,125,53.3,1.5,bmw
+ 1 Series,2017,11100,Manual,30865,Diesel,145,72.4,1.5,bmw
+ 5 Series,2014,12400,Automatic,46356,Diesel,30,62.8,2,bmw
+ 1 Series,2016,12800,Manual,18343,Diesel,20,70.6,1.5,bmw
+ 5 Series,2014,15000,Automatic,13858,Diesel,125,57.6,2,bmw
+ 2 Series,2017,12750,Manual,33752,Petrol,125,52.3,1.5,bmw
+ X3,2016,21750,Automatic,19083,Diesel,150,54.3,2,bmw
+ 2 Series,2017,13900,Automatic,46281,Petrol,125,51.4,1.5,bmw
+ X1,2017,14000,Automatic,54183,Diesel,150,65.7,2,bmw
+ X1,2017,15200,Automatic,36701,Diesel,30,65.7,2,bmw
+ 3 Series,2017,13500,Automatic,48082,Petrol,150,51.4,2,bmw
+ X1,2016,12150,Manual,77482,Diesel,20,68.9,2,bmw
+ 2 Series,2017,16000,Automatic,32389,Other,0,141.2,1.5,bmw
+ 5 Series,2016,14000,Automatic,39235,Diesel,30,62.8,2,bmw
+ 3 Series,2018,19490,Automatic,30703,Diesel,145,57.6,2,bmw
+ 1 Series,2015,15499,Semi-Auto,20000,Diesel,125,60.1,2,bmw
+ 2 Series,2017,13000,Semi-Auto,34971,Diesel,150,72.4,1.5,bmw
+ 1 Series,2014,10600,Semi-Auto,44900,Diesel,30,64.2,2,bmw
+ X3,2017,23000,Semi-Auto,16945,Diesel,150,54.3,2,bmw
+ M4,2016,29998,Semi-Auto,34209,Petrol,300,34,3,bmw
+ 1 Series,2017,12498,Manual,14138,Diesel,20,72.4,1.5,bmw
+ 1 Series,2015,7948,Manual,74375,Diesel,30,65.7,2,bmw
+ X1,2017,17800,Automatic,31238,Diesel,145,55.4,2,bmw
+ 3 Series,2015,13100,Manual,37204,Diesel,30,64.2,2,bmw
+ 1 Series,2017,11400,Manual,26265,Diesel,0,83.1,1.5,bmw
+ 3 Series,2016,14800,Automatic,38838,Diesel,125,57.6,2,bmw
+ X3,2016,15900,Automatic,59692,Diesel,145,54.3,2,bmw
+ 3 Series,2016,16300,Automatic,34623,Diesel,125,57.6,2,bmw
+ 3 Series,2017,14800,Manual,29968,Diesel,30,64.2,2,bmw
+ 3 Series,2017,19700,Automatic,27748,Diesel,200,49.6,3,bmw
+ 3 Series,2015,14450,Automatic,47288,Diesel,30,62.8,2,bmw
+ 5 Series,2016,13500,Automatic,64117,Diesel,30,65.7,2,bmw
+ 5 Series,2015,10900,Automatic,79563,Diesel,125,60.1,2,bmw
+ 3 Series,2016,12200,Manual,34842,Diesel,30,67.3,2,bmw
+ 2 Series,2016,10600,Manual,24313,Diesel,0,74.3,1.5,bmw
+ 2 Series,2015,9100,Manual,40789,Diesel,0,74.3,1.5,bmw
+ 3 Series,2017,12600,Automatic,66743,Diesel,30,67.3,2,bmw
+ 5 Series,2016,13600,Automatic,65612,Diesel,30,62.8,2,bmw
+ 1 Series,2016,11700,Manual,21390,Diesel,20,72.4,1.5,bmw
+ 3 Series,2017,12450,Automatic,72065,Diesel,20,70.6,2,bmw
+ 5 Series,2016,13500,Automatic,62444,Diesel,125,60.1,2,bmw
+ X3,2013,12750,Automatic,71558,Diesel,160,50.4,2,bmw
+ X1,2017,16700,Automatic,34666,Diesel,145,65.7,2,bmw
+ 1 Series,2016,11400,Manual,22920,Diesel,20,72.4,1.5,bmw
+ X5,2016,21000,Automatic,71626,Other,0,85.6,2,bmw
+ X1,2017,14700,Manual,38405,Diesel,145,68.9,2,bmw
+ 3 Series,2018,19000,Automatic,20681,Diesel,145,64.2,2,bmw
+ 3 Series,2017,15400,Automatic,20529,Diesel,145,65.7,2,bmw
+ X3,2016,19000,Automatic,42691,Diesel,145,54.3,2,bmw
+ 1 Series,2018,15000,Automatic,10058,Petrol,145,37.2,1.5,bmw
+ 3 Series,2016,17950,Automatic,40337,Diesel,145,53.3,3,bmw
+ 5 Series,2018,22600,Automatic,23195,Diesel,145,65.7,2,bmw
+ 1 Series,2017,13200,Manual,17117,Petrol,145,53.3,1.5,bmw
+ 3 Series,2017,12750,Manual,22153,Diesel,150,68.9,2,bmw
+ 3 Series,2015,9750,Manual,56038,Diesel,20,68.9,2,bmw
+ 3 Series,2017,10900,Automatic,78345,Diesel,0,74.3,2,bmw
+ X4,2016,21400,Automatic,31084,Diesel,145,54.3,2,bmw
+ 1 Series,2017,14600,Automatic,5615,Petrol,145,58.9,1.5,bmw
+ 3 Series,2017,12600,Automatic,55751,Petrol,150,51.4,1.5,bmw
+ X4,2017,22500,Automatic,35016,Diesel,150,54.3,2,bmw
+ 1 Series,2016,8000,Manual,81579,Diesel,0,83.1,1.5,bmw
+ X1,2017,14800,Manual,31518,Diesel,145,60.1,2,bmw
+ 1 Series,2016,9900,Manual,44008,Diesel,0,83.1,1.5,bmw
+ 2 Series,2016,9500,Manual,59509,Diesel,20,68.9,2,bmw
+ 3 Series,2017,17950,Automatic,43703,Other,140,134.5,2,bmw
+ 1 Series,2016,14200,Automatic,36858,Diesel,125,60.1,2,bmw
+ 1 Series,2016,12100,Automatic,25786,Diesel,0,74.3,2,bmw
+ 1 Series,2016,12700,Automatic,24592,Diesel,20,68.9,2,bmw
+ 1 Series,2016,8800,Manual,51002,Diesel,0,83.1,1.5,bmw
+ 1 Series,2017,15000,Automatic,26052,Diesel,145,68.9,2,bmw
+ 3 Series,2017,17100,Automatic,31528,Diesel,145,64.2,2,bmw
+ X3,2017,21750,Automatic,25776,Diesel,200,47.9,3,bmw
+ 1 Series,2016,13400,Manual,18055,Petrol,125,52.3,1.5,bmw
+ 3 Series,2014,9900,Automatic,63223,Diesel,20,68.9,2,bmw
+ 1 Series,2016,13700,Manual,8719,Petrol,125,52.3,1.5,bmw
+ 4 Series,2018,16900,Automatic,27133,Petrol,145,44.8,2,bmw
+ 5 Series,2018,21950,Automatic,21947,Diesel,150,68.9,2,bmw
+ X1,2013,8750,Manual,80625,Diesel,160,51.4,2,bmw
+ 3 Series,2017,17000,Automatic,31501,Other,0,134.5,2,bmw
+ 1 Series,2016,13750,Automatic,8707,Petrol,30,55.5,1.5,bmw
+ 1 Series,2017,12800,Manual,10861,Petrol,125,53.3,1.5,bmw
+ 4 Series,2017,16000,Manual,16359,Petrol,145,46.3,2,bmw
+ 4 Series,2017,16600,Automatic,46913,Diesel,145,65.7,2,bmw
+ 3 Series,2017,15100,Manual,37747,Diesel,125,60.1,2,bmw
+ 4 Series,2017,16750,Manual,24882,Petrol,145,46.3,2,bmw
+ 1 Series,2015,12450,Manual,24474,Petrol,125,52.3,1.5,bmw
+ 3 Series,2018,15700,Automatic,29394,Petrol,145,48.7,2,bmw
+ 5 Series,2016,12600,Manual,59528,Diesel,125,60.1,2,bmw
+ 2 Series,2016,14600,Manual,15577,Petrol,160,44.1,2,bmw
+ X1,2016,13700,Manual,52226,Diesel,20,68.9,2,bmw
+ 3 Series,2017,16900,Automatic,12330,Diesel,30,64.2,2,bmw
+ 4 Series,2015,15998,Semi-Auto,62943,Diesel,30,65.7,2,bmw
+ X1,2020,31498,Semi-Auto,1560,Diesel,145,60.1,2,bmw
+ 2 Series,2020,27998,Manual,1580,Petrol,150,43.5,1.5,bmw
+ X5,2020,54998,Semi-Auto,1500,Diesel,150,37.7,3,bmw
+ 3 Series,2014,11998,Manual,11545,Petrol,165,44.8,2,bmw
+ 2 Series,2020,25998,Automatic,3160,Hybrid,140,113,1.5,bmw
+ 1 Series,2020,31998,Semi-Auto,1560,Diesel,150,48.7,2,bmw
+ X2,2020,29998,Manual,1850,Diesel,150,49.6,2,bmw
+ X4,2019,33998,Semi-Auto,7272,Diesel,150,42.8,2,bmw
+ X4,2019,33998,Semi-Auto,7272,Diesel,150,42.8,2,bmw
+ 1 Series,2017,14995,Manual,19866,Diesel,30,65.7,2,bmw
+ 4 Series,2016,17995,Semi-Auto,22476,Petrol,145,48.7,2,bmw
+ 1 Series,2013,14498,Semi-Auto,42786,Petrol,235,37.7,3,bmw
+ 1 Series,2015,10998,Manual,42410,Diesel,30,65.7,2,bmw
+ 5 Series,2014,11998,Semi-Auto,60681,Diesel,125,57.6,2,bmw
+ X1,2016,14498,Manual,57717,Diesel,125,58.9,2,bmw
+ 3 Series,2017,16998,Semi-Auto,8096,Petrol,145,51.4,2,bmw
+ 1 Series,2015,11498,Manual,49151,Diesel,30,62.8,2,bmw
+ X6,2017,29498,Semi-Auto,40429,Diesel,200,47.1,3,bmw
+ M4,2016,31498,Semi-Auto,21107,Petrol,300,34,3,bmw
+ 1 Series,2016,19498,Semi-Auto,33043,Petrol,200,39.8,3,bmw
+ X1,2016,17998,Semi-Auto,50378,Diesel,125,57.6,2,bmw
+ 5 Series,2019,25998,Semi-Auto,11115,Diesel,145,65.7,2,bmw
+ X1,2013,8298,Manual,69020,Diesel,125,57.6,2,bmw
+ 8 Series,2019,61898,Semi-Auto,2650,Diesel,145,39.8,3,bmw
+ 1 Series,2014,13298,Manual,55834,Petrol,300,35.3,3,bmw
+ 3 Series,2019,21898,Semi-Auto,5761,Diesel,150,55.4,2,bmw
+ 1 Series,2017,11498,Semi-Auto,47110,Diesel,0,78.5,1.5,bmw
+ X3,2014,17495,Semi-Auto,54075,Diesel,145,54.3,2,bmw
+ 5 Series,2015,14998,Semi-Auto,45152,Diesel,30,62.8,2,bmw
+ 2 Series,2014,10498,Manual,52091,Diesel,125,58.9,2,bmw
+ 1 Series,2019,19998,Semi-Auto,4812,Petrol,145,47.9,2,bmw
+ X1,2016,16698,Semi-Auto,37272,Petrol,160,44.8,2,bmw
+ 3 Series,2019,27998,Semi-Auto,4250,Diesel,145,48.7,2,bmw
+ 5 Series,2018,27798,Semi-Auto,15711,Diesel,145,60.1,3,bmw
+ 1 Series,2016,18298,Manual,21236,Petrol,260,36.2,3,bmw
+ 1 Series,2017,14698,Semi-Auto,24008,Petrol,145,55.5,1.5,bmw
+ X1,2016,18498,Semi-Auto,25994,Diesel,145,55.4,2,bmw
+ X5,2015,27998,Automatic,24188,Diesel,200,47.1,3,bmw
+ X5,2015,21498,Automatic,59216,Diesel,200,47.9,3,bmw
+ 1 Series,2017,19498,Manual,21171,Petrol,260,36.2,3,bmw
+ 1 Series,2017,14498,Manual,24259,Petrol,145,52.3,1.5,bmw
+ 5 Series,2017,22998,Semi-Auto,19379,Diesel,145,65.7,2,bmw
+ 1 Series,2017,14498,Manual,20790,Diesel,145,70.6,1.5,bmw
+ 5 Series,2019,29898,Semi-Auto,2743,Diesel,145,60.1,2,bmw
+ 3 Series,2019,22998,Semi-Auto,6000,Petrol,145,48.7,2,bmw
+ 3 Series,2019,29998,Manual,3980,Diesel,145,53.3,2,bmw
+ 4 Series,2019,29898,Semi-Auto,101,Diesel,145,60.1,2,bmw
+ 5 Series,2017,20498,Semi-Auto,12725,Diesel,145,68.9,2,bmw
+ 3 Series,2019,27650,Semi-Auto,18200,Diesel,150,48.7,2,bmw
+ Z4,2016,18650,Semi-Auto,25300,Petrol,205,41.5,2,bmw
+ 4 Series,2018,22995,Automatic,7200,Petrol,145,48.7,2,bmw
+ X6,2018,36995,Semi-Auto,6100,Diesel,145,47.1,3,bmw
+ 5 Series,2018,26995,Automatic,6800,Diesel,145,68.9,2,bmw
+ 1 Series,2013,11995,Manual,31600,Diesel,125,57.6,2,bmw
+ 5 Series,2018,25995,Semi-Auto,8700,Diesel,145,49.6,2,bmw
+ X6,2016,29995,Automatic,43600,Diesel,200,44.8,3,bmw
+ 3 Series,2018,21495,Semi-Auto,16452,Petrol,150,48.7,2,bmw
+ 5 Series,2017,22998,Automatic,15838,Diesel,145,60.1,2,bmw
+ 5 Series,2019,34498,Automatic,6775,Diesel,145,51.4,3,bmw
+ 1 Series,2019,18498,Semi-Auto,11234,Diesel,145,68.9,2,bmw
+ 7 Series,2019,45898,Semi-Auto,5893,Diesel,145,44.1,3,bmw
+ X3,2019,37898,Semi-Auto,9781,Diesel,145,48.7,3,bmw
+ X5,2016,34498,Automatic,17303,Hybrid,0,85.6,2,bmw
+ 1 Series,2016,17998,Manual,25334,Petrol,300,35.3,3,bmw
+ 3 Series,2016,18498,Semi-Auto,36501,Diesel,145,53.3,3,bmw
+ 2 Series,2019,23998,Semi-Auto,2318,Petrol,145,47.9,2,bmw
+ X1,2017,21498,Semi-Auto,14418,Diesel,145,55.4,2,bmw
+ X1,2017,18500,Semi-Auto,12160,Diesel,145,65.7,2,bmw
+ X3,2018,31000,Semi-Auto,20290,Diesel,145,48.7,3,bmw
+ X1,2016,19500,Semi-Auto,13690,Diesel,125,57.6,2,bmw
+ X5,2017,34000,Automatic,22158,Diesel,205,47.1,3,bmw
+ X5,2015,28000,Automatic,36174,Diesel,205,47.1,3,bmw
+ 3 Series,2018,22000,Semi-Auto,30000,Diesel,150,53.3,3,bmw
+ 1 Series,2016,16000,Manual,40125,Petrol,305,35.3,3,bmw
+ 3 Series,2017,18000,Manual,20087,Petrol,165,44.8,2,bmw
+ X7,2020,78000,Semi-Auto,5000,Diesel,150,31.4,3,bmw
+ 3 Series,2018,22500,Semi-Auto,11150,Petrol,145,48.7,2,bmw
+ 1 Series,2018,15500,Manual,5827,Petrol,145,37.7,1.5,bmw
+ 4 Series,2019,29000,Semi-Auto,14000,Diesel,145,50.4,3,bmw
+ 4 Series,2019,24700,Semi-Auto,5196,Diesel,145,65.7,2,bmw
+ 2 Series,2019,24000,Semi-Auto,2500,Petrol,145,39.2,1.5,bmw
+ 1 Series,2018,16000,Manual,7000,Diesel,145,50.4,1.5,bmw
+ X3,2019,56000,Semi-Auto,26,Petrol,145,24.8,3,bmw
+ 1 Series,2019,32000,Semi-Auto,4493,Petrol,145,34.5,2,bmw
+ X1,2018,20000,Semi-Auto,10545,Diesel,145,60.1,2,bmw
+ X1,2017,22000,Semi-Auto,16500,Petrol,145,44.8,2,bmw
+ 3 Series,2016,16998,Semi-Auto,43695,Hybrid,0,134.5,2,bmw
+ X3,2015,17498,Semi-Auto,48867,Diesel,145,54.3,2,bmw
+ 1 Series,2017,15798,Semi-Auto,23157,Petrol,145,54.3,1.5,bmw
+ X1,2016,18998,Semi-Auto,30434,Diesel,125,57.6,2,bmw
+ 3 Series,2015,20000,Semi-Auto,39700,Diesel,160,50.4,3,bmw
+ 5 Series,2019,28000,Semi-Auto,5739,Diesel,145,62.8,2,bmw
+ X5,2017,41500,Automatic,18000,Diesel,145,42.8,3,bmw
+ 1 Series,2018,16000,Semi-Auto,24275,Diesel,145,68.9,1.5,bmw
+ 4 Series,2017,20800,Semi-Auto,14774,Diesel,125,58.9,2,bmw
+ 3 Series,2018,20500,Semi-Auto,12133,Petrol,145,48.7,2,bmw
+ 1 Series,2017,15500,Manual,15645,Petrol,125,52.3,1.5,bmw
+ X4,2016,25000,Semi-Auto,25085,Diesel,200,47.9,3,bmw
+ 1 Series,2017,21500,Semi-Auto,19486,Petrol,145,39.8,3,bmw
+ X2,2019,30000,Semi-Auto,5431,Diesel,145,48.7,2,bmw
+ 7 Series,2020,53000,Semi-Auto,6555,Diesel,145,42.2,3,bmw
+ 3 Series,2014,14000,Semi-Auto,73923,Diesel,160,52.3,3,bmw
+ 1 Series,2018,25990,Semi-Auto,6500,Petrol,150,32.5,3,bmw
+ X4,2018,32000,Semi-Auto,10920,Diesel,150,42.8,2,bmw
+ 3 Series,2019,24300,Semi-Auto,8000,Petrol,150,44.8,2,bmw
+ 5 Series,2019,33000,Semi-Auto,12250,Diesel,150,53.3,3,bmw
+ X3,2016,20500,Semi-Auto,37000,Diesel,145,54.3,2,bmw
+ 3 Series,2016,19000,Semi-Auto,40500,Diesel,145,53.3,3,bmw
+ 3 Series,2017,18000,Semi-Auto,33000,Diesel,145,60.1,2,bmw
+ M4,2020,51000,Semi-Auto,2000,Petrol,145,32.5,3,bmw
+ X3,2015,16500,Semi-Auto,48000,Diesel,145,54.3,2,bmw
+ 4 Series,2017,19800,Manual,17410,Petrol,150,40.9,2,bmw
+ 1 Series,2017,13500,Manual,25975,Petrol,145,53.3,1.5,bmw
+ 1 Series,2019,18500,Semi-Auto,12054,Petrol,150,54.3,1.5,bmw
+ 1 Series,2014,9300,Manual,51203,Diesel,30,65.7,2,bmw
+ X5,2019,50000,Semi-Auto,5145,Diesel,150,37.7,3,bmw
+ 1 Series,2017,11800,Manual,23274,Diesel,20,72.4,1.5,bmw
+ 4 Series,2018,22000,Semi-Auto,10948,Diesel,145,60.1,2,bmw
+ 2 Series,2019,27500,Semi-Auto,7000,Petrol,145,38.2,3,bmw
+ 5 Series,2019,28000,Semi-Auto,16000,Diesel,145,60.1,3,bmw
+ 2 Series,2020,29000,Manual,5550,Petrol,145,43.5,1.5,bmw
+ 3 Series,2014,16800,Semi-Auto,50687,Diesel,160,52.3,3,bmw
+ 3 Series,2013,15500,Semi-Auto,46500,Diesel,150,55.4,3,bmw
+ X1,2016,19300,Semi-Auto,25300,Diesel,125,60.1,2,bmw
+ 1 Series,2017,16998,Semi-Auto,12458,Diesel,30,62.8,2,bmw
+ 1 Series,2017,21498,Semi-Auto,21200,Petrol,200,39.8,3,bmw
+ 4 Series,2016,18998,Semi-Auto,20151,Diesel,145,53.3,3,bmw
+ X1,2017,18498,Manual,13278,Diesel,125,58.9,2,bmw
+ 5 Series,2019,27000,Semi-Auto,9000,Petrol,145,48.7,2,bmw
+ 2 Series,2018,18000,Semi-Auto,13174,Diesel,145,49.6,2,bmw
+ 7 Series,2016,26000,Semi-Auto,39085,Diesel,145,54.3,3,bmw
+ 3 Series,2017,25500,Semi-Auto,14834,Diesel,145,51.4,3,bmw
+ 3 Series,2016,18000,Semi-Auto,15088,Diesel,145,55.4,3,bmw
+ 1 Series,2017,16800,Semi-Auto,16761,Diesel,145,67.3,2,bmw
+ 3 Series,2018,21300,Semi-Auto,18564,Diesel,145,60.1,2,bmw
+ X2,2019,29000,Semi-Auto,1418,Petrol,145,36.2,2,bmw
+ 3 Series,2019,34000,Semi-Auto,5525,Diesel,145,50.4,2,bmw
+ 3 Series,2017,24000,Semi-Auto,15338,Diesel,145,49.6,3,bmw
+ 3 Series,2013,14990,Semi-Auto,35500,Diesel,145,55.4,2,bmw
+ 5 Series,2017,30000,Semi-Auto,11086,Diesel,145,53.3,3,bmw
+ 1 Series,2018,15800,Semi-Auto,11132,Petrol,145,55.5,1.5,bmw
+ 1 Series,2018,16500,Semi-Auto,7656,Petrol,145,37.2,1.5,bmw
+ X3,2015,19500,Semi-Auto,41567,Diesel,145,54.3,2,bmw
+ 5 Series,2019,40000,Semi-Auto,1034,Petrol,145,39.2,3,bmw
+ 1 Series,2017,21800,Semi-Auto,20294,Petrol,200,39.8,3,bmw
+ 3 Series,2017,20998,Semi-Auto,30422,Diesel,145,51.4,3,bmw
+ 3 Series,2017,19698,Semi-Auto,20313,Diesel,145,56.5,3,bmw
+ 3 Series,2016,21498,Semi-Auto,28775,Diesel,160,51.4,3,bmw
+ 3 Series,2015,17200,Semi-Auto,6147,Petrol,145,47.9,2,bmw
+ X5,2013,24000,Automatic,45150,Diesel,200,45.6,3,bmw
+ 1 Series,2019,26000,Manual,2073,Diesel,145,57.7,1.5,bmw
+ 4 Series,2020,27000,Semi-Auto,25,Petrol,145,48.7,2,bmw
+ 4 Series,2020,27500,Semi-Auto,25,Diesel,145,60.1,2,bmw
+ X5,2019,52000,Semi-Auto,6500,Diesel,145,37.7,3,bmw
+ 4 Series,2019,32000,Semi-Auto,4025,Diesel,145,50.4,3,bmw
+ 2 Series,2015,10498,Manual,27221,Diesel,0,74.3,1.5,bmw
+ 3 Series,2013,9985,Manual,75561,Diesel,20,68.9,2,bmw
+ X4,2015,19485,Manual,53755,Diesel,160,52.3,2,bmw
+ 3 Series,2013,9965,Semi-Auto,95043,Diesel,30,62.8,2,bmw
+ X1,2014,10985,Semi-Auto,56952,Diesel,160,52.3,2,bmw
+ 1 Series,2017,13489,Semi-Auto,59066,Diesel,20,72.4,1.5,bmw
+ 3 Series,2016,13994,Semi-Auto,46889,Diesel,30,67.3,2,bmw
+ 5 Series,2019,35950,Semi-Auto,5137,Diesel,145,51.4,3,bmw
+ 4 Series,2019,25490,Semi-Auto,8794,Diesel,145,60.1,2,bmw
+ 5 Series,2019,34900,Semi-Auto,9854,Diesel,145,53.3,3,bmw
+ 7 Series,2018,42000,Semi-Auto,7123,Diesel,145,52.3,3,bmw
+ 1 Series,2014,12000,Manual,41500,Diesel,125,57.6,2,bmw
+ 1 Series,2016,14000,Manual,24678,Diesel,30,65.7,2,bmw
+ M4,2019,48000,Semi-Auto,2258,Petrol,145,34,3,bmw
+ 2 Series,2019,23950,Semi-Auto,4413,Diesel,145,46.3,2,bmw
+ 4 Series,2019,26550,Semi-Auto,7292,Diesel,145,58.9,2,bmw
+ X1,2016,18000,Semi-Auto,46354,Diesel,125,57.6,2,bmw
+ 6 Series,2018,27990,Semi-Auto,21525,Diesel,150,49.6,3,bmw
+ 1 Series,2017,13450,Manual,15663,Petrol,150,53.3,1.5,bmw
+ X5,2017,34990,Automatic,18000,Diesel,200,47.1,3,bmw
+ 4 Series,2020,29500,Semi-Auto,17,Diesel,145,60.1,2,bmw
+ 5 Series,2019,28500,Semi-Auto,3816,Diesel,145,62.8,2,bmw
+ 5 Series,2019,26000,Semi-Auto,4405,Petrol,145,48.7,2,bmw
+ X2,2019,27000,Manual,4825,Diesel,145,49.6,2,bmw
+ 4 Series,2019,27000,Semi-Auto,4406,Diesel,145,60.1,2,bmw
+ 3 Series,2019,33000,Semi-Auto,11564,Diesel,145,49.6,2,bmw
+ X2,2019,32000,Semi-Auto,10,Petrol,145,34,2,bmw
+ 5 Series,2016,14495,Semi-Auto,51700,Diesel,30,65.7,2,bmw
+ 3 Series,2013,9498,Semi-Auto,55701,Petrol,145,47.9,1.6,bmw
+ 1 Series,2018,23498,Semi-Auto,11131,Petrol,145,39.8,3,bmw
+ 3 Series,2020,51000,Semi-Auto,5000,Diesel,150,43.5,3,bmw
+ X3,2016,22000,Semi-Auto,25000,Diesel,150,54.3,2,bmw
+ 1 Series,2017,23000,Semi-Auto,18100,Petrol,150,39.8,3,bmw
+ X6,2018,39990,Semi-Auto,7427,Diesel,145,40.9,3,bmw
+ 3 Series,2017,17000,Semi-Auto,43362,Diesel,145,56.5,3,bmw
+ 1 Series,2017,11990,Manual,18435,Petrol,125,53.3,1.5,bmw
+ 1 Series,2019,16500,Semi-Auto,5000,Diesel,145,72.4,1.5,bmw
+ X4,2018,40000,Semi-Auto,4135,Diesel,145,37.2,3,bmw
+ 1 Series,2019,27000,Semi-Auto,1214,Diesel,145,51.4,2,bmw
+ M5,2019,72000,Semi-Auto,3545,Petrol,145,24.1,4.4,bmw
+ 3 Series,2017,19650,Semi-Auto,43267,Diesel,145,62.8,2,bmw
+ X5,2020,60990,Semi-Auto,3500,Diesel,145,33.6,3,bmw
+ 4 Series,2019,22500,Semi-Auto,5623,Diesel,145,65.7,2,bmw
+ M4,2018,43500,Semi-Auto,2577,Petrol,150,34,3,bmw
+ 2 Series,2015,18700,Semi-Auto,43617,Petrol,265,37.2,3,bmw
+ X5,2015,26000,Automatic,52936,Diesel,205,47.1,3,bmw
+ 7 Series,2017,34000,Semi-Auto,25000,Diesel,150,53.3,3,bmw
+ 3 Series,2014,15000,Semi-Auto,56000,Diesel,150,55.4,2,bmw
+ 3 Series,2017,18300,Semi-Auto,20000,Diesel,150,62.8,2,bmw
+ 4 Series,2015,15990,Semi-Auto,87597,Diesel,160,51.4,3,bmw
+ 3 Series,2013,9995,Manual,74449,Petrol,200,41.5,2,bmw
+ X2,2019,23498,Semi-Auto,3241,Petrol,150,40.4,2,bmw
+ 3 Series,2019,34450,Semi-Auto,3500,Diesel,145,45.6,3,bmw
+ X7,2019,67400,Semi-Auto,5600,Diesel,150,33.6,3,bmw
+ 7 Series,2019,47990,Semi-Auto,7780,Petrol,145,34.5,3,bmw
+ X3,2020,35900,Semi-Auto,4500,Diesel,150,54.3,2,bmw
+ 4 Series,2016,18498,Semi-Auto,24188,Diesel,145,55.4,3,bmw
+ X1,2017,18998,Semi-Auto,26939,Diesel,145,65.7,2,bmw
+ X1,2018,16995,Semi-Auto,17276,Petrol,150,46.3,1.5,bmw
+ 3 Series,2017,20998,Semi-Auto,26252,Diesel,145,51.4,3,bmw
+ 3 Series,2017,15998,Semi-Auto,19675,Petrol,125,51.4,2,bmw
+ 1 Series,2019,29000,Semi-Auto,100,Diesel,150,48.7,2,bmw
+ X5,2019,51000,Semi-Auto,6000,Diesel,150,37.7,3,bmw
+ X5,2017,29945,Automatic,30207,Diesel,200,47.1,3,bmw
+ 5 Series,2018,24595,Semi-Auto,28502,Diesel,145,65.7,2,bmw
+ 5 Series,2014,13990,Semi-Auto,73837,Diesel,160,51.4,3,bmw
+ 3 Series,2017,14990,Semi-Auto,48604,Diesel,30,67.3,2,bmw
+ 5 Series,2017,22990,Semi-Auto,33492,Diesel,145,60.1,2,bmw
+ 5 Series,2013,10495,Semi-Auto,83380,Diesel,125,57.6,2,bmw
+ 4 Series,2018,22595,Semi-Auto,18937,Petrol,145,48.7,2,bmw
+ 3 Series,2019,27995,Semi-Auto,2460,Diesel,145,53.3,2,bmw
+ X1,2016,17298,Semi-Auto,48697,Diesel,125,57.6,2,bmw
+ X1,2018,16995,Semi-Auto,17276,Petrol,150,46.3,1.5,bmw
+ X1,2017,17995,Manual,23692,Diesel,125,58.9,2,bmw
+ 5 Series,2017,21998,Semi-Auto,25260,Diesel,145,60.1,2,bmw
+ X1,2017,16698,Semi-Auto,25291,Diesel,30,65.7,2,bmw
+ 1 Series,2015,12298,Semi-Auto,37634,Diesel,30,64.2,2,bmw
+ 1 Series,2017,13798,Manual,34446,Diesel,145,65.7,2,bmw
+ 1 Series,2018,14000,Manual,19995,Petrol,145,37.7,1.5,bmw
+ 4 Series,2018,24000,Manual,24848,Petrol,145,36.7,3,bmw
+ M4,2020,50000,Semi-Auto,700,Petrol,145,34,3,bmw
+ 4 Series,2018,21500,Semi-Auto,4038,Petrol,150,45.6,2,bmw
+ 3 Series,2016,22000,Semi-Auto,31250,Diesel,165,51.4,3,bmw
+ 5 Series,2015,16000,Semi-Auto,64194,Diesel,165,51.4,3,bmw
+ 3 Series,2015,18500,Semi-Auto,38218,Diesel,165,51.4,3,bmw
+ 3 Series,2019,28000,Automatic,6148,Diesel,145,52.3,2,bmw
+ 3 Series,2018,27000,Automatic,13430,Diesel,145,49.6,3,bmw
+ X3,2015,17000,Semi-Auto,35500,Diesel,200,47.9,3,bmw
+ X3,2014,14495,Semi-Auto,56787,Diesel,150,54.3,2,bmw
+ 1 Series,2016,16200,Semi-Auto,13369,Diesel,20,68.9,1.5,bmw
+ 2 Series,2018,19000,Semi-Auto,3764,Petrol,145,53.3,1.5,bmw
+ 4 Series,2017,17495,Manual,13471,Petrol,145,46.3,2,bmw
+ i8,2016,48998,Automatic,10087,Hybrid,0,134.5,1.5,bmw
+ X4,2018,36000,Semi-Auto,5000,Diesel,145,40.4,3,bmw
+ M4,2020,43000,Semi-Auto,40,Petrol,145,34,3,bmw
+ 3 Series,2020,40000,Semi-Auto,2000,Diesel,145,47.9,3,bmw
+ 7 Series,2019,49000,Semi-Auto,7970,Diesel,145,44.8,3,bmw
+ M2,2016,31000,Semi-Auto,14712,Petrol,260,35.8,3,bmw
+ X7,2019,67000,Semi-Auto,4900,Diesel,145,33.6,3,bmw
+ 5 Series,2018,30500,Semi-Auto,9671,Petrol,145,39.2,3,bmw
+ 2 Series,2019,21500,Semi-Auto,2070,Petrol,145,40.9,1.5,bmw
+ 3 Series,2016,19500,Semi-Auto,49104,Diesel,160,51.4,3,bmw
+ 1 Series,2016,19000,Semi-Auto,42792,Petrol,200,39.8,3,bmw
+ 2 Series,2019,30000,Semi-Auto,5555,Petrol,145,38.2,3,bmw
+ 5 Series,2019,42500,Semi-Auto,3555,Diesel,145,51.4,3,bmw
+ 3 Series,2016,22500,Semi-Auto,16890,Diesel,160,51.4,3,bmw
+ 2 Series,2020,36000,Semi-Auto,5550,Petrol,145,36.2,2,bmw
+ 3 Series,2018,25000,Semi-Auto,23555,Diesel,145,49.6,3,bmw
+ 2 Series,2018,14998,Manual,2683,Petrol,145,44.1,1.5,bmw
+ X1,2017,16998,Semi-Auto,46622,Diesel,125,57.6,2,bmw
+ 3 Series,2016,13298,Semi-Auto,46392,Diesel,0,74.3,2,bmw
+ 3 Series,2013,12298,Semi-Auto,73845,Diesel,145,54.3,3,bmw
+ 5 Series,2018,23998,Semi-Auto,14052,Diesel,145,62.8,2,bmw
+ 3 Series,2019,26498,Semi-Auto,21165,Diesel,145,48.7,2,bmw
+ 4 Series,2019,21998,Semi-Auto,19856,Diesel,145,65.7,2,bmw
+ 3 Series,2019,23298,Semi-Auto,11974,Diesel,145,54.3,2,bmw
+ 1 Series,2015,13500,Manual,31652,Diesel,30,62.8,2,bmw
+ 2 Series,2018,17500,Automatic,6079,Diesel,145,51.4,2,bmw
+ 1 Series,2019,16600,Manual,7000,Diesel,145,68.9,2,bmw
+ 2 Series,2016,16450,Semi-Auto,10250,Diesel,30,62.8,2,bmw
+ X5,2019,49000,Semi-Auto,4860,Diesel,145,37.7,3,bmw
+ X1,2019,25500,Automatic,2984,Diesel,145,60.1,2,bmw
+ 3 Series,2016,14000,Manual,30679,Diesel,125,62.8,2,bmw
+ 6 Series,2017,27500,Semi-Auto,21083,Diesel,145,51.4,3,bmw
+ 1 Series,2017,13500,Manual,16423,Diesel,150,72.4,1.5,bmw
+ 4 Series,2019,25000,Manual,4000,Diesel,150,55.4,2,bmw
+ 3 Series,2019,32000,Semi-Auto,15114,Diesel,150,49.6,3,bmw
+ 5 Series,2017,30000,Semi-Auto,9750,Diesel,150,56.5,3,bmw
+ 5 Series,2017,21900,Semi-Auto,38649,Diesel,145,65.7,2,bmw
+ 3 Series,2019,34900,Semi-Auto,4600,Diesel,145,49.6,2,bmw
+ 1 Series,2019,22700,Semi-Auto,14822,Diesel,145,60.1,2,bmw
+ X2,2018,23900,Semi-Auto,12887,Diesel,145,61.4,2,bmw
+ 4 Series,2019,27450,Semi-Auto,8142,Diesel,145,52.3,3,bmw
+ X5,2019,46600,Semi-Auto,9584,Diesel,145,37.7,3,bmw
+ 4 Series,2019,26800,Semi-Auto,7667,Diesel,145,58.9,2,bmw
+ 1 Series,2015,16450,Semi-Auto,25499,Diesel,125,60.1,2,bmw
+ X1,2019,25000,Manual,3715,Diesel,145,68.9,2,bmw
+ X2,2019,27000,Automatic,49,Diesel,145,50.4,2,bmw
+ 3 Series,2019,32000,Automatic,5557,Diesel,145,49.6,2,bmw
+ 2 Series,2019,21000,Semi-Auto,2380,Petrol,145,40.9,1.5,bmw
+ 2 Series,2019,21000,Manual,3078,Petrol,145,39.8,1.5,bmw
+ 2 Series,2019,21000,Manual,1251,Petrol,145,42.8,1.5,bmw
+ 2 Series,2019,23500,Semi-Auto,2664,Petrol,145,50.4,2,bmw
+ 2 Series,2019,20500,Manual,1612,Petrol,145,42.8,1.5,bmw
+ 4 Series,2018,20500,Semi-Auto,6668,Diesel,145,65.7,2,bmw
+ 2 Series,2019,20500,Automatic,6679,Petrol,145,47.9,2,bmw
+ 2 Series,2019,20500,Automatic,1689,Petrol,145,50.4,2,bmw
+ 5 Series,2017,24998,Semi-Auto,24769,Diesel,145,60.1,3,bmw
+ 4 Series,2018,20990,Semi-Auto,26706,Diesel,150,58.9,2,bmw
+ X3,2016,18990,Semi-Auto,12996,Diesel,150,54.3,2,bmw
+ 2 Series,2019,19500,Manual,1501,Petrol,145,42.8,1.5,bmw
+ 2 Series,2019,23500,Semi-Auto,2164,Diesel,145,49.6,2,bmw
+ M4,2020,48000,Semi-Auto,30,Petrol,145,34,3,bmw
+ 5 Series,2019,29500,Automatic,3388,Diesel,145,60.1,3,bmw
+ 2 Series,2015,12000,Manual,28410,Petrol,30,57.6,1.5,bmw
+ 2 Series,2019,24000,Automatic,477,Petrol,145,47.9,2,bmw
+ 5 Series,2019,30000,Automatic,10654,Diesel,145,60.1,2,bmw
+ X2,2019,29000,Automatic,2472,Diesel,145,48.7,2,bmw
+ 4 Series,2019,25450,Semi-Auto,1000,Diesel,150,60.1,2,bmw
+ X2,2018,24490,Semi-Auto,7100,Diesel,150,61.4,2,bmw
+ X1,2014,12490,Semi-Auto,49400,Diesel,165,51.4,2,bmw
+ 2 Series,2019,19750,Semi-Auto,9014,Diesel,145,49.6,2,bmw
+ 5 Series,2017,21900,Semi-Auto,23291,Diesel,145,65.7,2,bmw
+ X1,2018,21500,Semi-Auto,12710,Petrol,145,44.8,2,bmw
+ 3 Series,2018,27500,Semi-Auto,9329,Diesel,145,51.4,3,bmw
+ X5,2018,34756,Automatic,20630,Diesel,145,47.1,3,bmw
+ 1 Series,2017,21514,Semi-Auto,15907,Petrol,150,39.8,3,bmw
+ X1,2016,18998,Semi-Auto,24347,Diesel,150,55.4,2,bmw
+ 1 Series,2019,22000,Manual,2574,Petrol,145,44.1,1.5,bmw
+ 1 Series,2019,21000,Manual,1906,Petrol,145,44.1,1.5,bmw
+ 3 Series,2019,31000,Semi-Auto,1397,Diesel,145,50.4,2,bmw
+ X5,2014,25000,Automatic,38389,Diesel,200,47.1,3,bmw
+ 5 Series,2018,23500,Semi-Auto,23650,Diesel,145,53.3,3,bmw
+ 1 Series,2013,10500,Manual,48255,Diesel,30,62.8,2,bmw
+ 3 Series,2013,15000,Semi-Auto,21940,Diesel,125,58.9,2,bmw
+ X4,2020,43000,Semi-Auto,857,Diesel,145,40.9,3,bmw
+ 3 Series,2018,17998,Semi-Auto,19950,Diesel,145,65.7,2,bmw
+ 1 Series,2016,15498,Semi-Auto,15621,Diesel,30,65.7,2,bmw
+ 1 Series,2019,29398,Semi-Auto,9983,Petrol,145,39.8,3,bmw
+ 3 Series,2013,10420,Manual,53352,Petrol,200,43.5,2,bmw
+ 2 Series,2016,17998,Semi-Auto,28099,Diesel,145,55.4,2,bmw
+ X1,2016,18998,Semi-Auto,20874,Diesel,150,55.4,2,bmw
+ 1 Series,2016,14398,Semi-Auto,21037,Diesel,20,68.9,1.5,bmw
+ 1 Series,2017,18998,Manual,17888,Petrol,260,36.2,3,bmw
+ 5 Series,2019,26498,Semi-Auto,16466,Diesel,145,60.1,2,bmw
+ 3 Series,2015,12998,Semi-Auto,25243,Diesel,30,62.8,2,bmw
+ X1,2016,15998,Manual,45484,Diesel,125,58.9,2,bmw
+ 3 Series,2019,27998,Semi-Auto,9624,Diesel,150,52.3,2,bmw
+ 1 Series,2016,14998,Manual,23879,Diesel,30,62.8,2,bmw
+ X1,2017,19998,Semi-Auto,17922,Diesel,145,55.4,2,bmw
+ 1 Series,2015,13998,Semi-Auto,38279,Diesel,125,60.1,2,bmw
+ 3 Series,2015,11998,Manual,40325,Petrol,125,52.3,1.5,bmw
+ 5 Series,2017,21498,Semi-Auto,34296,Diesel,145,65.7,2,bmw
+ 3 Series,2017,19698,Semi-Auto,44075,Diesel,145,51.4,3,bmw
+ 3 Series,2017,21498,Semi-Auto,13102,Diesel,145,51.4,3,bmw
+ 3 Series,2016,11998,Manual,49669,Diesel,30,67.3,2,bmw
+ 3 Series,2017,20498,Semi-Auto,7926,Diesel,145,56.5,3,bmw
+ 3 Series,2017,18298,Semi-Auto,33384,Hybrid,0,134.5,2,bmw
+ 3 Series,2016,13998,Semi-Auto,38417,Diesel,30,67.3,2,bmw
+ 1 Series,2019,19298,Semi-Auto,10040,Diesel,145,67.3,2,bmw
+ 3 Series,2019,26498,Semi-Auto,13579,Diesel,145,48.7,2,bmw
+ 3 Series,2013,10998,Semi-Auto,74712,Petrol,205,42.8,2,bmw
+ 3 Series,2013,10998,Manual,72315,Diesel,30,61.4,2,bmw
+ 3 Series,2013,10998,Manual,44602,Diesel,30,61.4,2,bmw
+ X5,2013,16498,Automatic,56003,Diesel,300,38.2,3,bmw
+ 5 Series,2015,13498,Semi-Auto,88333,Diesel,30,62.8,2,bmw
+ 1 Series,2019,21998,Semi-Auto,4061,Petrol,145,54.3,1.5,bmw
+ 2 Series,2017,17998,Semi-Auto,27997,Diesel,145,57.6,2,bmw
+ 1 Series,2013,7998,Manual,74772,Diesel,30,65.7,2,bmw
+ X5,2019,45995,Semi-Auto,16644,Diesel,150,37.7,3,bmw
+ X1,2016,19498,Semi-Auto,19850,Diesel,145,55.4,2,bmw
+ 4 Series,2018,21498,Semi-Auto,8441,Petrol,150,48.7,2,bmw
+ 1 Series,2013,8298,Manual,60741,Diesel,30,65.7,2,bmw
+ 3 Series,2019,23498,Semi-Auto,10629,Diesel,145,57.7,2,bmw
+ 3 Series,2016,13798,Semi-Auto,46673,Diesel,0,74.3,2,bmw
+ 1 Series,2014,16998,Semi-Auto,30954,Petrol,235,37.7,3,bmw
+ 1 Series,2015,12498,Semi-Auto,14501,Diesel,0,78.5,1.5,bmw
+ 1 Series,2018,17498,Manual,10374,Diesel,145,49.6,2,bmw
+ 1 Series,2016,14498,Manual,24382,Diesel,20,70.6,1.5,bmw
+ 3 Series,2017,18998,Semi-Auto,28332,Hybrid,0,134.5,2,bmw
+ 3 Series,2019,20498,Semi-Auto,6160,Petrol,150,44.8,2,bmw
+ 3 Series,2019,23298,Semi-Auto,11326,Diesel,145,54.3,2,bmw
+ 3 Series,2017,21998,Semi-Auto,21784,Diesel,145,56.5,3,bmw
+ 1 Series,2013,6998,Manual,73603,Diesel,30,62.8,2,bmw
+ 3 Series,2016,11298,Manual,64308,Diesel,20,68.9,2,bmw
+ X1,2016,19498,Semi-Auto,20153,Diesel,145,55.4,2,bmw
+ 3 Series,2017,19498,Semi-Auto,56785,Diesel,145,51.4,3,bmw
+ 5 Series,2014,18750,Semi-Auto,34219,Diesel,200,47.9,3,bmw
+ X3,2014,15795,Semi-Auto,63000,Diesel,145,54.3,2,bmw
+ 3 Series,2015,13995,Semi-Auto,46316,Petrol,160,46.3,2,bmw
+ X1,2017,17998,Semi-Auto,33534,Diesel,150,55.4,2,bmw
+ 3 Series,2016,16295,Manual,16604,Diesel,30,64.2,2,bmw
+ 3 Series,2017,17695,Semi-Auto,24909,Diesel,145,62.8,2,bmw
+ 1 Series,2018,16998,Manual,19154,Diesel,150,49.6,2,bmw
+ 2 Series,2020,30000,Semi-Auto,914,Petrol,145,42.2,1.5,bmw
+ 8 Series,2020,63000,Semi-Auto,3000,Diesel,145,40.4,3,bmw
+ X3,2013,14000,Semi-Auto,47111,Diesel,160,50.4,2,bmw
+ X3,2016,21000,Semi-Auto,24002,Diesel,145,54.3,2,bmw
+ 1 Series,2020,22000,Manual,2000,Petrol,145,44.1,1.5,bmw
+ 1 Series,2014,15000,Semi-Auto,38689,Petrol,235,37.7,3,bmw
+ X4,2020,45500,Semi-Auto,1608,Petrol,145,26.9,3,bmw
+ 3 Series,2015,16998,Semi-Auto,31915,Diesel,145,53.3,3,bmw
+ 4 Series,2017,19498,Semi-Auto,28912,Diesel,145,65.7,2,bmw
+ 5 Series,2017,20998,Semi-Auto,21068,Diesel,145,62.8,2,bmw
+ 3 Series,2017,17998,Semi-Auto,34118,Diesel,150,60.1,2,bmw
+ 3 Series,2016,17498,Semi-Auto,27146,Diesel,150,56.5,3,bmw
+ 4 Series,2017,17410,Automatic,37842,Diesel,145,65.7,2,bmw
+ 2 Series,2016,18498,Semi-Auto,18245,Diesel,145,55.4,2,bmw
+ 3 Series,2018,22998,Semi-Auto,16360,Diesel,145,57.7,2,bmw
+ 3 Series,2019,26698,Semi-Auto,8273,Diesel,145,48.7,2,bmw
+ 4 Series,2016,14998,Manual,24711,Petrol,160,46.3,2,bmw
+ 3 Series,2016,14995,Manual,43400,Diesel,125,58.9,2,bmw
+ 3 Series,2019,23498,Semi-Auto,7516,Diesel,145,54.3,2,bmw
+ 4 Series,2019,21998,Semi-Auto,17740,Diesel,145,65.7,2,bmw
+ 3 Series,2019,27298,Semi-Auto,8319,Diesel,145,48.7,2,bmw
+ 3 Series,2019,26498,Semi-Auto,18526,Diesel,145,48.7,2,bmw
+ X5,2016,24998,Automatic,83269,Diesel,200,47.1,3,bmw
+ 1 Series,2019,14698,Manual,14847,Diesel,150,72.4,1.5,bmw
+ X1,2017,17998,Automatic,33358,Diesel,125,60.1,2,bmw
+ 1 Series,2018,17498,Semi-Auto,17063,Petrol,145,36.7,2,bmw
+ 1 Series,2013,8998,Manual,34750,Diesel,30,65.7,2,bmw
+ X5,2014,27995,Automatic,43946,Diesel,265,42.2,3,bmw
+ X1,2016,19998,Semi-Auto,21621,Diesel,145,55.4,2,bmw
+ 5 Series,2018,27498,Semi-Auto,13197,Hybrid,140,156.9,2,bmw
+ 3 Series,2015,12498,Semi-Auto,87795,Diesel,125,60.1,2,bmw
+ 1 Series,2016,13998,Semi-Auto,50525,Diesel,30,65.7,2,bmw
+ 1 Series,2016,13498,Semi-Auto,42001,Diesel,20,68.9,1.5,bmw
+ 1 Series,2014,11998,Manual,20990,Diesel,30,64.2,2,bmw
+ 1 Series,2014,10998,Automatic,56379,Petrol,145,48.7,1.6,bmw
+ 3 Series,2015,12498,Manual,50730,Diesel,20,68.9,2,bmw
+ X1,2016,17698,Manual,29018,Diesel,125,58.9,2,bmw
+ 3 Series,2013,9998,Semi-Auto,46121,Diesel,30,62.8,2,bmw
+ 4 Series,2017,19498,Semi-Auto,16463,Diesel,145,65.7,2,bmw
+ 3 Series,2016,17498,Semi-Auto,39239,Hybrid,0,134.5,2,bmw
+ 5 Series,2018,24498,Semi-Auto,15032,Diesel,145,68.9,2,bmw
+ X1,2016,18498,Semi-Auto,28813,Diesel,145,55.4,2,bmw
+ 3 Series,2019,22998,Semi-Auto,6394,Diesel,150,54.3,2,bmw
+ X5,2019,58898,Semi-Auto,100,Diesel,150,37.7,3,bmw
+ 3 Series,2017,20998,Semi-Auto,14997,Diesel,145,51.4,3,bmw
+ 2 Series,2016,15498,Semi-Auto,14313,Petrol,125,51.4,1.5,bmw
+ 5 Series,2014,9998,Semi-Auto,82681,Diesel,30,62.8,2,bmw
+ 1 Series,2017,12498,Manual,37919,Diesel,20,72.4,1.5,bmw
+ 1 Series,2016,12498,Manual,38276,Diesel,20,70.6,1.5,bmw
+ 3 Series,2017,14498,Manual,21105,Petrol,150,48.7,2,bmw
+ 3 Series,2019,27498,Semi-Auto,9091,Diesel,150,52.3,2,bmw
+ 2 Series,2017,16498,Semi-Auto,25405,Diesel,150,64.2,2,bmw
+ 1 Series,2017,21498,Semi-Auto,23699,Petrol,200,39.8,3,bmw
+ 3 Series,2019,21998,Semi-Auto,7237,Diesel,145,60.1,2,bmw
+ 3 Series,2019,26998,Semi-Auto,15002,Diesel,145,48.7,2,bmw
+ 5 Series,2018,25998,Semi-Auto,19479,Diesel,145,46.3,2,bmw
+ 3 Series,2019,22898,Automatic,12249,Diesel,145,62.8,2,bmw
+ 1 Series,2019,17498,Automatic,10565,Diesel,145,72.4,1.5,bmw
+ 3 Series,2018,20998,Semi-Auto,28180,Petrol,145,48.7,2,bmw
+ 1 Series,2017,15498,Semi-Auto,40228,Diesel,125,60.1,2,bmw
+ 5 Series,2015,11450,Manual,60529,Diesel,30,65.7,2,bmw
+ X6,2016,30998,Semi-Auto,26782,Diesel,200,44.8,3,bmw
+ X2,2019,21998,Manual,5687,Petrol,150,41.5,1.5,bmw
+ 6 Series,2015,17498,Semi-Auto,51412,Diesel,160,49.6,3,bmw
+ 3 Series,2016,18998,Semi-Auto,28762,Diesel,160,51.4,3,bmw
+ 1 Series,2016,14998,Automatic,30300,Diesel,30,65.7,2,bmw
+ i3,2017,19998,Automatic,41949,Hybrid,140,470.8,0,bmw
+ 3 Series,2017,15998,Semi-Auto,16943,Petrol,150,51.4,2,bmw
+ 3 Series,2017,14998,Manual,13309,Petrol,150,48.7,2,bmw
+ 3 Series,2019,26498,Semi-Auto,7098,Petrol,150,41.5,2,bmw
+ 4 Series,2019,31898,Semi-Auto,4125,Diesel,145,50.4,3,bmw
+ M4,2016,29998,Semi-Auto,26363,Petrol,305,34,3,bmw
+ 2 Series,2016,19999,Semi-Auto,29139,Petrol,205,39.8,3,bmw
+ 3 Series,2016,17998,Semi-Auto,44888,Diesel,160,51.4,3,bmw
+ 3 Series,2016,18998,Semi-Auto,19125,Diesel,150,53.3,3,bmw
+ 2 Series,2017,15998,Manual,12248,Petrol,125,53.3,1.5,bmw
+ 2 Series,2015,9698,Manual,60891,Diesel,20,68.9,2,bmw
+ 2 Series,2018,18498,Semi-Auto,7202,Petrol,145,38.2,2,bmw
+ 5 Series,2017,22498,Semi-Auto,19864,Diesel,145,65.7,2,bmw
+ 3 Series,2016,14498,Semi-Auto,58872,Diesel,30,67.3,2,bmw
+ X1,2017,19862,Semi-Auto,11000,Diesel,150,55.4,2,bmw
+ X7,2019,68898,Automatic,5203,Petrol,145,24.8,3,bmw
+ 5 Series,2016,19998,Semi-Auto,16555,Diesel,160,51.4,2,bmw
+ 3 Series,2017,22998,Semi-Auto,19505,Diesel,145,51.4,3,bmw
+ X3,2019,35998,Semi-Auto,2451,Diesel,145,54.3,2,bmw
+ 7 Series,2019,48898,Semi-Auto,17501,Diesel,145,41.5,3,bmw
+ X2,2019,24998,Manual,4174,Diesel,145,48.7,2,bmw
+ 5 Series,2019,26898,Semi-Auto,4917,Diesel,145,65.7,2,bmw
+ 1 Series,2019,21898,Manual,4100,Petrol,150,41.5,1.5,bmw
+ 4 Series,2016,18500,Semi-Auto,22566,Diesel,145,55.4,3,bmw
+ 1 Series,2015,16314,Manual,17846,Petrol,300,35.3,3,bmw
+ 3 Series,2019,29998,Semi-Auto,10171,Petrol,145,41.5,2,bmw
+ 5 Series,2017,25498,Semi-Auto,20279,Hybrid,135,156.9,2,bmw
+ X5,2016,35498,Automatic,14626,Diesel,235,42.8,3,bmw
+ 3 Series,2019,27498,Semi-Auto,14793,Diesel,145,48.7,2,bmw
+ X1,2016,18998,Semi-Auto,20259,Diesel,145,55.4,2,bmw
+ 3 Series,2017,21898,Semi-Auto,10305,Diesel,145,56.5,3,bmw
+ 1 Series,2016,12498,Manual,22103,Diesel,20,72.4,1.5,bmw
+ 3 Series,2016,16998,Semi-Auto,44600,Diesel,145,56.5,3,bmw
+ X1,2017,21498,Semi-Auto,19682,Petrol,160,44.8,2,bmw
+ 1 Series,2017,13998,Manual,33094,Diesel,20,72.4,1.5,bmw
+ 3 Series,2019,35998,Semi-Auto,9632,Diesel,145,49.6,2,bmw
+ 3 Series,2016,12950,Semi-Auto,44635,Diesel,0,74.3,2,bmw
+ 3 Series,2017,15127,Semi-Auto,26630,Petrol,125,51.4,2,bmw
+ 3 Series,2014,11470,Semi-Auto,49500,Diesel,30,62.8,2,bmw
+ 4 Series,2014,13991,Manual,22908,Diesel,125,58.9,2,bmw
+ 3 Series,2016,19298,Semi-Auto,32382,Diesel,200,49.6,3,bmw
+ 4 Series,2019,21998,Semi-Auto,16616,Diesel,145,65.7,2,bmw
+ 3 Series,2016,18998,Automatic,24709,Diesel,145,53.3,3,bmw
+ 4 Series,2016,18498,Semi-Auto,36435,Diesel,165,52.3,3,bmw
+ 3 Series,2016,13798,Semi-Auto,34860,Petrol,125,54.3,1.5,bmw
+ 5 Series,2016,17998,Automatic,28695,Diesel,145,53.3,3,bmw
+ X1,2016,19998,Automatic,13085,Diesel,145,55.4,2,bmw
+ 3 Series,2018,19998,Semi-Auto,16159,Petrol,145,48.7,2,bmw
+ 4 Series,2017,17998,Automatic,43111,Diesel,145,65.7,2,bmw
+ 4 Series,2017,21998,Automatic,13941,Petrol,145,48.7,2,bmw
+ 4 Series,2017,19998,Semi-Auto,13273,Diesel,145,65.7,2,bmw
+ 5 Series,2018,25998,Semi-Auto,24141,Hybrid,140,156.9,2,bmw
+ X4,2019,33998,Semi-Auto,9064,Diesel,150,42.8,2,bmw
+ 5 Series,2018,28998,Semi-Auto,26471,Petrol,150,39.2,3,bmw
+ 5 Series,2019,27898,Semi-Auto,11871,Diesel,150,62.8,2,bmw
+ 5 Series,2017,22998,Semi-Auto,20033,Diesel,150,65.7,2,bmw
+ 1 Series,2020,29998,Semi-Auto,934,Diesel,150,48.7,2,bmw
+ 4 Series,2019,24998,Semi-Auto,3214,Diesel,150,65.7,2,bmw
+ 3 Series,2019,21998,Semi-Auto,11300,Diesel,150,55.4,2,bmw
+ 4 Series,2018,20998,Semi-Auto,23358,Diesel,145,65.7,2,bmw
+ 3 Series,2016,13998,Semi-Auto,66362,Diesel,30,62.8,2,bmw
+ 4 Series,2018,21998,Semi-Auto,15600,Diesel,145,65.7,2,bmw
+ 3 Series,2018,16291,Semi-Auto,25329,Petrol,145,51.4,1.5,bmw
+ 3 Series,2014,11891,Semi-Auto,54335,Diesel,30,62.8,2,bmw
+ 1 Series,2015,10991,Semi-Auto,45000,Diesel,20,72.4,1.5,bmw
+ 3 Series,2017,17498,Automatic,58080,Hybrid,0,134.5,2,bmw
+ 4 Series,2017,19998,Semi-Auto,8333,Petrol,145,48.7,2,bmw
+ 5 Series,2016,17498,Semi-Auto,19218,Diesel,30,62.8,2,bmw
+ X1,2016,18797,Automatic,13505,Diesel,125,57.6,2,bmw
+ 3 Series,2016,16747,Semi-Auto,25513,Diesel,145,56.5,3,bmw
+ 3 Series,2017,19047,Automatic,16844,Diesel,145,56.5,3,bmw
+ 3 Series,2017,14050,Manual,20829,Petrol,145,48.7,2,bmw
+ 5 Series,2016,13991,Semi-Auto,44002,Diesel,20,68.9,2,bmw
+ 1 Series,2016,14991,Manual,7000,Diesel,30,65.7,2,bmw
+ 1 Series,2016,13491,Manual,24000,Diesel,30,65.7,2,bmw
+ 1 Series,2017,12491,Manual,19167,Diesel,20,68.9,2,bmw
+ 2 Series,2015,11679,Manual,46200,Petrol,30,54.3,1.5,bmw
+ 3 Series,2013,10170,Manual,49102,Diesel,125,57.6,2,bmw
+ 2 Series,2017,15750,Semi-Auto,18652,Diesel,145,65.7,2,bmw
+ 1 Series,2016,13895,Semi-Auto,31453,Diesel,20,67.3,2,bmw
+ 1 Series,2018,13295,Manual,18712,Diesel,145,50.4,2,bmw
+ 5 Series,2015,17000,Semi-Auto,40750,Diesel,160,50.4,3,bmw
+ 3 Series,2015,13000,Manual,61443,Petrol,200,39.8,2,bmw
+ 2 Series,2018,16998,Manual,5898,Petrol,145,42.2,1.5,bmw
+ 2 Series,2015,18998,Semi-Auto,24859,Petrol,260,37.2,3,bmw
+ 2 Series,2019,16998,Manual,3935,Petrol,150,40.9,1.5,bmw
+ 3 Series,2017,18995,Semi-Auto,23505,Diesel,145,64.2,2,bmw
+ 2 Series,2014,11999,Manual,31289,Diesel,30,62.8,2,bmw
+ 2 Series,2014,11999,Manual,31289,Diesel,30,62.8,2,bmw
+ 2 Series,2018,17498,Semi-Auto,5346,Petrol,145,39.8,1.5,bmw
+ X1,2017,18998,Semi-Auto,32217,Diesel,145,55.4,2,bmw
+ 3 Series,2014,12998,Manual,31826,Diesel,125,57.6,2,bmw
+ X4,2016,20998,Semi-Auto,62862,Diesel,205,47.9,3,bmw
+ 3 Series,2017,14498,Semi-Auto,38328,Petrol,150,51.4,2,bmw
+ 5 Series,2018,25998,Semi-Auto,30810,Diesel,150,60.1,3,bmw
+ 1 Series,2019,19498,Semi-Auto,9739,Diesel,145,67.3,2,bmw
+ X1,2017,18998,Semi-Auto,28686,Diesel,125,57.6,2,bmw
+ 2 Series,2018,14998,Manual,20001,Petrol,150,50.4,1.5,bmw
+ 8 Series,2019,69898,Automatic,4075,Petrol,145,26.7,3,bmw
+ 3 Series,2019,29998,Semi-Auto,8765,Petrol,145,41.5,2,bmw
+ 8 Series,2019,84898,Semi-Auto,3185,Petrol,145,24.4,4.4,bmw
+ M4,2019,44898,Semi-Auto,8124,Petrol,145,34,3,bmw
+ X5,2016,32998,Automatic,12525,Diesel,200,47.1,3,bmw
+ 5 Series,2019,30998,Semi-Auto,11675,Diesel,145,56.5,3,bmw
+ 2 Series,2018,17998,Semi-Auto,5877,Petrol,145,40.9,1.5,bmw
+ 3 Series,2019,25898,Semi-Auto,11917,Diesel,150,52.3,2,bmw
+ 3 Series,2019,28898,Semi-Auto,1250,Petrol,145,42.2,2,bmw
+ 3 Series,2017,19898,Semi-Auto,40238,Diesel,145,53.3,3,bmw
+ 5 Series,2017,23898,Semi-Auto,11896,Diesel,30,65.7,2,bmw
+ 1 Series,2017,17498,Semi-Auto,17640,Diesel,145,65.7,2,bmw
+ 2 Series,2016,12498,Manual,16793,Petrol,30,57.6,1.5,bmw
+ 3 Series,2017,17998,Semi-Auto,32000,Diesel,145,62.8,2,bmw
+ 7 Series,2018,25998,Semi-Auto,22892,Petrol,145,41.5,3,bmw
+ 8 Series,2019,67898,Semi-Auto,7903,Diesel,145,38.2,3,bmw
+ 1 Series,2017,20498,Semi-Auto,16875,Petrol,145,39.8,3,bmw
+ 4 Series,2019,21998,Semi-Auto,11032,Diesel,145,65.7,2,bmw
+ 1 Series,2018,15498,Manual,5953,Petrol,150,53.3,1.5,bmw
+ 1 Series,2017,13698,Semi-Auto,12102,Diesel,0,78.5,1.5,bmw
+ 5 Series,2017,23998,Semi-Auto,13970,Diesel,145,65.7,2,bmw
+ 6 Series,2016,22798,Semi-Auto,19366,Petrol,260,36.7,3,bmw
+ M4,2018,36498,Semi-Auto,7732,Petrol,145,34,3,bmw
+ X1,2017,19498,Semi-Auto,18798,Diesel,145,55.4,2,bmw
+ 2 Series,2017,15998,Semi-Auto,30330,Diesel,145,64.2,2,bmw
+ 4 Series,2018,19498,Semi-Auto,27198,Diesel,145,65.7,2,bmw
+ 1 Series,2017,14498,Manual,28831,Diesel,145,65.7,2,bmw
+ X1,2014,9998,Semi-Auto,68647,Diesel,160,52.3,2,bmw
+ 1 Series,2017,20250,Semi-Auto,20336,Petrol,200,39.8,3,bmw
+ 6 Series,2016,18737,Automatic,37868,Diesel,160,51.4,3,bmw
+ 3 Series,2017,20498,Automatic,17521,Diesel,145,53.3,3,bmw
+ 3 Series,2016,17298,Semi-Auto,27985,Hybrid,0,134.5,2,bmw
+ 1 Series,2014,9460,Manual,53872,Diesel,30,65.7,2,bmw
+ 3 Series,2013,10850,Automatic,73271,Diesel,145,55.4,3,bmw
+ X5,2015,23491,Automatic,43271,Diesel,205,47.9,2,bmw
+ 2 Series,2018,16798,Manual,14534,Diesel,145,57.7,1.5,bmw
+ 3 Series,2019,23498,Automatic,9117,Diesel,145,54.3,2,bmw
+ 5 Series,2016,17498,Semi-Auto,29823,Diesel,160,51.4,3,bmw
+ 1 Series,2015,11950,Semi-Auto,67500,Diesel,20,67.3,2,bmw
+ X4,2016,21995,Automatic,38900,Diesel,145,54.3,2,bmw
+ 1 Series,2016,13950,Semi-Auto,40000,Diesel,20,67.3,2,bmw
+ 3 Series,2015,15195,Semi-Auto,56000,Diesel,145,56.5,2,bmw
+ 5 Series,2014,15495,Semi-Auto,51565,Diesel,160,51.4,2,bmw
+ X2,2019,23890,Semi-Auto,5743,Petrol,145,38.7,2,bmw
+ 1 Series,2016,11498,Manual,68985,Diesel,20,68.9,2,bmw
+ 3 Series,2018,17498,Semi-Auto,16149,Petrol,145,51.4,1.5,bmw
+ M2,2019,48898,Semi-Auto,25,Petrol,145,29.1,3,bmw
+ 5 Series,2017,24498,Semi-Auto,20657,Diesel,145,60.1,2,bmw
+ X1,2016,16998,Manual,13612,Diesel,125,60.1,2,bmw
+ X5,2019,58898,Semi-Auto,10,Diesel,145,37.7,3,bmw
+ X4,2020,43898,Semi-Auto,2679,Petrol,145,26.9,3,bmw
+ 1 Series,2016,18998,Manual,24997,Petrol,260,36.2,3,bmw
+ X5,2019,49998,Semi-Auto,7101,Diesel,145,37.7,3,bmw
+ 2 Series,2015,19898,Semi-Auto,11711,Petrol,260,37.2,3,bmw
+ 5 Series,2017,23898,Semi-Auto,46954,Diesel,145,60.1,3,bmw
+ M4,2019,45898,Semi-Auto,25,Petrol,145,34,3,bmw
+ 1 Series,2016,17898,Manual,26447,Petrol,300,35.3,3,bmw
+ X1,2016,20998,Semi-Auto,26821,Petrol,160,44.8,2,bmw
+ 1 Series,2017,15498,Manual,19217,Petrol,150,52.3,1.5,bmw
+ i3,2017,19998,Automatic,41146,Hybrid,0,470.8,0,bmw
+ 3 Series,2017,19998,Semi-Auto,24059,Diesel,150,53.3,3,bmw
+ i3,2017,21898,Automatic,10839,Hybrid,0,470.8,0,bmw
+ 3 Series,2019,26898,Semi-Auto,10707,Diesel,150,52.3,2,bmw
+ 3 Series,2019,23298,Semi-Auto,10785,Diesel,150,54.3,2,bmw
+ 3 Series,2019,29998,Semi-Auto,10035,Petrol,145,41.5,2,bmw
+ M4,2019,47898,Semi-Auto,5650,Petrol,145,32.5,3,bmw
+ 2 Series,2019,23898,Automatic,6375,Diesel,145,61.4,2,bmw
+ 4 Series,2019,30898,Semi-Auto,6123,Diesel,150,49.6,3,bmw
+ 6 Series,2014,17898,Semi-Auto,64215,Diesel,160,49.6,3,bmw
+ X2,2019,27898,Semi-Auto,3770,Diesel,145,50.4,2,bmw
+ X5,2018,36898,Automatic,33012,Petrol,150,29.1,4.4,bmw
+ 3 Series,2017,19898,Semi-Auto,30824,Hybrid,140,134.5,2,bmw
+ M4,2019,40950,Semi-Auto,19322,Petrol,150,34,3,bmw
+ X1,2017,17900,Manual,34625,Diesel,150,60.1,2,bmw
+ 4 Series,2015,13995,Manual,33755,Petrol,160,44.8,2,bmw
+ 3 Series,2013,10200,Manual,56423,Petrol,200,40.4,2,bmw
+ 5 Series,2017,21440,Semi-Auto,34779,Diesel,150,62.8,2,bmw
+ 5 Series,2016,18385,Semi-Auto,45356,Diesel,160,51.4,3,bmw
+ 4 Series,2018,21840,Semi-Auto,10291,Diesel,150,65.7,2,bmw
+ 3 Series,2015,16480,Semi-Auto,57377,Diesel,165,51.4,3,bmw
+ 5 Series,2016,15485,Semi-Auto,50492,Diesel,30,62.8,2,bmw
+ 5 Series,2019,26798,Semi-Auto,16128,Diesel,145,60.1,2,bmw
+ 3 Series,2019,32995,Manual,612,Diesel,145,54.3,2,bmw
+ 4 Series,2016,23990,Semi-Auto,22254,Petrol,200,41.5,3,bmw
+ 2 Series,2016,21490,Semi-Auto,20348,Petrol,200,39.8,3,bmw
+ X3,2019,39500,Semi-Auto,1704,Diesel,145,54.3,2,bmw
+ X3,2019,39500,Semi-Auto,105,Diesel,145,54.3,2,bmw
+ X3,2019,36900,Semi-Auto,2367,Diesel,145,54.3,2,bmw
+ X2,2018,23900,Semi-Auto,3391,Diesel,145,61.4,2,bmw
+ 3 Series,2018,20000,Semi-Auto,17892,Diesel,145,60.1,2,bmw
+ X7,2019,74990,Semi-Auto,9200,Diesel,145,31.4,3,bmw
+ X5,2019,54900,Semi-Auto,10,Diesel,150,37.7,3,bmw
+ X1,2017,17790,Semi-Auto,36885,Diesel,125,60.1,2,bmw
+ 6 Series,2019,32000,Semi-Auto,2500,Petrol,150,42.8,2,bmw
+ X1,2017,21998,Semi-Auto,5020,Diesel,145,60.1,2,bmw
+ 1 Series,2016,13998,Manual,19188,Diesel,20,70.6,1.5,bmw
+ 1 Series,2019,16500,Manual,5450,Diesel,145,72.4,1.5,bmw
+ 3 Series,2019,34000,Semi-Auto,4650,Diesel,145,47.9,3,bmw
+ 5 Series,2019,29000,Semi-Auto,4727,Diesel,145,62.8,2,bmw
+ 3 Series,2019,32990,Semi-Auto,5400,Diesel,145,49.6,2,bmw
+ 3 Series,2019,30000,Manual,5385,Diesel,145,54.3,2,bmw
+ 7 Series,2016,33000,Semi-Auto,18190,Petrol,200,40.4,3,bmw
+ 3 Series,2019,35000,Semi-Auto,7685,Diesel,145,48.7,2,bmw
+ 1 Series,2017,14898,Manual,28133,Diesel,145,65.7,2,bmw
+ 5 Series,2019,29998,Semi-Auto,5000,Diesel,145,62.8,2,bmw
+ 4 Series,2019,28898,Semi-Auto,5000,Petrol,145,48.7,2,bmw
+ 3 Series,2019,26498,Semi-Auto,16151,Diesel,145,48.7,2,bmw
+ X5,2014,18998,Automatic,84512,Diesel,205,47.9,2,bmw
+ 1 Series,2013,6998,Manual,57125,Petrol,150,49.6,1.6,bmw
+ X2,2018,22898,Semi-Auto,21150,Petrol,145,38.7,2,bmw
+ 3 Series,2016,18898,Automatic,13493,Petrol,160,44.1,2,bmw
+ X1,2017,19498,Automatic,27490,Diesel,145,57.6,2,bmw
+ 5 Series,2019,29898,Semi-Auto,7730,Diesel,145,60.1,2,bmw
+ 1 Series,2019,25898,Manual,3000,Petrol,145,41.5,1.5,bmw
+ 3 Series,2019,29998,Manual,5000,Diesel,145,54.3,2,bmw
+ 3 Series,2018,21898,Semi-Auto,6425,Petrol,145,48.7,2,bmw
+ X3,2019,53898,Semi-Auto,6520,Petrol,145,24.8,3,bmw
+ 3 Series,2019,23898,Automatic,11603,Diesel,145,52.3,2,bmw
+ 1 Series,2019,19598,Semi-Auto,11308,Diesel,145,67.3,2,bmw
+ 1 Series,2019,18998,Semi-Auto,10974,Diesel,145,48.7,2,bmw
+ 1 Series,2016,15498,Semi-Auto,35340,Diesel,30,65.7,2,bmw
+ 4 Series,2019,29990,Semi-Auto,10013,Diesel,145,49.6,3,bmw
+ 4 Series,2019,29990,Semi-Auto,6644,Diesel,145,49.6,3,bmw
+ 1 Series,2019,33500,Semi-Auto,5354,Diesel,145,48.7,2,bmw
+ 6 Series,2018,28495,Semi-Auto,21525,Diesel,145,49.6,3,bmw
+ X1,2015,16900,Semi-Auto,42530,Diesel,125,57.6,2,bmw
+ 5 Series,2019,25500,Automatic,1032,Diesel,145,65.7,2,bmw
+ X2,2018,23750,Semi-Auto,15093,Diesel,145,58.9,2,bmw
+ 3 Series,2019,26390,Semi-Auto,5288,Diesel,145,57.7,2,bmw
+ 4 Series,2019,25000,Semi-Auto,10996,Diesel,145,60.1,2,bmw
+ 1 Series,2019,18990,Manual,6615,Diesel,145,70.6,1.5,bmw
+ 1 Series,2019,18900,Manual,5379,Diesel,145,70.6,1.5,bmw
+ M3,2017,38000,Semi-Auto,14894,Petrol,300,34,3,bmw
+ X2,2019,23000,Semi-Auto,929,Petrol,145,40.4,2,bmw
+ 3 Series,2017,19990,Semi-Auto,25212,Diesel,145,62.8,2,bmw
+ X4,2019,44000,Semi-Auto,3253,Petrol,145,26.9,3,bmw
+ 4 Series,2019,27000,Semi-Auto,1400,Diesel,145,65.7,2,bmw
+ 1 Series,2019,34990,Semi-Auto,4020,Diesel,145,48.7,2,bmw
+ X1,2019,28500,Manual,105,Diesel,145,68.9,2,bmw
+ X1,2019,31490,Manual,105,Diesel,145,60.1,2,bmw
+ X1,2019,30900,Semi-Auto,678,Diesel,145,65.7,2,bmw
+ X1,2016,19850,Semi-Auto,14542,Diesel,125,60.1,2,bmw
+ X1,2016,18490,Manual,19064,Diesel,125,60.1,2,bmw
+ 5 Series,2018,27990,Semi-Auto,18327,Diesel,145,60.1,3,bmw
+ X1,2019,22500,Manual,1272,Petrol,145,54.3,1.5,bmw
+ X4,2018,34000,Semi-Auto,935,Diesel,145,42.8,2,bmw
+ X1,2016,19000,Semi-Auto,15605,Diesel,125,60.1,2,bmw
+ 1 Series,2019,25490,Semi-Auto,5379,Petrol,145,39.8,3,bmw
+ X3,2016,21000,Semi-Auto,15989,Diesel,145,54.3,2,bmw
+ X3,2016,19490,Semi-Auto,43688,Diesel,145,54.3,2,bmw
+ 2 Series,2018,16998,Manual,12792,Diesel,150,51.4,2,bmw
+ 3 Series,2017,20898,Semi-Auto,17131,Diesel,150,64.2,2,bmw
+ X4,2019,33898,Semi-Auto,10792,Diesel,150,42.8,2,bmw
+ X3,2017,24500,Semi-Auto,12674,Diesel,145,54.3,2,bmw
+ 2 Series,2019,22500,Semi-Auto,5058,Petrol,145,50.4,2,bmw
+ 3 Series,2018,24990,Semi-Auto,13271,Diesel,150,53.3,3,bmw
+ i8,2019,67500,Automatic,6000,Hybrid,140,141.2,1.5,bmw
+ X1,2016,19295,Semi-Auto,13049,Diesel,125,57.6,2,bmw
+ 2 Series,2015,14998,Semi-Auto,29809,Diesel,20,68.9,2,bmw
+ 7 Series,2019,48898,Semi-Auto,5000,Petrol,145,34.5,3,bmw
+ 2 Series,2016,14998,Semi-Auto,32274,Petrol,125,51.4,1.5,bmw
+ 1 Series,2013,10998,Semi-Auto,41501,Diesel,30,64.2,2,bmw
+ 3 Series,2016,13998,Manual,47274,Petrol,200,41.5,2,bmw
+ 3 Series,2016,13498,Semi-Auto,45341,Diesel,0,74.3,2,bmw
+ X3,2015,16998,Semi-Auto,73312,Diesel,145,54.3,2,bmw
+ 2 Series,2019,27500,Automatic,3286,Petrol,145,39.8,3,bmw
+ 2 Series,2019,22000,Manual,3266,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22000,Manual,2560,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,21500,Manual,4067,Petrol,145,52.3,1.5,bmw
+ 5 Series,2019,30000,Semi-Auto,5479,Petrol,145,50.4,2,bmw
+ 5 Series,2019,36500,Semi-Auto,4971,Diesel,145,55.4,2,bmw
+ 2 Series,2019,22990,Manual,3205,Petrol,145,52.3,1.5,bmw
+ 3 Series,2019,32990,Semi-Auto,9503,Diesel,145,49.6,2,bmw
+ i8,2017,48898,Automatic,36127,Hybrid,0,134.5,1.5,bmw
+ X1,2016,20900,Semi-Auto,15537,Petrol,165,44.8,2,bmw
+ 2 Series,2016,15490,Manual,7390,Petrol,165,44.8,2,bmw
+ 1 Series,2019,21900,Manual,917,Petrol,150,44.8,1.5,bmw
+ 1 Series,2019,22900,Manual,969,Diesel,150,68.9,2,bmw
+ 7 Series,2019,47000,Semi-Auto,5113,Diesel,145,44.1,3,bmw
+ X3,2019,33990,Semi-Auto,11,Diesel,145,54.3,2,bmw
+ 3 Series,2017,23500,Semi-Auto,21798,Diesel,145,49.6,3,bmw
+ 3 Series,2019,22000,Semi-Auto,10300,Diesel,145,55.4,2,bmw
+ X5,2019,52500,Semi-Auto,5597,Diesel,145,37.7,3,bmw
+ 5 Series,2019,26000,Semi-Auto,12209,Diesel,145,62.8,2,bmw
+ 1 Series,2019,23000,Semi-Auto,1956,Diesel,145,60.1,2,bmw
+ 3 Series,2019,24898,Semi-Auto,13125,Diesel,145,52.3,2,bmw
+ 1 Series,2016,15498,Manual,20233,Diesel,30,62.8,2,bmw
+ 1 Series,2017,14998,Semi-Auto,48972,Diesel,150,65.7,2,bmw
+ X5,2017,36898,Automatic,28193,Petrol,150,29.1,4.4,bmw
+ 7 Series,2019,46898,Semi-Auto,7200,Diesel,150,42.2,3,bmw
+ M5,2019,62898,Semi-Auto,4200,Petrol,150,26.9,4.4,bmw
+ 4 Series,2016,21898,Semi-Auto,10000,Diesel,160,52.3,3,bmw
+ 2 Series,2018,21498,Semi-Auto,1749,Diesel,145,47.1,2,bmw
+ 3 Series,2018,25990,Semi-Auto,8344,Diesel,145,53.3,3,bmw
+ X6,2019,64900,Semi-Auto,7200,Diesel,145,33.2,3,bmw
+ 4 Series,2020,27490,Semi-Auto,100,Diesel,145,60.1,2,bmw
+ 4 Series,2020,28990,Semi-Auto,100,Diesel,145,52.3,3,bmw
+ 4 Series,2020,30750,Semi-Auto,100,Diesel,145,50.4,3,bmw
+ 3 Series,2016,16690,Semi-Auto,30271,Diesel,145,53.3,3,bmw
+ 2 Series,2017,16998,Semi-Auto,25544,Diesel,145,64.2,2,bmw
+ 5 Series,2017,23998,Semi-Auto,13373,Diesel,145,65.7,2,bmw
+ 4 Series,2019,21998,Semi-Auto,17417,Diesel,145,65.7,2,bmw
+ 2 Series,2019,16998,Manual,7201,Petrol,150,42.8,1.5,bmw
+ 2 Series,2017,16798,Semi-Auto,23843,Diesel,145,64.2,2,bmw
+ 3 Series,2016,11998,Semi-Auto,78980,Diesel,30,70.6,2,bmw
+ 1 Series,2019,17998,Manual,6047,Petrol,145,56.5,1.5,bmw
+ 3 Series,2019,23298,Semi-Auto,14320,Diesel,145,54.3,2,bmw
+ 5 Series,2017,24298,Semi-Auto,13863,Diesel,145,60.1,2,bmw
+ 2 Series,2018,19990,Semi-Auto,5600,Diesel,145,49.6,2,bmw
+ 8 Series,2019,72990,Semi-Auto,8200,Petrol,145,26.7,4.4,bmw
+ 7 Series,2019,42990,Semi-Auto,9931,Diesel,145,44.1,3,bmw
+ 5 Series,2013,12791,Semi-Auto,55642,Diesel,145,55.4,2,bmw
+ 1 Series,2017,14991,Manual,20847,Petrol,145,52.3,1.5,bmw
+ 2 Series,2016,14498,Manual,16735,Diesel,20,74.3,1.5,bmw
+ 3 Series,2018,16998,Semi-Auto,21879,Petrol,150,51.4,1.5,bmw
+ 2 Series,2016,20990,Semi-Auto,21924,Petrol,260,37.2,3,bmw
+ 3 Series,2015,15990,Manual,43574,Petrol,200,39.8,2,bmw
+ X2,2019,24500,Semi-Auto,10112,Diesel,145,61.4,2,bmw
+ X4,2019,35490,Semi-Auto,6250,Diesel,145,42.8,2,bmw
+ X3,2019,38900,Semi-Auto,3302,Diesel,145,48.7,3,bmw
+ 3 Series,2018,17620,Automatic,20461,Diesel,145,60.1,2,bmw
+ 3 Series,2017,19991,Semi-Auto,27123,Diesel,145,62.8,2,bmw
+ 2 Series,2015,11991,Manual,52656,Diesel,30,62.8,2,bmw
+ 3 Series,2016,19998,Semi-Auto,26711,Diesel,160,51.4,3,bmw
+ 3 Series,2017,15998,Semi-Auto,15931,Petrol,125,51.4,2,bmw
+ X1,2016,18998,Manual,10935,Diesel,125,58.9,2,bmw
+ 3 Series,2019,26998,Semi-Auto,13268,Diesel,145,48.7,2,bmw
+ 2 Series,2019,20498,Semi-Auto,6195,Petrol,145,47.9,2,bmw
+ 2 Series,2015,11998,Semi-Auto,30738,Diesel,20,68.9,2,bmw
+ 2 Series,2019,18498,Semi-Auto,4079,Petrol,150,39.8,1.5,bmw
+ X3,2015,14998,Semi-Auto,34348,Diesel,150,55.4,2,bmw
+ 3 Series,2018,21998,Semi-Auto,14008,Diesel,145,62.8,2,bmw
+ 1 Series,2016,18498,Semi-Auto,36523,Petrol,205,39.8,3,bmw
+ 3 Series,2015,15998,Semi-Auto,47812,Diesel,160,51.4,3,bmw
+ Z4,2014,13498,Manual,22080,Petrol,205,41.5,2,bmw
+ 5 Series,2015,17998,Semi-Auto,41858,Diesel,200,48.7,3,bmw
+ X4,2019,33998,Semi-Auto,4231,Diesel,150,42.8,2,bmw
+ 1 Series,2019,18998,Manual,12250,Diesel,150,70.6,1.5,bmw
+ 1 Series,2019,21898,Manual,4100,Petrol,150,41.5,1.5,bmw
+ 3 Series,2018,20140,Automatic,2674,Diesel,145,64.2,2,bmw
+ 4 Series,2018,22991,Semi-Auto,10990,Diesel,145,65.7,2,bmw
+ X5,2015,19991,Automatic,62839,Diesel,200,47.9,3,bmw
+ 1 Series,2016,16998,Manual,21076,Petrol,300,35.3,3,bmw
+ 3 Series,2017,11498,Manual,51299,Petrol,125,52.3,1.5,bmw
+ 2 Series,2015,14298,Semi-Auto,25970,Diesel,125,58.9,2,bmw
+ 3 Series,2019,26498,Semi-Auto,11504,Petrol,150,41.5,2,bmw
+ 1 Series,2016,14998,Semi-Auto,25253,Petrol,125,54.3,1.5,bmw
+ X3,2015,18298,Semi-Auto,58779,Diesel,145,54.3,2,bmw
+ 5 Series,2019,27698,Automatic,8722,Diesel,145,60.1,2,bmw
+ 3 Series,2015,12498,Manual,32082,Petrol,125,52.3,1.5,bmw
+ Z4,2015,13498,Semi-Auto,48444,Petrol,200,41.5,2,bmw
+ 2 Series,2019,18298,Semi-Auto,1230,Petrol,145,50.4,2,bmw
+ 2 Series,2017,10000,Manual,51493,Petrol,30,55.4,1.5,bmw
+ 3 Series,2015,13991,Manual,37373,Diesel,30,64.2,2,bmw
+ 3 Series,2016,17750,Manual,15082,Petrol,200,41.5,2,bmw
+ 3 Series,2018,21490,Semi-Auto,18385,Petrol,145,48.7,2,bmw
+ X1,2013,7998,Manual,64698,Diesel,160,51.4,2,bmw
+ X1,2016,17998,Manual,14300,Diesel,125,58.9,2,bmw
+ 4 Series,2015,13198,Manual,62477,Diesel,30,62.8,2,bmw
+ 2 Series,2017,16498,Semi-Auto,24354,Diesel,145,64.2,2,bmw
+ X6,2017,30998,Semi-Auto,21756,Diesel,145,47.1,3,bmw
+ 2 Series,2019,24998,Semi-Auto,8555,Diesel,145,46.3,2,bmw
+ 3 Series,2017,13998,Manual,37323,Diesel,150,67.3,2,bmw
+ 3 Series,2013,8490,Manual,68578,Diesel,30,61.4,2,bmw
+ 4 Series,2018,21500,Semi-Auto,768,Diesel,145,65.7,2,bmw
+ 2 Series,2015,15500,Semi-Auto,25180,Diesel,20,68.9,2,bmw
+ 5 Series,2017,22000,Semi-Auto,30109,Diesel,150,65.7,2,bmw
+ 3 Series,2017,18998,Semi-Auto,30355,Diesel,145,64.2,2,bmw
+ 1 Series,2017,13995,Semi-Auto,18124,Diesel,145,70.6,2,bmw
+ X3,2014,14495,Semi-Auto,44000,Diesel,165,50.4,2,bmw
+ 3 Series,2013,7495,Manual,83000,Diesel,30,62.8,2,bmw
+ X3,2017,20495,Semi-Auto,33275,Diesel,150,54.3,2,bmw
+ 3 Series,2019,29998,Semi-Auto,4918,Diesel,150,52.3,2,bmw
+ 2 Series,2017,16498,Semi-Auto,27811,Diesel,145,64.2,2,bmw
+ 2 Series,2017,17498,Semi-Auto,19307,Diesel,145,64.2,2,bmw
+ 2 Series,2017,17498,Semi-Auto,21809,Diesel,145,64.2,2,bmw
+ 2 Series,2017,16798,Semi-Auto,25884,Diesel,145,64.2,2,bmw
+ X3,2016,20998,Semi-Auto,25574,Diesel,145,54.3,2,bmw
+ 3 Series,2018,19998,Semi-Auto,4807,Diesel,145,64.2,2,bmw
+ X3,2016,16998,Semi-Auto,63589,Diesel,145,54.3,2,bmw
+ 1 Series,2016,14298,Manual,22265,Diesel,20,70.6,1.5,bmw
+ 1 Series,2016,12998,Semi-Auto,31879,Diesel,0,78.5,1.5,bmw
+ 4 Series,2017,16998,Semi-Auto,64473,Diesel,125,58.9,2,bmw
+ 2 Series,2016,11698,Manual,36250,Diesel,30,65.7,2,bmw
+ 2 Series,2015,14498,Semi-Auto,19236,Petrol,145,47.9,2,bmw
+ X1,2017,18698,Semi-Auto,41384,Diesel,145,55.4,2,bmw
+ X5,2015,23421,Automatic,31526,Diesel,200,47.9,3,bmw
+ 3 Series,2017,21998,Semi-Auto,30963,Diesel,145,53.3,3,bmw
+ 5 Series,2018,22498,Semi-Auto,31660,Diesel,145,62.8,2,bmw
+ 2 Series,2017,17298,Semi-Auto,23752,Diesel,145,64.2,2,bmw
+ 1 Series,2015,11995,Manual,38000,Petrol,125,52.3,1.5,bmw
+ 5 Series,2016,16498,Semi-Auto,32298,Diesel,30,62.8,2,bmw
+ 1 Series,2015,16990,Automatic,35046,Petrol,235,37.7,3,bmw
+ 3 Series,2017,19547,Automatic,29184,Diesel,145,51.4,3,bmw
+ 3 Series,2016,15230,Automatic,46871,Diesel,145,56.5,3,bmw
+ 1 Series,2016,17600,Semi-Auto,31179,Petrol,235,37.7,3,bmw
+ X1,2016,16597,Automatic,47277,Diesel,145,55.4,2,bmw
+ 3 Series,2017,20197,Automatic,33443,Diesel,145,53.3,3,bmw
+ 4 Series,2016,16380,Automatic,39563,Diesel,30,65.7,2,bmw
+ 3 Series,2016,14991,Semi-Auto,20923,Diesel,20,70.6,2,bmw
+ 2 Series,2018,19995,Automatic,12272,Petrol,145,47.9,2,bmw
+ 1 Series,2013,9990,Manual,29000,Petrol,145,48.7,2,bmw
+ 3 Series,2017,19995,Semi-Auto,34634,Diesel,150,53.3,3,bmw
+ X1,2017,19798,Semi-Auto,21700,Diesel,145,55.4,2,bmw
+ X4,2019,33998,Semi-Auto,14404,Diesel,150,42.8,2,bmw
+ 3 Series,2019,24898,Semi-Auto,11249,Diesel,150,52.3,2,bmw
+ 3 Series,2016,16500,Semi-Auto,27444,Diesel,125,60.1,2,bmw
+ 3 Series,2016,16750,Semi-Auto,39750,Diesel,165,51.4,3,bmw
+ 5 Series,2016,16250,Semi-Auto,43000,Diesel,30,62.8,2,bmw
+ 3 Series,2013,11950,Semi-Auto,88000,Diesel,125,57.6,3,bmw
+ X1,2017,20498,Semi-Auto,23651,Diesel,125,57.6,2,bmw
+ 2 Series,2014,13998,Manual,22086,Diesel,125,58.9,2,bmw
+ 1 Series,2019,19998,Semi-Auto,10027,Petrol,145,47.9,2,bmw
+ 2 Series,2018,22998,Semi-Auto,27542,Petrol,145,39.8,3,bmw
+ X3,2016,20000,Semi-Auto,34334,Diesel,150,54.3,2,bmw
+ X1,2018,23295,Semi-Auto,11570,Petrol,150,44.8,2,bmw
+ 3 Series,2019,25990,Semi-Auto,2980,Diesel,150,57.7,2,bmw
+ 3 Series,2015,19995,Semi-Auto,23338,Petrol,205,41.5,3,bmw
+ X3,2019,37900,Semi-Auto,7776,Diesel,150,48.7,3,bmw
+ 5 Series,2013,10750,Semi-Auto,60611,Diesel,125,60.1,2,bmw
+ 3 Series,2013,9995,Semi-Auto,66000,Diesel,145,53.3,2,bmw
+ X5,2017,30990,Automatic,31536,Diesel,200,47.1,3,bmw
+ X6,2016,26990,Semi-Auto,32711,Diesel,200,47.1,3,bmw
+ 2 Series,2016,12998,Manual,20565,Diesel,0,74.3,1.5,bmw
+ 3 Series,2015,18498,Semi-Auto,27855,Diesel,160,51.4,3,bmw
+ X1,2016,17498,Manual,15413,Diesel,125,58.9,2,bmw
+ 2 Series,2017,16498,Manual,29117,Diesel,145,62.8,2,bmw
+ 4 Series,2018,23998,Semi-Auto,8524,Diesel,150,52.3,3,bmw
+ 3 Series,2013,10298,Semi-Auto,51645,Diesel,30,62.8,2,bmw
+ 3 Series,2016,16698,Manual,14518,Diesel,125,58.9,2,bmw
+ 4 Series,2016,16807,Automatic,39218,Diesel,30,65.7,2,bmw
+ 5 Series,2017,17985,Semi-Auto,29337,Diesel,125,60.1,2,bmw
+ 4 Series,2016,22495,Automatic,13295,Petrol,260,37.2,3,bmw
+ 3 Series,2019,26885,Semi-Auto,11751,Petrol,145,42.2,2,bmw
+ 2 Series,2015,11495,Manual,41388,Diesel,20,74.3,1.5,bmw
+ 4 Series,2016,17785,Automatic,37032,Diesel,125,58.9,2,bmw
+ 4 Series,2015,17495,Semi-Auto,34802,Petrol,235,39.2,3,bmw
+ 2 Series,2017,18950,Automatic,23295,Petrol,200,39.8,3,bmw
+ X6,2018,33450,Automatic,35706,Diesel,145,47.1,3,bmw
+ 1 Series,2016,10450,Semi-Auto,52562,Diesel,0,78.5,1.5,bmw
+ 4 Series,2014,14450,Manual,27405,Petrol,165,44.8,2,bmw
+ 2 Series,2018,16750,Manual,13052,Diesel,145,64.2,2,bmw
+ 3 Series,2017,20990,Semi-Auto,19842,Diesel,160,51.4,3,bmw
+ 3 Series,2014,10990,Manual,65077,Diesel,30,61.4,2,bmw
+ X3,2013,5299,Semi-Auto,26000,Diesel,165,50.4,2,bmw
+ 3 Series,2017,18985,Semi-Auto,28173,Hybrid,0,134.5,2,bmw
+ X1,2018,22995,Automatic,12848,Petrol,145,44.8,2,bmw
+ 2 Series,2018,19995,Automatic,11805,Hybrid,135,135.5,1.5,bmw
+ 5 Series,2017,22995,Automatic,17117,Diesel,145,65.7,2,bmw
+ 3 Series,2015,11750,Semi-Auto,60210,Diesel,125,58.9,2,bmw
+ 4 Series,2018,21990,Semi-Auto,24118,Diesel,150,65.7,2,bmw
+ 4 Series,2014,14750,Semi-Auto,60212,Diesel,125,58.9,2,bmw
+ 1 Series,2013,13990,Semi-Auto,38748,Petrol,235,37.7,3,bmw
+ 5 Series,2018,22990,Automatic,23891,Diesel,145,68.9,2,bmw
+ 5 Series,2018,22750,Semi-Auto,30500,Diesel,145,68.9,2,bmw
+ 3 Series,2014,10450,Manual,51030,Diesel,30,62.8,2,bmw
+ 3 Series,2013,12990,Semi-Auto,54073,Diesel,125,57.6,3,bmw
+ M4,2017,34950,Semi-Auto,20750,Petrol,300,34,3,bmw
+ X1,2015,9990,Manual,43877,Diesel,165,51.4,2,bmw
+ 4 Series,2014,14990,Semi-Auto,43000,Diesel,150,56.5,2,bmw
+ 3 Series,2015,13350,Semi-Auto,54695,Diesel,125,58.9,2,bmw
+ 3 Series,2017,13995,Manual,25345,Petrol,150,48.7,2,bmw
+ 5 Series,2014,13995,Semi-Auto,80500,Diesel,125,57.6,2,bmw
+ 6 Series,2017,23750,Automatic,25338,Diesel,200,49.6,3,bmw
+ 3 Series,2015,11490,Automatic,57855,Petrol,200,43.5,2,bmw
+ X4,2014,17450,Automatic,67975,Diesel,200,47.9,3,bmw
+ X6,2018,36498,Semi-Auto,4015,Diesel,145,47.1,3,bmw
+ 3 Series,2018,21498,Semi-Auto,20369,Diesel,145,60.1,2,bmw
+ 3 Series,2013,10995,Manual,27000,Diesel,30,61.4,2,bmw
+ X5,2017,32498,Automatic,22306,Diesel,145,47.1,3,bmw
+ 4 Series,2015,19898,Semi-Auto,21803,Diesel,165,49.6,3,bmw
+ 7 Series,2017,26998,Semi-Auto,34017,Diesel,125,57.6,3,bmw
+ 5 Series,2016,11995,Manual,69850,Diesel,30,65.7,2,bmw
+ 1 Series,2013,8295,Manual,71797,Diesel,30,65.7,2,bmw
+ 3 Series,2018,18995,Semi-Auto,21010,Diesel,150,62.8,2,bmw
+ 6 Series,2016,22495,Semi-Auto,30252,Diesel,200,49.6,3,bmw
+ 3 Series,2017,18495,Semi-Auto,29999,Diesel,145,64.2,2,bmw
+ 4 Series,2017,18495,Automatic,33683,Diesel,30,65.7,2,bmw
+ X5,2013,21990,Automatic,64979,Diesel,200,45.6,3,bmw
+ X1,2017,17990,Semi-Auto,36687,Diesel,125,57.6,2,bmw
+ 4 Series,2015,13490,Manual,73581,Diesel,30,62.8,2,bmw
+ 3 Series,2015,13990,Automatic,37087,Diesel,125,61.4,2,bmw
+ X5,2014,20490,Automatic,38000,Diesel,200,45.6,3,bmw
+ 5 Series,2016,16460,Semi-Auto,32998,Diesel,125,60.1,2,bmw
+ 3 Series,2015,17190,Automatic,34089,Diesel,160,51.4,3,bmw
+ 3 Series,2014,12795,Semi-Auto,63592,Diesel,125,60.1,2,bmw
+ 3 Series,2019,26998,Semi-Auto,14572,Diesel,145,48.7,2,bmw
+ 6 Series,2019,52500,Automatic,9000,Diesel,145,42.2,2,bmw
+ X1,2017,16995,Semi-Auto,22000,Diesel,145,65.7,2,bmw
+ X1,2017,14995,Manual,33600,Diesel,150,68.9,2,bmw
+ X1,2016,17495,Manual,25000,Diesel,125,58.9,2,bmw
+ 5 Series,2014,14995,Semi-Auto,42313,Diesel,145,55.4,3,bmw
+ X4,2018,33998,Semi-Auto,14777,Diesel,145,42.8,2,bmw
+ 3 Series,2018,26998,Semi-Auto,1426,Petrol,145,41.5,3,bmw
+ M6,2016,35898,Semi-Auto,26642,Petrol,555,28.5,4.4,bmw
+ X1,2016,18998,Semi-Auto,26098,Diesel,125,57.6,2,bmw
+ 3 Series,2014,14498,Semi-Auto,41419,Petrol,200,42.2,2,bmw
+ X1,2017,18898,Semi-Auto,27720,Diesel,125,57.6,2,bmw
+ X3,2015,20898,Semi-Auto,34104,Diesel,145,54.3,2,bmw
+ 1 Series,2019,21898,Semi-Auto,14720,Diesel,145,67.3,2,bmw
+ 5 Series,2017,22898,Semi-Auto,11303,Diesel,145,65.7,2,bmw
+ 5 Series,2016,10990,Manual,85635,Diesel,30,65.7,2,bmw
+ 4 Series,2016,15790,Semi-Auto,73921,Diesel,160,51.4,3,bmw
+ 4 Series,2015,15990,Automatic,67958,Diesel,160,51.4,3,bmw
+ 5 Series,2016,13695,Automatic,61989,Diesel,20,68.9,2,bmw
+ 4 Series,2016,14495,Manual,43052,Diesel,30,62.8,2,bmw
+ 1 Series,2015,12950,Automatic,31384,Diesel,30,65.7,2,bmw
+ 3 Series,2015,14490,Semi-Auto,55024,Diesel,30,62.8,2,bmw
+ 3 Series,2015,10570,Manual,59020,Diesel,125,57.6,2,bmw
+ X5,2015,24020,Automatic,69358,Diesel,200,47.1,3,bmw
+ X3,2014,13995,Semi-Auto,33655,Diesel,165,50.4,2,bmw
+ 3 Series,2015,10000,Manual,85515,Diesel,20,68.9,2,bmw
+ 2 Series,2018,19491,Automatic,7460,Diesel,145,47.1,2,bmw
+ X3,2014,15590,Automatic,51362,Diesel,145,54.3,2,bmw
+ X1,2016,17190,Manual,22197,Diesel,125,58.9,2,bmw
+ 1 Series,2017,20998,Semi-Auto,19479,Petrol,200,39.8,3,bmw
+ 1 Series,2017,20998,Semi-Auto,24999,Petrol,200,39.8,3,bmw
+ 2 Series,2015,12198,Manual,22812,Diesel,20,74.3,1.5,bmw
+ 2 Series,2016,19500,Semi-Auto,24790,Petrol,265,37.2,3,bmw
+ 6 Series,2017,25998,Semi-Auto,18895,Diesel,145,51.4,3,bmw
+ 4 Series,2019,29898,Semi-Auto,2145,Diesel,145,58.9,2,bmw
+ 1 Series,2015,14498,Manual,25640,Diesel,30,62.8,2,bmw
+ 1 Series,2019,17898,Semi-Auto,11804,Diesel,145,70.6,2,bmw
+ 3 Series,2019,22898,Semi-Auto,12226,Diesel,145,62.8,2,bmw
+ 3 Series,2019,22198,Semi-Auto,13004,Diesel,145,67.3,2,bmw
+ 1 Series,2016,15998,Semi-Auto,21914,Diesel,30,65.7,2,bmw
+ 2 Series,2019,20898,Automatic,8177,Hybrid,135,148.7,1.5,bmw
+ 3 Series,2015,11990,Semi-Auto,47742,Diesel,30,67.3,2,bmw
+ 3 Series,2018,19940,Automatic,20610,Petrol,145,48.7,2,bmw
+ 3 Series,2019,29998,Semi-Auto,3941,Petrol,145,41.5,2,bmw
+ 1 Series,2017,21998,Semi-Auto,12453,Petrol,145,39.8,3,bmw
+ 3 Series,2017,16098,Manual,26575,Diesel,30,64.2,2,bmw
+ 3 Series,2017,15298,Semi-Auto,42114,Petrol,125,51.4,1.5,bmw
+ 1 Series,2016,12995,Manual,18824,Diesel,20,70.6,2,bmw
+ 5 Series,2018,23750,Automatic,17280,Diesel,145,68.9,2,bmw
+ 3 Series,2017,19999,Semi-Auto,17347,Hybrid,140,134.5,2,bmw
+ 1 Series,2015,12299,Semi-Auto,46242,Diesel,30,62.8,2,bmw
+ 1 Series,2018,16998,Manual,14164,Petrol,145,46.3,2,bmw
+ 1 Series,2016,15998,Semi-Auto,11239,Diesel,20,68.9,1.5,bmw
+ 2 Series,2019,19498,Semi-Auto,5045,Diesel,145,51.4,2,bmw
+ 2 Series,2018,18998,Semi-Auto,7762,Petrol,150,50.4,1.5,bmw
+ 3 Series,2015,13795,Semi-Auto,92308,Diesel,150,54.3,3,bmw
+ 3 Series,2015,12495,Semi-Auto,57209,Diesel,125,61.4,2,bmw
+ X1,2016,17750,Semi-Auto,47027,Diesel,145,55.4,2,bmw
+ 2 Series,2017,14600,Manual,10511,Diesel,150,68.9,2,bmw
+ 3 Series,2017,17901,Semi-Auto,16965,Petrol,145,46.3,2,bmw
+ M4,2015,29197,Manual,37538,Petrol,325,32.1,3,bmw
+ 3 Series,2019,25690,Semi-Auto,21544,Petrol,145,42.2,2,bmw
+ 1 Series,2017,14179,Manual,32015,Diesel,145,68.9,2,bmw
+ 3 Series,2016,18656,Semi-Auto,41200,Diesel,150,53.3,3,bmw
+ 2 Series,2019,24690,Automatic,3479,Hybrid,135,113,1.5,bmw
+ 3 Series,2018,21690,Semi-Auto,12008,Petrol,145,48.7,2,bmw
+ 3 Series,2017,15995,Semi-Auto,23715,Diesel,150,65.7,2,bmw
+ 1 Series,2017,20995,Semi-Auto,31544,Petrol,145,39.8,3,bmw
+ 1 Series,2017,20995,Semi-Auto,31544,Petrol,145,39.8,3,bmw
+ 5 Series,2014,11495,Manual,65000,Diesel,125,57.6,2,bmw
+ X1,2017,17795,Manual,24485,Diesel,125,58.9,2,bmw
+ 5 Series,2013,10495,Semi-Auto,83000,Diesel,125,57.6,2,bmw
+ X4,2017,22995,Semi-Auto,35000,Diesel,150,54.3,2,bmw
+ 3 Series,2018,16195,Manual,37025,Diesel,150,67.3,2,bmw
+ 3 Series,2015,15695,Semi-Auto,59204,Diesel,200,49.6,3,bmw
+ 4 Series,2017,24000,Semi-Auto,20398,Diesel,145,50.4,3,bmw
+ 4 Series,2017,20387,Semi-Auto,19151,Diesel,145,65.7,2,bmw
+ 4 Series,2016,19737,Semi-Auto,29958,Diesel,30,65.7,2,bmw
+ 4 Series,2017,20910,Semi-Auto,16448,Diesel,145,65.7,2,bmw
+ 4 Series,2017,21170,Semi-Auto,8161,Diesel,145,65.7,2,bmw
+ 1 Series,2016,14015,Manual,34281,Diesel,20,70.6,1.5,bmw
+ 4 Series,2016,19881,Semi-Auto,21972,Diesel,30,65.7,2,bmw
+ 3 Series,2019,25990,Semi-Auto,5714,Diesel,145,52.3,2,bmw
+ 4 Series,2016,16995,Manual,29564,Diesel,30,62.8,2,bmw
+ X5,2016,32995,Automatic,36804,Diesel,235,42.8,3,bmw
+ 3 Series,2017,16485,Semi-Auto,58081,Diesel,145,64.2,2,bmw
+ 1 Series,2016,10985,Manual,37500,Diesel,20,72.4,1.5,bmw
+ 5 Series,2017,23498,Semi-Auto,17231,Diesel,145,53.3,3,bmw
+ 3 Series,2015,11995,Semi-Auto,52385,Petrol,165,47.1,2,bmw
+ 1 Series,2016,13995,Semi-Auto,42565,Diesel,30,62.8,2,bmw
+ M6,2016,36995,Semi-Auto,19000,Petrol,555,27.4,4.4,bmw
+ 4 Series,2017,24995,Semi-Auto,13543,Diesel,160,50.4,3,bmw
+ X5,2015,25995,Automatic,43344,Diesel,200,47.1,3,bmw
+ 4 Series,2015,13495,Manual,42348,Petrol,200,40.4,2,bmw
+ X5,2015,22995,Automatic,41622,Diesel,200,47.9,3,bmw
+ 2 Series,2018,17630,Semi-Auto,11056,Diesel,145,64.2,2,bmw
+ M4,2017,33650,Semi-Auto,17834,Petrol,145,34,3,bmw
+ 1 Series,2017,21901,Semi-Auto,4775,Petrol,200,39.8,3,bmw
+ X2,2019,33250,Semi-Auto,3673,Petrol,145,34,2,bmw
+ X7,2019,66540,Semi-Auto,3218,Diesel,145,33.6,3,bmw
+ 4 Series,2019,24920,Semi-Auto,3689,Diesel,145,65.7,2,bmw
+ 3 Series,2015,17495,Semi-Auto,38249,Diesel,160,51.4,3,bmw
+ 4 Series,2016,14070,Semi-Auto,49922,Petrol,160,44.1,2,bmw
+ 4 Series,2016,17595,Semi-Auto,22868,Petrol,160,45.6,2,bmw
+ 3 Series,2019,32420,Semi-Auto,103,Diesel,145,52.3,2,bmw
+ M6,2015,34147,Semi-Auto,34017,Petrol,555,28.5,4.4,bmw
+ X1,2017,22561,Semi-Auto,17195,Diesel,145,60.1,2,bmw
+ 2 Series,2017,17484,Semi-Auto,34247,Diesel,30,65.7,2,bmw
+ 1 Series,2019,26300,Manual,5446,Diesel,145,53.3,2,bmw
+ X2,2019,26980,Manual,103,Diesel,145,55.4,2,bmw
+ X2,2019,32570,Semi-Auto,103,Petrol,145,34,2,bmw
+ X1,2016,16780,Manual,32383,Diesel,20,68.9,2,bmw
+ X1,2019,26600,Semi-Auto,5085,Diesel,145,60.1,2,bmw
+ 3 Series,2019,26000,Semi-Auto,4826,Diesel,145,60.1,2,bmw
+ 7 Series,2019,45400,Semi-Auto,2212,Diesel,145,42.2,3,bmw
+ 1 Series,2016,19790,Semi-Auto,15921,Petrol,235,37.7,3,bmw
+ 6 Series,2017,27197,Semi-Auto,6245,Diesel,145,51.4,3,bmw
+ X3,2016,21480,Semi-Auto,44588,Diesel,200,47.9,3,bmw
+ 4 Series,2017,23890,Semi-Auto,19266,Diesel,145,49.6,3,bmw
+ i8,2018,57870,Automatic,11278,Hybrid,135,134.5,1.5,bmw
+ 1 Series,2017,22150,Semi-Auto,16798,Petrol,200,39.8,3,bmw
+ 1 Series,2017,21307,Semi-Auto,12969,Petrol,145,39.8,3,bmw
+ 1 Series,2019,30783,Semi-Auto,6499,Petrol,145,34.5,2,bmw
+ 1 Series,2019,25323,Manual,7830,Petrol,145,41.5,1.5,bmw
+ 2 Series,2019,24790,Semi-Auto,2567,Diesel,145,48.7,2,bmw
+ 5 Series,2019,29700,Semi-Auto,3901,Petrol,145,46.3,2,bmw
+ X2,2019,27197,Semi-Auto,3469,Diesel,145,58.9,2,bmw
+ X5,2019,44800,Semi-Auto,7030,Diesel,145,37.7,3,bmw
+ 5 Series,2019,32250,Semi-Auto,11432,Diesel,145,51.4,3,bmw
+ 3 Series,2015,17998,Semi-Auto,22358,Diesel,145,56.5,3,bmw
+ X1,2017,15998,Manual,26055,Diesel,20,68.9,2,bmw
+ 1 Series,2017,15698,Manual,10966,Diesel,150,65.7,2,bmw
+ X3,2020,52910,Semi-Auto,101,Hybrid,135,5.5,2,bmw
+ 3 Series,2015,16698,Semi-Auto,38399,Diesel,145,56.5,3,bmw
+ 3 Series,2016,17698,Semi-Auto,27840,Hybrid,0,134.5,2,bmw
+ 3 Series,2016,20998,Semi-Auto,20756,Diesel,145,56.5,3,bmw
+ X1,2016,16798,Automatic,46344,Diesel,145,55.4,2,bmw
+ 5 Series,2014,17080,Automatic,40267,Diesel,200,48.7,3,bmw
+ 5 Series,2016,18810,Semi-Auto,35404,Diesel,160,51.4,2,bmw
+ 4 Series,2020,47550,Semi-Auto,101,Diesel,145,60.1,2,bmw
+ 2 Series,2020,31150,Manual,101,Petrol,145,40.4,1.5,bmw
+ X4,2020,53630,Semi-Auto,117,Diesel,145,40.9,3,bmw
+ X5,2020,56270,Semi-Auto,117,Diesel,145,36.7,3,bmw
+ 3 Series,2020,40150,Semi-Auto,319,Petrol,145,42.2,2,bmw
+ 3 Series,2020,53260,Semi-Auto,347,Petrol,145,33.6,3,bmw
+ X1,2016,16670,Manual,34393,Diesel,125,58.9,2,bmw
+ 7 Series,2014,13840,Automatic,59640,Diesel,160,50.4,3,bmw
+ 3 Series,2017,17880,Automatic,22170,Diesel,145,60.1,2,bmw
+ 1 Series,2017,13480,Manual,16627,Petrol,145,53.3,1.5,bmw
+ 3 Series,2017,20998,Semi-Auto,19822,Diesel,145,53.3,3,bmw
+ 1 Series,2016,16998,Manual,24311,Petrol,300,35.3,3,bmw
+ 3 Series,2015,16698,Semi-Auto,28321,Diesel,145,53.3,3,bmw
+ 5 Series,2017,22998,Automatic,14295,Diesel,145,55.4,2,bmw
+ X5,2016,33698,Automatic,20708,Diesel,235,42.8,3,bmw
+ X5,2013,21212,Automatic,51500,Diesel,200,45.6,3,bmw
+ 3 Series,2019,22052,Semi-Auto,10178,Diesel,145,55.4,2,bmw
+ 3 Series,2019,22382,Semi-Auto,10142,Diesel,145,55.4,2,bmw
+ X2,2019,28226,Automatic,123,Diesel,145,47.9,2,bmw
+ X2,2019,28608,Automatic,123,Diesel,145,50.4,2,bmw
+ 3 Series,2019,22312,Semi-Auto,7944,Diesel,145,55.4,2,bmw
+ 1 Series,2017,16741,Semi-Auto,30500,Diesel,150,67.3,2,bmw
+ 3 Series,2019,25936,Automatic,5948,Petrol,145,42.2,2,bmw
+ X2,2019,25936,Automatic,4472,Diesel,145,50.4,2,bmw
+ 3 Series,2019,29356,Automatic,3412,Diesel,145,52.3,2,bmw
+ 1 Series,2017,14502,Semi-Auto,33242,Diesel,20,70.6,2,bmw
+ 7 Series,2018,31322,Semi-Auto,39196,Diesel,145,54.3,3,bmw
+ 4 Series,2019,30804,Semi-Auto,6903,Diesel,145,49.6,3,bmw
+ X3,2016,21991,Semi-Auto,30057,Diesel,145,54.3,2,bmw
+ X2,2019,29975,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ 4 Series,2019,29626,Automatic,1938,Petrol,145,41.5,3,bmw
+ 1 Series,2018,17992,Semi-Auto,8846,Petrol,145,37.2,1.5,bmw
+ 1 Series,2018,17912,Semi-Auto,9673,Petrol,145,37.2,1.5,bmw
+ X1,2019,24480,Manual,2425,Petrol,145,51.4,1.5,bmw
+ X1,2020,29991,Semi-Auto,2000,Diesel,145,47.9,2,bmw
+ 2 Series,2020,29991,Semi-Auto,1500,Petrol,145,47.9,2,bmw
+ 1 Series,2016,14490,Manual,34944,Diesel,30,62.8,2,bmw
+ 2 Series,2017,17572,Manual,11237,Petrol,145,44.1,2,bmw
+ 4 Series,2015,13242,Manual,71179,Diesel,30,62.8,2,bmw
+ 1 Series,2014,17292,Semi-Auto,35481,Petrol,235,37.7,3,bmw
+ 2 Series,2019,20276,Automatic,4013,Petrol,145,53.3,1.5,bmw
+ 1 Series,2017,19792,Automatic,15867,Diesel,145,61.4,2,bmw
+ 1 Series,2018,17882,Semi-Auto,9993,Petrol,145,37.2,1.5,bmw
+ X1,2018,24472,Semi-Auto,11253,Diesel,145,60.1,2,bmw
+ X1,2017,19991,Semi-Auto,19396,Petrol,160,44.8,2,bmw
+ X3,2019,42763,Semi-Auto,3844,Diesel,145,36.7,3,bmw
+ 1 Series,2019,27720,Manual,123,Diesel,145,53.3,2,bmw
+ 1 Series,2019,32060,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,28608,Automatic,123,Diesel,145,50.4,2,bmw
+ 2 Series,2019,21796,Automatic,11189,Diesel,145,67.3,2,bmw
+ X4,2019,34526,Automatic,5744,Diesel,145,42.8,2,bmw
+ 3 Series,2019,33840,Automatic,123,Petrol,145,42.2,2,bmw
+ X3,2019,38020,Automatic,123,Diesel,145,54.3,2,bmw
+ X3,2019,37830,Automatic,123,Diesel,145,54.3,2,bmw
+ 1 Series,2019,28000,Automatic,123,Diesel,145,51.4,2,bmw
+ 3 Series,2019,34370,Automatic,123,Diesel,145,50.4,2,bmw
+ 1 Series,2019,26780,Manual,123,Diesel,145,53.3,2,bmw
+ 4 Series,2019,29806,Automatic,1649,Petrol,145,41.5,3,bmw
+ X4,2019,40016,Automatic,6648,Petrol,145,26.9,3,bmw
+ 1 Series,2017,21972,Automatic,25000,Petrol,145,39.8,3,bmw
+ X3,2019,31466,Automatic,6070,Diesel,145,54.3,2,bmw
+ 2 Series,2019,22516,Automatic,5215,Petrol,145,47.9,2,bmw
+ 2 Series,2017,14951,Manual,22887,Petrol,145,55.4,1.5,bmw
+ 5 Series,2016,17991,Semi-Auto,30089,Diesel,125,60.1,2,bmw
+ 3 Series,2017,18612,Semi-Auto,25000,Diesel,30,64.2,2,bmw
+ X2,2019,30266,Automatic,123,Diesel,145,58.9,2,bmw
+ X2,2019,26930,Semi-Auto,4030,Petrol,145,40.4,2,bmw
+ 2 Series,2019,19420,Manual,4601,Petrol,145,44.1,1.5,bmw
+ 2 Series,2019,21920,Semi-Auto,7060,Diesel,145,49.6,2,bmw
+ 2 Series,2019,24440,Semi-Auto,5639,Diesel,145,49.6,2,bmw
+ X1,2019,25020,Semi-Auto,5197,Petrol,145,38.2,2,bmw
+ X6,2018,39589,Semi-Auto,12648,Diesel,145,40.9,3,bmw
+ 3 Series,2019,34280,Automatic,123,Diesel,145,50.4,2,bmw
+ 1 Series,2019,27730,Manual,123,Diesel,145,53.3,2,bmw
+ 3 Series,2019,33910,Automatic,123,Diesel,145,50.4,2,bmw
+ 2 Series,2019,24626,Automatic,123,Diesel,145,49.6,2,bmw
+ 1 Series,2019,26310,Manual,123,Diesel,145,53.3,2,bmw
+ 7 Series,2019,49990,Automatic,123,Diesel,145,44.8,3,bmw
+ Z4,2019,30990,Semi-Auto,2389,Petrol,145,38.7,2,bmw
+ X3,2019,30200,Semi-Auto,19915,Petrol,145,30.4,2,bmw
+ 3 Series,2018,21800,Semi-Auto,37052,Diesel,145,51.4,3,bmw
+ 3 Series,2018,24991,Semi-Auto,5243,Diesel,145,56.5,3,bmw
+ 5 Series,2016,15840,Manual,33700,Diesel,125,60.1,2,bmw
+ X1,2018,18502,Manual,12800,Diesel,145,68.9,2,bmw
+ 4 Series,2019,27003,Manual,123,Diesel,145,62.8,2,bmw
+ 5 Series,2019,35810,Automatic,123,Petrol,145,48.7,2,bmw
+ X5,2019,53910,Automatic,123,Diesel,145,37.7,3,bmw
+ X3,2019,38900,Automatic,123,Diesel,145,54.3,2,bmw
+ X5,2017,31900,Automatic,21379,Diesel,200,47.1,3,bmw
+ 3 Series,2019,36990,Semi-Auto,3501,Diesel,145,47.9,3,bmw
+ 3 Series,2016,17490,Semi-Auto,21804,Diesel,125,60.1,2,bmw
+ X6,2017,35990,Semi-Auto,3550,Diesel,150,44.8,3,bmw
+ X2,2018,22960,Semi-Auto,6350,Diesel,150,50.4,2,bmw
+ 2 Series,2018,20870,Semi-Auto,8090,Petrol,150,47.9,2,bmw
+ 7 Series,2017,27100,Semi-Auto,34335,Diesel,145,54.3,3,bmw
+ X1,2019,27450,Automatic,123,Petrol,145,46.3,1.5,bmw
+ X1,2019,28410,Automatic,123,Diesel,145,60.1,2,bmw
+ X3,2019,31276,Automatic,7345,Petrol,145,30.4,2,bmw
+ X5,2019,44036,Automatic,11436,Diesel,145,37.7,3,bmw
+ 1 Series,2020,26991,Semi-Auto,2000,Diesel,145,57.7,1.5,bmw
+ X1,2020,29991,Semi-Auto,2000,Diesel,145,40.9,2,bmw
+ 5 Series,2019,31030,Automatic,123,Diesel,145,49.6,2,bmw
+ X6,2019,64772,Semi-Auto,4193,Petrol,150,26.4,3,bmw
+ 4 Series,2019,22726,Automatic,9987,Diesel,145,65.7,2,bmw
+ X2,2019,23976,Automatic,999,Petrol,145,38.7,2,bmw
+ X1,2014,12832,Automatic,33100,Diesel,160,52.3,2,bmw
+ M5,2019,68930,Automatic,123,Petrol,145,26.9,4.4,bmw
+ 2 Series,2019,24180,Semi-Auto,4001,Diesel,145,47.1,2,bmw
+ 2 Series,2019,22050,Semi-Auto,4488,Petrol,145,39.8,1.5,bmw
+ 2 Series,2019,28861,Automatic,123,Petrol,145,39.8,3,bmw
+ 3 Series,2019,34790,Automatic,123,Diesel,145,50.4,2,bmw
+ X5,2019,63320,Automatic,123,Diesel,145,33.6,3,bmw
+ 4 Series,2019,30766,Automatic,123,Diesel,145,60.1,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ 2 Series,2016,11976,Manual,26089,Petrol,30,55.4,1.5,bmw
+ 1 Series,2020,24852,Manual,1510,Petrol,150,41.5,1.5,bmw
+ 3 Series,2017,17832,Semi-Auto,29943,Diesel,30,64.2,2,bmw
+ 5 Series,2015,18722,Semi-Auto,30000,Diesel,165,51.4,3,bmw
+ X1,2017,20251,Semi-Auto,14598,Diesel,145,60.1,2,bmw
+ X5,2019,48440,Automatic,8000,Diesel,145,37.7,3,bmw
+ X1,2019,27440,Manual,123,Petrol,145,39.8,1.5,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ 1 Series,2017,15998,Semi-Auto,32317,Diesel,30,65.7,2,bmw
+ 3 Series,2015,15698,Semi-Auto,47167,Diesel,125,57.6,3,bmw
+ 3 Series,2016,15621,Manual,32927,Diesel,125,60.1,2,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ 1 Series,2014,11399,Semi-Auto,56926,Diesel,30,64.2,2,bmw
+ 1 Series,2016,11010,Manual,32068,Diesel,20,72.4,1.5,bmw
+ 3 Series,2015,15570,Automatic,53669,Diesel,160,51.4,3,bmw
+ 1 Series,2016,14497,Manual,9574,Diesel,30,62.8,2,bmw
+ 3 Series,2018,18010,Manual,36039,Diesel,145,58.9,2,bmw
+ 1 Series,2015,10499,Manual,60000,Diesel,20,70.6,1.5,bmw
+ X3,2019,30200,Semi-Auto,17647,Petrol,145,30.4,2,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ X1,2019,28180,Automatic,123,Petrol,145,39.8,1.5,bmw
+ X1,2019,28190,Automatic,123,Petrol,145,39.8,1.5,bmw
+ X1,2019,27440,Manual,123,Petrol,145,39.8,1.5,bmw
+ X1,2019,27440,Manual,123,Petrol,145,39.8,1.5,bmw
+ 4 Series,2019,30331,Automatic,123,Petrol,145,48.7,2,bmw
+ 4 Series,2019,35045,Automatic,123,Diesel,145,50.4,3,bmw
+ 4 Series,2019,29631,Automatic,123,Diesel,145,65.7,2,bmw
+ 4 Series,2019,28088,Automatic,123,Petrol,145,48.7,2,bmw
+ 5 Series,2020,27090,Semi-Auto,3168,Hybrid,145,49.6,2,bmw
+ 4 Series,2019,32810,Automatic,8647,Petrol,145,41.5,3,bmw
+ X2,2019,25820,Automatic,6106,Diesel,145,61.4,2,bmw
+ X4,2019,41530,Automatic,4000,Diesel,145,37.2,3,bmw
+ 2 Series,2019,23489,Automatic,123,Diesel,145,65.7,2,bmw
+ X3,2019,32376,Automatic,2489,Diesel,145,54.3,2,bmw
+ 5 Series,2019,30890,Automatic,123,Petrol,145,47.9,2,bmw
+ 4 Series,2019,29361,Automatic,123,Diesel,145,65.7,2,bmw
+ 5 Series,2019,29830,Automatic,123,Petrol,145,50.4,2,bmw
+ X1,2019,23991,Manual,4480,Petrol,145,51.4,1.5,bmw
+ 1 Series,2019,24160,Manual,5181,Petrol,145,41.5,1.5,bmw
+ 1 Series,2019,31070,Automatic,6000,Petrol,145,34.5,2,bmw
+ 1 Series,2020,29980,Semi-Auto,4362,Diesel,145,48.7,2,bmw
+ 4 Series,2016,19742,Semi-Auto,21660,Petrol,160,45.6,2,bmw
+ 5 Series,2014,15532,Semi-Auto,36919,Diesel,125,60.1,2,bmw
+ X2,2019,25907,Manual,151,Diesel,150,53.3,2,bmw
+ 1 Series,2017,22390,Semi-Auto,18511,Petrol,145,39.8,3,bmw
+ 5 Series,2015,13980,Semi-Auto,29719,Diesel,20,68.9,2,bmw
+ 2 Series,2019,21356,Semi-Auto,15006,Petrol,145,47.9,2,bmw
+ 2 Series,2019,21030,Automatic,7738,Diesel,145,49.6,2,bmw
+ 3 Series,2019,28820,Manual,123,Diesel,145,56.5,2,bmw
+ 2 Series,2019,21858,Manual,123,Diesel,145,61.4,2,bmw
+ 1 Series,2017,20481,Manual,25000,Petrol,145,36.2,3,bmw
+ 5 Series,2017,25372,Semi-Auto,8500,Diesel,145,60.1,2,bmw
+ 4 Series,2020,32148,Semi-Auto,16,Diesel,145,60.1,2,bmw
+ 4 Series,2014,14291,Manual,29000,Petrol,200,40.9,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,30571,Automatic,123,Diesel,145,58.9,2,bmw
+ 2 Series,2019,23322,Manual,123,Petrol,145,52.3,1.5,bmw
+ 5 Series,2017,20762,Semi-Auto,17590,Diesel,145,68.9,2,bmw
+ 1 Series,2019,26720,Manual,3710,Diesel,145,53.3,2,bmw
+ 2 Series,2019,25260,Semi-Auto,3697,Petrol,145,48.7,2,bmw
+ X3,2019,56240,Automatic,6000,Petrol,145,24.8,3,bmw
+ 4 Series,2019,24132,Semi-Auto,4000,Diesel,150,65.7,2,bmw
+ 2 Series,2019,23322,Manual,123,Petrol,145,52.3,1.5,bmw
+ 3 Series,2014,14972,Semi-Auto,33287,Diesel,145,55.4,2,bmw
+ 4 Series,2019,29361,Automatic,123,Diesel,145,65.7,2,bmw
+ 4 Series,2019,29361,Automatic,123,Diesel,145,65.7,2,bmw
+ X2,2019,25526,Semi-Auto,5161,Diesel,145,61.4,2,bmw
+ 5 Series,2019,37220,Automatic,123,Diesel,145,60.1,3,bmw
+ X2,2019,22790,Automatic,8477,Diesel,145,49.6,2,bmw
+ 3 Series,2019,34370,Automatic,123,Diesel,145,50.4,2,bmw
+ 3 Series,2019,34370,Automatic,123,Diesel,145,50.4,2,bmw
+ 1 Series,2019,27860,Automatic,14147,Diesel,145,51.4,2,bmw
+ 3 Series,2019,35250,Automatic,123,Diesel,145,47.9,3,bmw
+ 2 Series,2019,24269,Automatic,123,Diesel,145,49.6,2,bmw
+ 1 Series,2019,27410,Automatic,123,Diesel,145,51.4,2,bmw
+ 3 Series,2019,37340,Automatic,123,Diesel,145,47.9,3,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,21773,Automatic,123,Diesel,145,49.6,2,bmw
+ 3 Series,2019,31790,Automatic,123,Petrol,145,42.2,2,bmw
+ 4 Series,2016,26442,Semi-Auto,19344,Petrol,235,39.2,3,bmw
+ 5 Series,2018,24862,Automatic,10500,Diesel,145,65.7,2,bmw
+ 6 Series,2017,24622,Automatic,26000,Diesel,145,49.6,3,bmw
+ X4,2019,47480,Automatic,123,Petrol,145,26.9,3,bmw
+ X4,2019,47480,Automatic,123,Petrol,145,26.9,3,bmw
+ 3 Series,2019,29450,Automatic,123,Diesel,145,54.3,2,bmw
+ 2 Series,2019,21773,Automatic,123,Diesel,145,49.6,2,bmw
+ 1 Series,2019,24142,Semi-Auto,16000,Petrol,145,39.8,3,bmw
+ 2 Series,2019,22773,Automatic,123,Diesel,145,49.6,2,bmw
+ 3 Series,2019,27900,Manual,123,Diesel,145,61.4,2,bmw
+ 3 Series,2019,20966,Automatic,9582,Petrol,145,48.7,2,bmw
+ 5 Series,2015,17002,Semi-Auto,29116,Diesel,30,62.8,2,bmw
+ M4,2018,38776,Manual,8869,Petrol,145,32.1,3,bmw
+ X3,2019,32822,Semi-Auto,4550,Diesel,145,54.3,2,bmw
+ 2 Series,2017,22991,Semi-Auto,23730,Petrol,200,39.8,3,bmw
+ X1,2019,23516,Automatic,4783,Petrol,145,46.3,1.5,bmw
+ 2 Series,2019,26706,Semi-Auto,49,Diesel,145,57.7,2,bmw
+ X3,2019,32226,Automatic,4997,Petrol,145,30.4,2,bmw
+ 3 Series,2019,33990,Automatic,5621,Diesel,145,52.3,2,bmw
+ 1 Series,2018,17595,Semi-Auto,26268,Petrol,145,47.9,2,bmw
+ X1,2016,15500,Semi-Auto,52061,Diesel,30,65.7,2,bmw
+ 2 Series,2019,21176,Manual,123,Diesel,145,65.7,2,bmw
+ 1 Series,2019,21480,Automatic,123,Diesel,145,67.3,2,bmw
+ X2,2019,26972,Automatic,123,Petrol,145,38.7,2,bmw
+ X3,2019,38330,Automatic,123,Diesel,145,54.3,2,bmw
+ X1,2017,19500,Semi-Auto,20935,Diesel,125,60.1,2,bmw
+ 3 Series,2014,17000,Automatic,67455,Diesel,160,50.4,3,bmw
+ 1 Series,2016,14500,Manual,21646,Petrol,125,52.3,1.5,bmw
+ 3 Series,2017,22998,Semi-Auto,25585,Diesel,145,51.4,3,bmw
+ 1 Series,2017,19498,Manual,25163,Petrol,145,36.2,3,bmw
+ 1 Series,2017,21498,Semi-Auto,21564,Petrol,145,39.8,3,bmw
+ 3 Series,2016,15998,Semi-Auto,67915,Diesel,160,51.4,3,bmw
+ 4 Series,2017,19298,Semi-Auto,27119,Diesel,145,65.7,2,bmw
+ X1,2017,20998,Semi-Auto,12624,Diesel,150,57.6,2,bmw
+ X1,2016,14998,Semi-Auto,78843,Diesel,150,55.4,2,bmw
+ 2 Series,2019,23462,Automatic,123,Diesel,145,67.3,2,bmw
+ 2 Series,2019,22646,Manual,123,Petrol,145,52.3,1.5,bmw
+ 2 Series,2019,28861,Automatic,123,Petrol,145,39.8,3,bmw
+ 2 Series,2019,22292,Manual,123,Diesel,145,64.2,2,bmw
+ 2 Series,2019,22770,Manual,123,Diesel,145,64.2,2,bmw
+ 3 Series,2019,32060,Automatic,123,Diesel,145,60.1,2,bmw
+ 1 Series,2019,20760,Automatic,123,Petrol,145,48.7,2,bmw
+ X5,2019,53150,Automatic,123,Diesel,145,37.7,3,bmw
+ 2 Series,2019,23159,Automatic,123,Petrol,145,50.4,1.5,bmw
+ 2 Series,2019,21176,Manual,123,Diesel,145,65.7,2,bmw
+ 5 Series,2019,41550,Automatic,123,Petrol,145,39.2,3,bmw
+ 2 Series,2019,22291,Manual,123,Diesel,145,64.2,2,bmw
+ 2 Series,2019,22770,Manual,123,Diesel,145,64.2,2,bmw
+ 2 Series,2019,23966,Automatic,123,Diesel,145,67.3,2,bmw
+ 2 Series,2019,23976,Automatic,20,Diesel,145,67.3,2,bmw
+ 1 Series,2019,19840,Semi-Auto,5077,Petrol,145,55.5,1.5,bmw
+ X3,2019,33313,Semi-Auto,4999,Diesel,145,54.3,2,bmw
+ X5,2019,49403,Semi-Auto,100,Diesel,145,37.7,3,bmw
+ 3 Series,2019,40602,Semi-Auto,3980,Petrol,145,34.9,3,bmw
+ 1 Series,2017,21498,Semi-Auto,19869,Petrol,150,39.8,3,bmw
+ 3 Series,2017,15698,Semi-Auto,21545,Petrol,150,54.3,1.5,bmw
+ 1 Series,2015,10998,Manual,23241,Diesel,0,83.1,1.5,bmw
+ 1 Series,2016,14000,Manual,14574,Diesel,20,70.6,1.5,bmw
+ 4 Series,2017,20320,Automatic,16876,Diesel,125,58.9,2,bmw
+ 2 Series,2015,9995,Manual,37500,Diesel,20,68.9,2,bmw
+ 5 Series,2017,18491,Semi-Auto,39128,Diesel,125,60.1,2,bmw
+ 1 Series,2014,12290,Manual,32014,Diesel,30,65.7,2,bmw
+ 3 Series,2017,19192,Semi-Auto,18014,Diesel,150,60.1,2,bmw
+ 4 Series,2017,20892,Semi-Auto,18278,Diesel,150,60.1,2,bmw
+ 1 Series,2017,21162,Semi-Auto,20508,Petrol,200,39.8,3,bmw
+ 3 Series,2019,36531,Semi-Auto,6850,Petrol,145,40.4,2,bmw
+ X2,2019,27982,Semi-Auto,4264,Petrol,145,39.2,2,bmw
+ 1 Series,2017,20990,Semi-Auto,29934,Petrol,145,39.8,3,bmw
+ 3 Series,2016,16990,Semi-Auto,44563,Diesel,125,60.1,2,bmw
+ 1 Series,2017,17990,Semi-Auto,25877,Diesel,125,60.1,2,bmw
+ 1 Series,2014,9692,Manual,34000,Petrol,125,52.3,1.6,bmw
+ X3,2019,33990,Automatic,1926,Diesel,145,54.3,2,bmw
+ 2 Series,2019,27990,Semi-Auto,3736,Diesel,145,48.7,2,bmw
+ Z4,2019,31990,Automatic,11223,Petrol,145,37.2,2,bmw
+ 4 Series,2013,12982,Semi-Auto,47852,Petrol,145,47.1,2,bmw
+ 2 Series,2016,17336,Automatic,23030,Diesel,145,55.4,2,bmw
+ 4 Series,2019,26922,Semi-Auto,4068,Diesel,150,65.7,2,bmw
+ 3 Series,2015,15552,Semi-Auto,39029,Diesel,125,58.9,2,bmw
+ X5,2019,50832,Semi-Auto,100,Diesel,145,37.7,3,bmw
+ X1,2017,21312,Automatic,11253,Diesel,125,57.6,2,bmw
+ X4,2019,42982,Automatic,9151,Diesel,145,37.2,3,bmw
+ X1,2019,26970,Semi-Auto,10730,Diesel,145,50.4,2,bmw
+ 4 Series,2016,18512,Semi-Auto,21470,Diesel,30,65.7,2,bmw
+ 1 Series,2014,12272,Semi-Auto,31000,Diesel,20,67.3,2,bmw
+ 5 Series,2016,15882,Semi-Auto,44000,Diesel,125,60.1,2,bmw
+ 2 Series,2014,12302,Manual,31676,Diesel,125,58.9,2,bmw
+ X1,2013,8795,Manual,70645,Diesel,165,51.4,2,bmw
+ 2 Series,2018,15995,Semi-Auto,21815,Diesel,150,68.9,2,bmw
+ 3 Series,2014,16500,Automatic,67455,Diesel,160,50.4,3,bmw
+ 2 Series,2016,10465,Manual,16228,Diesel,20,68.9,2,bmw
+ 2 Series,2019,18480,Manual,2771,Petrol,145,44.1,1.5,bmw
+ 4 Series,2019,25320,Automatic,5035,Diesel,145,65.7,2,bmw
+ 2 Series,2019,24500,Manual,2631,Diesel,145,55.4,2,bmw
+ 2 Series,2019,21850,Manual,3000,Petrol,145,51.4,1.5,bmw
+ 4 Series,2019,32991,Semi-Auto,5491,Petrol,145,44.8,2,bmw
+ X2,2019,29770,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29374,Automatic,123,Diesel,145,50.4,2,bmw
+ X2,2019,30361,Automatic,123,Diesel,145,48.7,2,bmw
+ X2,2019,29375,Automatic,123,Diesel,145,50.4,2,bmw
+ 3 Series,2019,33610,Automatic,123,Petrol,145,41.5,2,bmw
+ X3,2017,20340,Automatic,30443,Diesel,145,54.3,2,bmw
+ 3 Series,2018,18300,Automatic,30214,Diesel,145,62.8,2,bmw
+ 2 Series,2017,20499,Semi-Auto,14612,Petrol,145,38.2,3,bmw
+ X1,2014,11331,Manual,30506,Diesel,160,51.4,2,bmw
+ 4 Series,2014,10749,Automatic,70116,Diesel,125,61.4,2,bmw
+ 3 Series,2015,13490,Semi-Auto,63981,Diesel,30,64.2,2,bmw
+ 5 Series,2015,11895,Semi-Auto,69356,Diesel,20,68.9,2,bmw
+ 4 Series,2015,14395,Manual,42745,Diesel,30,62.8,2,bmw
+ X1,2016,18795,Automatic,14868,Petrol,160,44.8,2,bmw
+ 1 Series,2017,20750,Automatic,18347,Petrol,200,39.8,3,bmw
+ 3 Series,2017,16970,Manual,24015,Diesel,125,60.1,2,bmw
+ 4 Series,2017,21167,Semi-Auto,19041,Diesel,145,55.4,3,bmw
+ 4 Series,2016,17870,Semi-Auto,13298,Petrol,200,42.8,2,bmw
+ Z4,2015,14191,Manual,19109,Petrol,200,41.5,2,bmw
+ 4 Series,2018,20397,Automatic,11068,Diesel,145,65.7,2,bmw
+ X1,2016,17397,Manual,16243,Diesel,125,58.9,2,bmw
+ 3 Series,2017,20962,Semi-Auto,30607,Diesel,160,51.4,3,bmw
+ 3 Series,2016,20432,Semi-Auto,9939,Diesel,160,51.4,3,bmw
+ 2 Series,2017,15552,Semi-Auto,56718,Diesel,145,65.7,2,bmw
+ 1 Series,2016,13212,Manual,13778,Petrol,30,56.5,1.5,bmw
+ 3 Series,2019,26832,Semi-Auto,4039,Petrol,145,42.2,2,bmw
+ 3 Series,2019,27372,Semi-Auto,6336,Diesel,145,52.3,2,bmw
+ 1 Series,2013,12000,Semi-Auto,17988,Petrol,150,48.7,1.6,bmw
+ 1 Series,2016,10990,Manual,51000,Diesel,20,68.9,2,bmw
+ 3 Series,2015,13990,Manual,26948,Diesel,30,61.4,2,bmw
+ 4 Series,2017,21490,Semi-Auto,48957,Diesel,145,50.4,3,bmw
+ 2 Series,2016,12460,Manual,24158,Petrol,30,55.4,1.5,bmw
+ 1 Series,2016,9990,Manual,71603,Diesel,20,70.6,1.5,bmw
+ 1 Series,2018,14390,Manual,12063,Diesel,150,50.4,2,bmw
+ 2 Series,2016,18950,Automatic,22537,Petrol,260,37.2,3,bmw
+ 4 Series,2014,13130,Automatic,46833,Petrol,145,47.1,2,bmw
+ 3 Series,2018,21980,Semi-Auto,9684,Petrol,145,48.7,2,bmw
+ 5 Series,2016,15991,Semi-Auto,21476,Diesel,30,62.8,2,bmw
+ X3,2016,18991,Semi-Auto,39365,Diesel,145,54.3,2,bmw
+ X1,2017,18991,Semi-Auto,29317,Diesel,145,57.6,2,bmw
+ 1 Series,2015,14999,Manual,40052,Petrol,300,35.3,3,bmw
+ 3 Series,2016,15510,Semi-Auto,40417,Diesel,125,60.1,2,bmw
+ 1 Series,2017,22995,Semi-Auto,11950,Petrol,145,39.8,3,bmw
+ 3 Series,2018,18995,Semi-Auto,31278,Diesel,145,64.2,2,bmw
+ 2 Series,2016,19372,Semi-Auto,27584,Petrol,260,35.8,3,bmw
+ 5 Series,2016,15122,Semi-Auto,37390,Diesel,20,68.9,2,bmw
+ X3,2016,21856,Semi-Auto,20094,Diesel,145,54.3,2,bmw
+ 1 Series,2015,14690,Semi-Auto,23234,Petrol,125,54.3,1.5,bmw
+ X3,2013,13690,Semi-Auto,30400,Diesel,165,50.4,2,bmw
+ 3 Series,2015,14490,Semi-Auto,28425,Diesel,125,61.4,2,bmw
+ 3 Series,2016,15490,Semi-Auto,38000,Diesel,30,64.2,2,bmw
+ 3 Series,2018,19495,Automatic,23830,Diesel,145,60.1,2,bmw
+ X1,2016,18995,Automatic,24299,Diesel,145,55.4,2,bmw
+ 3 Series,2013,8995,Manual,67000,Diesel,20,68.9,2,bmw
+ X1,2017,15732,Manual,23575,Diesel,20,68.9,2,bmw
+ 2 Series,2019,21402,Manual,6000,Diesel,150,51.4,2,bmw
+ 3 Series,2019,27472,Semi-Auto,8200,Petrol,150,42.2,2,bmw
+ X2,2019,26612,Semi-Auto,3000,Petrol,150,38.7,2,bmw
+ X5,2019,48090,Automatic,123,Diesel,145,36.7,3,bmw
+ X5,2019,48090,Automatic,123,Diesel,145,36.7,3,bmw
+ X5,2019,48090,Automatic,123,Diesel,145,36.7,3,bmw
+ 1 Series,2014,14112,Semi-Auto,64995,Petrol,235,37.7,3,bmw
+ 2 Series,2016,18412,Semi-Auto,22459,Diesel,145,55.4,2,bmw
+ 3 Series,2014,13252,Semi-Auto,41692,Diesel,30,62.8,2,bmw
+ 5 Series,2017,23920,Automatic,24232,Diesel,145,53.3,3,bmw
+ i8,2019,74226,Automatic,10,Hybrid,135,141.2,1.5,bmw
+ 5 Series,2014,12630,Semi-Auto,80826,Diesel,30,62.8,2,bmw
+ 4 Series,2018,20462,Manual,24368,Petrol,150,42.8,2,bmw
+ X5,2016,32809,Automatic,25898,Diesel,205,47.1,3,bmw
+ X6,2018,37900,Semi-Auto,11500,Diesel,150,40.9,3,bmw
+ 4 Series,2018,20397,Automatic,12421,Diesel,145,65.7,2,bmw
+ 3 Series,2018,20940,Automatic,9200,Petrol,145,48.7,2,bmw
+ 2 Series,2018,15297,Automatic,9754,Petrol,145,40.9,1.5,bmw
+ 1 Series,2020,32451,Semi-Auto,206,Diesel,145,48.7,2,bmw
+ 4 Series,2020,32748,Semi-Auto,16,Diesel,145,60.1,2,bmw
+ 4 Series,2020,35100,Semi-Auto,16,Diesel,145,51.4,3,bmw
+ X3,2015,22202,Semi-Auto,15712,Diesel,145,54.3,2,bmw
+ 3 Series,2018,22162,Semi-Auto,14344,Diesel,145,64.2,2,bmw
+ 4 Series,2019,28532,Semi-Auto,3030,Diesel,145,58.9,2,bmw
+ 2 Series,2019,20949,Manual,123,Petrol,145,42.8,1.5,bmw
+ 5 Series,2019,38260,Automatic,123,Diesel,145,60.1,3,bmw
+ X2,2019,34368,Automatic,123,Petrol,145,34,2,bmw
+ X2,2019,34368,Automatic,123,Petrol,145,34,2,bmw
+ X2,2019,34368,Automatic,123,Petrol,145,34,2,bmw
+ X1,2019,28560,Manual,123,Diesel,145,68.9,2,bmw
+ 2 Series,2019,25671,Automatic,123,Petrol,145,47.9,2,bmw
+ 1 Series,2016,18112,Semi-Auto,18457,Diesel,125,60.1,2,bmw
+ X6,2018,40092,Semi-Auto,11637,Diesel,145,44.8,3,bmw
+ X2,2019,28266,Semi-Auto,2367,Petrol,145,39.2,2,bmw
+ 4 Series,2019,32170,Automatic,3000,Petrol,145,41.5,3,bmw
+ X1,2019,30850,Semi-Auto,7778,Diesel,145,50.4,2,bmw
+ X3,2019,42830,Automatic,8911,Diesel,145,36.7,3,bmw
+ 1 Series,2017,19548,Manual,20485,Petrol,145,36.2,3,bmw
+ 1 Series,2015,11209,Manual,41372,Diesel,20,72.4,1.5,bmw
+ X2,2019,33520,Semi-Auto,3235,Petrol,145,34,2,bmw
+ X4,2019,37540,Automatic,4002,Diesel,145,42.8,2,bmw
+ 2 Series,2019,23920,Manual,3156,Diesel,145,60.1,2,bmw
+ 4 Series,2019,28970,Semi-Auto,5402,Diesel,145,60.1,2,bmw
+ 3 Series,2016,16892,Semi-Auto,24435,Diesel,30,64.2,2,bmw
+ 4 Series,2019,26352,Semi-Auto,3334,Diesel,145,65.7,2,bmw
+ X4,2019,39263,Semi-Auto,6170,Diesel,145,40.9,3,bmw
+ 6 Series,2019,34442,Semi-Auto,16935,Diesel,145,47.9,3,bmw
+ X1,2017,17491,Manual,25818,Diesel,125,60.1,2,bmw
+ 2 Series,2018,17722,Manual,19571,Petrol,145,52.3,1.5,bmw
+ 2 Series,2020,35440,Semi-Auto,600,Petrol,145,36.2,2,bmw
+ X2,2019,28955,Semi-Auto,5313,Diesel,145,48.7,2,bmw
+ X3,2019,57680,Automatic,1405,Petrol,145,24.8,3,bmw
+ X7,2019,67120,Automatic,10,Diesel,145,33.6,3,bmw
+ 3 Series,2019,27596,Automatic,12608,Diesel,145,52.3,2,bmw
+ 1 Series,2019,24600,Semi-Auto,7072,Petrol,145,40.4,1.5,bmw
+ 3 Series,2019,39600,Automatic,10850,Diesel,145,43.5,3,bmw
+ 2 Series,2019,25460,Semi-Auto,5440,Diesel,145,60.1,2,bmw
+ 5 Series,2019,36380,Automatic,5799,Diesel,145,53.3,3,bmw
+ 3 Series,2019,26580,Semi-Auto,13216,Diesel,145,60.1,2,bmw
+ 2 Series,2019,19880,Semi-Auto,7916,Diesel,145,51.4,2,bmw
+ 5 Series,2017,16202,Semi-Auto,52590,Diesel,125,60.1,2,bmw
+ X1,2017,16514,Automatic,60792,Diesel,145,55.4,2,bmw
+ X5,2016,31362,Automatic,34356,Diesel,200,47.1,3,bmw
+ X4,2019,42460,Automatic,2188,Petrol,145,26.9,3,bmw
+ 5 Series,2019,38050,Semi-Auto,2269,Diesel,145,51.4,3,bmw
+ 4 Series,2019,27990,Semi-Auto,1000,Diesel,145,56.5,3,bmw
+ X5,2019,49990,Semi-Auto,751,Petrol,145,27.2,3,bmw
+ X3,2016,20990,Semi-Auto,32040,Diesel,145,54.3,2,bmw
+ 4 Series,2020,30137,Semi-Auto,16,Diesel,150,60.1,2,bmw
+ 2 Series,2019,21773,Automatic,123,Diesel,145,49.6,2,bmw
+ 1 Series,2019,20600,Automatic,143,Diesel,145,70.6,2,bmw
+ 2 Series,2019,21773,Automatic,123,Diesel,145,49.6,2,bmw
+ 2 Series,2019,20638,Manual,123,Diesel,145,51.4,2,bmw
+ 2 Series,2019,20638,Manual,123,Diesel,145,51.4,2,bmw
+ 2 Series,2019,22773,Automatic,153,Diesel,145,49.6,2,bmw
+ X4,2017,22973,Semi-Auto,46363,Diesel,145,54.3,2,bmw
+ 5 Series,2017,21995,Automatic,18820,Diesel,145,65.7,2,bmw
+ X1,2016,15500,Semi-Auto,52061,Diesel,30,65.7,2,bmw
+ 1 Series,2019,25976,Manual,1357,Diesel,145,53.3,2,bmw
+ X2,2019,28150,Semi-Auto,6950,Diesel,145,58.9,2,bmw
+ X4,2019,37990,Automatic,8526,Diesel,145,40.9,3,bmw
+ 2 Series,2019,21600,Semi-Auto,5000,Diesel,145,48.7,2,bmw
+ 5 Series,2019,26566,Automatic,6384,Diesel,145,62.8,2,bmw
+ 2 Series,2019,21460,Manual,7710,Diesel,145,60.1,2,bmw
+ 1 Series,2014,9352,Manual,63669,Diesel,20,68.9,2,bmw
+ X7,2019,76970,Semi-Auto,10,Diesel,145,31.4,3,bmw
+ 2 Series,2020,23380,Semi-Auto,666,Diesel,145,51.4,2,bmw
+ M4,2020,48630,Semi-Auto,99,Petrol,145,34,3,bmw
+ 4 Series,2018,21792,Automatic,9807,Diesel,145,65.7,2,bmw
+ 3 Series,2019,28013,Semi-Auto,7165,Petrol,145,41.5,2,bmw
+ X3,2019,34222,Semi-Auto,2973,Petrol,145,30.4,2,bmw
+ 2 Series,2019,21990,Semi-Auto,2500,Petrol,145,39.2,1.5,bmw
+ 4 Series,2019,24990,Semi-Auto,1000,Petrol,145,48.7,2,bmw
+ X3,2016,18995,Semi-Auto,34274,Diesel,145,54.3,2,bmw
+ X3,2017,26692,Automatic,18673,Diesel,145,47.1,3,bmw
+ 4 Series,2019,31175,Manual,123,Petrol,145,46.3,2,bmw
+ 4 Series,2019,31356,Automatic,123,Petrol,145,48.7,2,bmw
+ 1 Series,2017,15500,Manual,53248,Diesel,145,65.7,2,bmw
+ 3 Series,2014,18000,Automatic,67455,Diesel,160,50.4,3,bmw
+ 1 Series,2016,12965,Automatic,23899,Petrol,30,58.9,1.5,bmw
+ 1 Series,2013,10965,Automatic,37808,Diesel,30,64.2,2,bmw
+ 3 Series,2019,19965,Semi-Auto,14153,Diesel,145,64.2,2,bmw
+ X1,2016,17498,Manual,19060,Diesel,125,58.9,2,bmw
+ X1,2016,17367,Manual,18361,Diesel,125,58.9,2,bmw
+ X1,2019,24790,Automatic,3414,Petrol,145,37.7,2,bmw
+ 2 Series,2019,24240,Semi-Auto,1415,Diesel,145,49.6,2,bmw
+ X3,2015,16680,Semi-Auto,70864,Diesel,150,54.3,2,bmw
+ 1 Series,2017,12390,Semi-Auto,42852,Diesel,20,72.4,1.5,bmw
+ 5 Series,2016,14890,Semi-Auto,29840,Diesel,30,65.7,2,bmw
+ 1 Series,2019,22990,Manual,5023,Diesel,145,53.3,2,bmw
+ 2 Series,2019,18260,Manual,5328,Petrol,145,44.1,1.5,bmw
+ 1 Series,2019,24990,Automatic,8458,Diesel,145,51.4,2,bmw
+ X6,2019,55990,Automatic,6222,Diesel,145,34.9,3,bmw
+ 4 Series,2019,22810,Automatic,5984,Petrol,145,48.7,2,bmw
+ 2 Series,2019,21390,Automatic,14380,Diesel,145,47.1,2,bmw
+ 2 Series,2019,19850,Automatic,10649,Diesel,145,49.6,2,bmw
+ 4 Series,2019,26820,Semi-Auto,8598,Diesel,145,60.1,2,bmw
+ 3 Series,2019,27770,Semi-Auto,4050,Diesel,145,60.1,2,bmw
+ 3 Series,2013,8480,Manual,48681,Petrol,150,47.9,1.6,bmw
+ X1,2016,17490,Manual,20516,Diesel,125,58.9,2,bmw
+ 1 Series,2017,17160,Automatic,26213,Petrol,145,47.9,2,bmw
+ 2 Series,2017,16491,Semi-Auto,22080,Petrol,145,48.7,2,bmw
+ 4 Series,2019,25910,Semi-Auto,5029,Petrol,145,48.7,2,bmw
+ X1,2019,27380,Semi-Auto,1940,Diesel,145,65.7,2,bmw
+ X6,2019,64690,Automatic,3000,Petrol,145,26.4,3,bmw
+ M2,2019,48200,Automatic,1500,Petrol,145,29.1,3,bmw
+ X6,2019,68522,Semi-Auto,11330,Diesel,145,33.2,3,bmw
+ 3 Series,2019,25560,Semi-Auto,3000,Diesel,145,62.8,2,bmw
+ 5 Series,2019,30570,Automatic,3067,Hybrid,145,49.6,2,bmw
+ X2,2019,32690,Semi-Auto,3000,Diesel,145,58.9,2,bmw
+ 3 Series,2019,27998,Semi-Auto,11658,Diesel,150,48.7,2,bmw
+ 1 Series,2017,20500,Semi-Auto,25190,Petrol,145,39.8,3,bmw
+ 1 Series,2017,21995,Semi-Auto,23000,Petrol,145,39.8,3,bmw
+ 1 Series,2017,20998,Semi-Auto,14992,Petrol,145,39.8,3,bmw
+ 3 Series,2015,16365,Semi-Auto,48812,Diesel,160,51.4,3,bmw
+ 4 Series,2019,20995,Automatic,6004,Diesel,145,65.7,2,bmw
+ X6,2013,15380,Semi-Auto,71522,Diesel,300,38.2,3,bmw
+ 3 Series,2017,14691,Semi-Auto,38326,Petrol,145,51.4,2,bmw
+ 1 Series,2014,9491,Manual,25174,Diesel,20,68.9,2,bmw
+ 3 Series,2016,10591,Manual,62674,Diesel,20,72.4,2,bmw
+ 2 Series,2018,15700,Manual,6889,Petrol,145,57.6,1.5,bmw
+ 3 Series,2016,12207,Automatic,55293,Diesel,20,74.3,2,bmw
+ 3 Series,2017,14430,Manual,26818,Petrol,145,49.6,1.5,bmw
+ 3 Series,2017,19645,Semi-Auto,27900,Diesel,150,64.2,2,bmw
+ 3 Series,2018,19765,Semi-Auto,24965,Petrol,145,48.7,2,bmw
+ 3 Series,2015,12245,Semi-Auto,27721,Diesel,30,64.2,2,bmw
+ 1 Series,2016,10950,Manual,30341,Diesel,20,72.4,1.5,bmw
+ 1 Series,2013,6491,Manual,73000,Diesel,0,74.3,1.6,bmw
+ 2 Series,2017,15991,Semi-Auto,12887,Petrol,145,55.4,1.5,bmw
+ 2 Series,2014,13342,Manual,36849,Petrol,160,44.8,2,bmw
+ 5 Series,2018,28000,Semi-Auto,25411,Diesel,145,60.1,3,bmw
+ 3 Series,2014,10100,Manual,41738,Diesel,30,62.8,2,bmw
+ X6,2020,65352,Semi-Auto,3158,Petrol,145,26.4,3,bmw
+ X2,2019,31084,Semi-Auto,3096,Petrol,145,36.2,2,bmw
+ 4 Series,2018,18210,Manual,17672,Petrol,145,46.3,2,bmw
+ 4 Series,2016,19000,Manual,10267,Petrol,200,43.5,2,bmw
+ X1,2016,17770,Semi-Auto,34290,Diesel,125,57.6,2,bmw
+ X1,2019,19980,Manual,7113,Petrol,145,51.4,1.5,bmw
+ 1 Series,2017,20750,Semi-Auto,16977,Petrol,200,39.8,3,bmw
+ 5 Series,2016,13465,Semi-Auto,71203,Diesel,125,60.1,2,bmw
+ 1 Series,2016,13998,Semi-Auto,35441,Diesel,30,65.7,2,bmw
+ 3 Series,2017,14498,Manual,24719,Diesel,150,67.3,2,bmw
+ 3 Series,2019,24998,Semi-Auto,13957,Diesel,150,52.3,2,bmw
+ X1,2016,16000,Manual,37201,Diesel,125,58.9,2,bmw
+ 3 Series,2017,17998,Semi-Auto,24253,Diesel,150,64.2,2,bmw
+ 1 Series,2015,12998,Semi-Auto,32435,Diesel,20,68.9,1.5,bmw
+ 2 Series,2015,16342,Semi-Auto,31383,Petrol,160,47.1,2,bmw
+ X1,2014,10872,Manual,50716,Diesel,160,51.4,2,bmw
+ 4 Series,2016,19642,Semi-Auto,23575,Diesel,125,60.1,2,bmw
+ 7 Series,2017,33682,Semi-Auto,6431,Diesel,145,54.3,3,bmw
+ 3 Series,2013,14612,Automatic,41114,Diesel,125,57.6,3,bmw
+ 4 Series,2015,18272,Semi-Auto,33864,Diesel,125,60.1,2,bmw
+ 2 Series,2017,19212,Automatic,13301,Diesel,145,57.7,2,bmw
+ 3 Series,2014,11520,Manual,62828,Diesel,125,61.4,2,bmw
+ 3 Series,2014,11128,Manual,67232,Diesel,125,57.6,2,bmw
+ 1 Series,2015,9681,Manual,40176,Petrol,145,50.4,1.6,bmw
+ 1 Series,2017,12290,Manual,31268,Diesel,150,72.4,1.5,bmw
+ 2 Series,2016,16322,Semi-Auto,47254,Diesel,125,61.4,2,bmw
+ 5 Series,2018,27750,Automatic,24460,Diesel,145,60.1,3,bmw
+ X4,2019,42412,Semi-Auto,3414,Diesel,145,37.2,3,bmw
+ M3,2017,37572,Semi-Auto,30573,Petrol,300,34,3,bmw
+ 3 Series,2018,20732,Semi-Auto,7856,Diesel,145,64.2,2,bmw
+ X3,2018,29022,Automatic,6716,Diesel,145,56.5,2,bmw
+ X5,2016,33522,Automatic,51536,Diesel,235,42.8,3,bmw
+ 1 Series,2019,31723,Semi-Auto,1129,Diesel,145,60.1,2,bmw
+ 5 Series,2018,28992,Automatic,19625,Diesel,145,53.3,3,bmw
+ 4 Series,2016,17782,Semi-Auto,34942,Diesel,30,65.7,2,bmw
+ 2 Series,2016,10242,Manual,51577,Petrol,30,57.6,1.5,bmw
+ X1,2017,17621,Semi-Auto,27531,Diesel,30,65.7,2,bmw
+ 1 Series,2018,14012,Manual,17143,Petrol,150,38.7,1.5,bmw
+ 5 Series,2019,27241,Semi-Auto,7657,Hybrid,150,49.6,2,bmw
+ X5,2016,31581,Automatic,7658,Diesel,205,47.1,3,bmw
+ 6 Series,2016,19916,Automatic,43525,Diesel,160,51.4,3,bmw
+ 3 Series,2019,22780,Semi-Auto,11944,Petrol,145,44.8,2,bmw
+ 8 Series,2019,88980,Semi-Auto,88,Petrol,145,24.4,4.4,bmw
+ 4 Series,2019,22446,Automatic,10164,Diesel,145,65.7,2,bmw
+ 4 Series,2019,24016,Automatic,4349,Diesel,145,60.1,2,bmw
+ 3 Series,2017,19836,Automatic,28411,Diesel,145,51.4,3,bmw
+ 2 Series,2017,15582,Semi-Auto,10556,Diesel,20,68.9,2,bmw
+ 2 Series,2016,15342,Manual,37828,Petrol,205,42.8,2,bmw
+ 2 Series,2019,26830,Semi-Auto,4789,Petrol,145,46.3,2,bmw
+ 3 Series,2019,37980,Semi-Auto,3078,Petrol,145,34.9,3,bmw
+ 4 Series,2019,22380,Semi-Auto,9846,Diesel,145,65.7,2,bmw
+ X5,2019,44980,Semi-Auto,7383,Diesel,145,37.7,3,bmw
+ 1 Series,2017,16980,Manual,24985,Diesel,145,70.6,1.5,bmw
+ 2 Series,2019,23980,Semi-Auto,8452,Diesel,145,61.4,2,bmw
+ 7 Series,2019,47980,Automatic,339,Petrol,145,34.5,3,bmw
+ 1 Series,2018,18480,Semi-Auto,17402,Petrol,145,47.9,2,bmw
+ 3 Series,2019,27280,Semi-Auto,7311,Petrol,145,42.2,2,bmw
+ X1,2019,26280,Semi-Auto,3646,Petrol,145,48.7,2,bmw
+ 2 Series,2019,18980,Manual,5500,Petrol,145,42.8,1.5,bmw
+ X3,2019,35480,Semi-Auto,9000,Diesel,145,54.3,2,bmw
+ 1 Series,2019,17250,Manual,6824,Petrol,145,53.3,1.5,bmw
+ 1 Series,2019,17250,Manual,4028,Petrol,145,53.3,1.5,bmw
+ 1 Series,2019,17250,Manual,4122,Petrol,145,53.3,1.5,bmw
+ 1 Series,2019,17250,Manual,11699,Petrol,145,53.3,1.5,bmw
+ 3 Series,2019,25780,Semi-Auto,7004,Petrol,145,45.6,2,bmw
+ 5 Series,2019,26480,Semi-Auto,5130,Diesel,145,65.7,2,bmw
+ 2 Series,2019,18980,Semi-Auto,5992,Petrol,145,50.4,2,bmw
+ 3 Series,2019,40980,Semi-Auto,6250,Diesel,145,43.5,3,bmw
+ 4 Series,2019,25780,Semi-Auto,9326,Diesel,145,65.7,2,bmw
+ 4 Series,2019,25480,Semi-Auto,8042,Diesel,145,65.7,2,bmw
+ 3 Series,2017,19480,Semi-Auto,17610,Petrol,145,48.7,2,bmw
+ X3,2019,30980,Automatic,6332,Diesel,145,54.3,2,bmw
+ 1 Series,2016,11980,Automatic,25204,Petrol,30,58.9,1.5,bmw
+ X1,2017,17980,Semi-Auto,53850,Diesel,150,57.6,2,bmw
+ 2 Series,2018,16980,Manual,19853,Diesel,150,64.2,2,bmw
+ 3 Series,2020,39950,Semi-Auto,1204,Petrol,150,33.6,3,bmw
+ 4 Series,2016,15980,Semi-Auto,66037,Diesel,30,65.7,2,bmw
+ X7,2019,74480,Automatic,7278,Diesel,145,31.4,3,bmw
+ X2,2019,28480,Semi-Auto,3282,Petrol,145,39.8,2,bmw
+ 2 Series,2019,25780,Semi-Auto,4418,Diesel,150,48.7,2,bmw
+ X1,2019,27280,Automatic,5231,Petrol,145,48.7,2,bmw
+ 3 Series,2016,18980,Semi-Auto,29902,Diesel,145,53.3,3,bmw
+ X3,2017,29980,Semi-Auto,25101,Diesel,150,47.9,3,bmw
+ X1,2020,29970,Semi-Auto,1241,Diesel,145,60.1,2,bmw
+ 1 Series,2020,28790,Semi-Auto,953,Diesel,145,51.4,2,bmw
+ 1 Series,2019,24280,Manual,1947,Petrol,145,41.5,1.5,bmw
+ 4 Series,2017,20480,Semi-Auto,26814,Diesel,145,55.4,3,bmw
+ 1 Series,2016,14880,Manual,19882,Diesel,30,65.7,2,bmw
+ 4 Series,2015,15480,Automatic,50145,Petrol,200,43.5,2,bmw
+ 4 Series,2016,22480,Automatic,25742,Diesel,145,55.4,3,bmw
+ 1 Series,2017,15280,Automatic,14709,Diesel,145,72.4,1.5,bmw
+ 4 Series,2019,28170,Semi-Auto,9647,Diesel,145,58.9,2,bmw
+ 5 Series,2017,22322,Semi-Auto,42295,Diesel,145,60.1,2,bmw
+ 1 Series,2019,21670,Semi-Auto,7065,Petrol,145,42.8,1.5,bmw
+ 1 Series,2013,11200,Semi-Auto,10239,Petrol,145,48.7,1.6,bmw
+ i3,2017,19980,Automatic,26965,Hybrid,140,470.8,0,bmw
+ X1,2017,20092,Semi-Auto,25610,Petrol,160,44.8,2,bmw
+ 2 Series,2019,20190,Manual,4648,Petrol,145,42.8,1.5,bmw
+ 3 Series,2019,32790,Automatic,3750,Diesel,145,52.3,2,bmw
+ Z4,2019,32970,Automatic,467,Petrol,145,38.7,2,bmw
+ 2 Series,2019,21205,Semi-Auto,9148,Petrol,145,50.4,1.5,bmw
+ X2,2019,29325,Semi-Auto,8859,Diesel,145,50.4,2,bmw
+ X1,2017,19832,Semi-Auto,15242,Diesel,145,57.6,2,bmw
+ X5,2017,36980,Automatic,18231,Diesel,145,42.8,3,bmw
+ X1,2015,14995,Manual,39000,Diesel,125,58.9,2,bmw
+ 3 Series,2014,9698,Semi-Auto,62121,Diesel,125,60.1,2,bmw
+ X1,2017,17998,Semi-Auto,41604,Diesel,150,55.4,2,bmw
+ 1 Series,2017,20498,Semi-Auto,29319,Petrol,200,39.8,3,bmw
+ X1,2017,22698,Automatic,3209,Petrol,160,44.8,2,bmw
+ 5 Series,2014,15498,Semi-Auto,35822,Diesel,165,51.4,3,bmw
+ X1,2017,20998,Semi-Auto,16216,Diesel,150,55.4,2,bmw
+ X2,2019,31680,Semi-Auto,103,Diesel,145,58.9,2,bmw
+ 1 Series,2019,31790,Semi-Auto,8211,Petrol,145,34.5,2,bmw
+ 1 Series,2019,26413,Manual,12262,Petrol,145,41.5,1.5,bmw
+ 5 Series,2019,32400,Semi-Auto,7111,Diesel,145,55.4,2,bmw
+ X1,2019,24000,Semi-Auto,5547,Diesel,145,47.9,2,bmw
+ 1 Series,2018,15291,Manual,16891,Petrol,150,53.3,1.5,bmw
+ X4,2017,26191,Semi-Auto,37114,Diesel,200,47.9,3,bmw
+ 3 Series,2018,17899,Semi-Auto,40500,Petrol,145,48.7,2,bmw
+ 1 Series,2016,16117,Manual,25231,Petrol,300,35.3,3,bmw
+ 3 Series,2017,19830,Semi-Auto,39664,Diesel,145,49.6,3,bmw
+ 1 Series,2016,14017,Manual,12670,Diesel,20,70.6,1.5,bmw
+ 1 Series,2017,16498,Manual,16706,Diesel,150,62.8,2,bmw
+ 3 Series,2013,10298,Manual,60211,Diesel,125,60.1,2,bmw
+ 2 Series,2018,16998,Manual,4302,Petrol,145,40.9,1.5,bmw
+ 4 Series,2018,20998,Semi-Auto,18392,Diesel,150,65.7,2,bmw
+ 1 Series,2014,13750,Semi-Auto,20000,Diesel,30,64.2,2,bmw
+ 3 Series,2016,19250,Semi-Auto,37679,Diesel,150,53.3,3,bmw
+ 3 Series,2015,18555,Semi-Auto,51416,Diesel,145,53.3,3,bmw
+ 4 Series,2020,31003,Semi-Auto,2400,Diesel,145,50.4,3,bmw
+ 4 Series,2020,27003,Semi-Auto,1816,Petrol,145,48.7,2,bmw
+ 1 Series,2014,8690,Manual,51344,Diesel,30,65.7,2,bmw
+ 2 Series,2019,21097,Semi-Auto,7947,Diesel,145,47.1,2,bmw
+ 1 Series,2019,23997,Semi-Auto,8423,Petrol,145,39.8,3,bmw
+ 7 Series,2019,49990,Semi-Auto,5364,Diesel,145,44.1,3,bmw
+ 5 Series,2019,42650,Semi-Auto,4000,Petrol,145,50.4,2,bmw
+ M5,2019,61797,Semi-Auto,4419,Petrol,145,26.9,4.4,bmw
+ X3,2019,35991,Semi-Auto,8667,Diesel,150,54.3,2,bmw
+ 1 Series,2017,21490,Semi-Auto,25954,Petrol,150,39.8,3,bmw
+ 4 Series,2015,15361,Manual,43745,Diesel,125,60.1,2,bmw
+ 3 Series,2015,12110,Manual,54905,Diesel,125,58.9,2,bmw
+ 3 Series,2016,12180,Manual,56763,Diesel,20,68.9,2,bmw
+ X1,2013,9527,Semi-Auto,60973,Diesel,145,56.5,2,bmw
+ 1 Series,2017,19990,Automatic,27108,Petrol,145,39.8,3,bmw
+ 3 Series,2014,11491,Manual,64021,Diesel,125,57.6,2,bmw
+ 5 Series,2017,27399,Semi-Auto,23607,Diesel,145,51.4,3,bmw
+ 5 Series,2016,17980,Semi-Auto,32205,Diesel,30,62.8,2,bmw
+ X1,2020,25480,Semi-Auto,24,Diesel,145,60.1,2,bmw
+ 2 Series,2020,20980,Semi-Auto,9,Petrol,145,50.4,1.5,bmw
+ 2 Series,2020,20980,Semi-Auto,12,Petrol,145,50.4,1.5,bmw
+ 1 Series,2019,21980,Manual,821,Diesel,145,72.4,1.5,bmw
+ 6 Series,2020,33490,Semi-Auto,101,Petrol,145,42.8,2,bmw
+ 3 Series,2020,26980,Semi-Auto,101,Diesel,145,62.8,2,bmw
+ 3 Series,2019,22480,Semi-Auto,6191,Diesel,145,55.4,2,bmw
+ 1 Series,2019,20980,Manual,8617,Petrol,145,44.1,1.5,bmw
+ 1 Series,2019,17980,Semi-Auto,8211,Diesel,145,74.3,2,bmw
+ Z4,2019,31990,Semi-Auto,9950,Petrol,145,38.7,2,bmw
+ X2,2020,28993,Semi-Auto,101,Diesel,145,61.4,2,bmw
+ M4,2020,49623,Semi-Auto,2024,Petrol,145,34,3,bmw
+ X1,2020,27493,Manual,3609,Diesel,145,39.2,2,bmw
+ 4 Series,2019,28000,Semi-Auto,6451,Diesel,145,58.9,2,bmw
+ M4,2019,44500,Semi-Auto,5644,Petrol,145,34,3,bmw
+ 2 Series,2019,19990,Manual,6361,Diesel,145,51.4,2,bmw
+ 3 Series,2015,14391,Semi-Auto,56262,Diesel,30,62.8,2,bmw
+ 5 Series,2018,23891,Semi-Auto,23652,Diesel,145,48.7,2,bmw
+ X3,2019,30990,Semi-Auto,20423,Petrol,145,30.4,2,bmw
+ X2,2019,31790,Semi-Auto,4169,Petrol,145,34,2,bmw
+ X3,2020,36853,Semi-Auto,2479,Diesel,145,54.3,2,bmw
+ Z4,2020,34993,Semi-Auto,3100,Petrol,145,38.7,2,bmw
+ 5 Series,2020,35493,Semi-Auto,5658,Petrol,145,50.4,2,bmw
+ 3 Series,2017,15890,Manual,34588,Diesel,145,64.2,2,bmw
+ 2 Series,2018,20990,Semi-Auto,13268,Petrol,145,47.9,2,bmw
+ 1 Series,2019,18990,Semi-Auto,4539,Diesel,145,70.6,2,bmw
+ 3 Series,2019,31990,Semi-Auto,4893,Diesel,145,52.3,2,bmw
+ X4,2016,25041,Semi-Auto,28480,Diesel,200,47.1,3,bmw
+ 1 Series,2016,15690,Semi-Auto,26386,Diesel,20,67.3,2,bmw
+ X1,2017,21050,Semi-Auto,18099,Diesel,145,57.6,2,bmw
+ 1 Series,2017,14066,Semi-Auto,43260,Petrol,145,55.5,1.5,bmw
+ 3 Series,2016,19581,Semi-Auto,26949,Diesel,160,51.4,3,bmw
+ 3 Series,2015,16237,Semi-Auto,37466,Diesel,145,56.5,3,bmw
+ 1 Series,2017,16995,Automatic,19654,Petrol,145,54.3,1.5,bmw
+ 4 Series,2019,24491,Semi-Auto,6462,Diesel,150,58.9,2,bmw
+ 2 Series,2017,16191,Semi-Auto,23295,Diesel,20,68.9,2,bmw
+ X1,2016,19497,Semi-Auto,29959,Diesel,145,55.4,2,bmw
+ X1,2019,24500,Semi-Auto,8410,Petrol,145,47.9,2,bmw
+ 5 Series,2019,28991,Semi-Auto,4636,Petrol,145,50.4,2,bmw
+ X2,2020,32403,Semi-Auto,2580,Petrol,145,39.8,2,bmw
+ X7,2019,72430,Semi-Auto,6391,Diesel,145,33.6,3,bmw
+ 4 Series,2014,13591,Manual,73417,Diesel,125,57.6,2,bmw
+ 1 Series,2017,17490,Semi-Auto,10571,Diesel,30,65.7,2,bmw
+ 3 Series,2017,16490,Semi-Auto,30835,Diesel,145,70.6,2,bmw
+ 4 Series,2015,16678,Semi-Auto,37041,Diesel,125,57.6,2,bmw
+ 1 Series,2017,19990,Automatic,26841,Petrol,145,39.8,3,bmw
+ 1 Series,2018,17390,Semi-Auto,11690,Diesel,145,45.6,2,bmw
+ 4 Series,2016,22991,Semi-Auto,25220,Diesel,160,49.6,3,bmw
+ X2,2018,24297,Semi-Auto,13325,Diesel,145,58.9,2,bmw
+ X3,2016,24390,Semi-Auto,45646,Diesel,200,47.1,3,bmw
+ 4 Series,2017,20217,Manual,31959,Petrol,145,43.5,2,bmw
+ 2 Series,2019,21980,Automatic,5913,Hybrid,135,148.7,1.5,bmw
+ X1,2019,26480,Semi-Auto,9027,Diesel,145,50.4,2,bmw
+ 2 Series,2019,25780,Semi-Auto,2859,Diesel,145,48.7,2,bmw
+ X5,2019,49980,Semi-Auto,5041,Diesel,145,37.7,3,bmw
+ 1 Series,2018,16980,Manual,20100,Petrol,150,37.2,1.5,bmw
+ 1 Series,2019,26980,Automatic,1250,Petrol,145,40.4,1.5,bmw
+ X3,2014,19295,Semi-Auto,18458,Diesel,145,54.3,2,bmw
+ 5 Series,2015,14160,Automatic,41075,Diesel,30,62.8,2,bmw
+ 4 Series,2015,13750,Manual,34457,Petrol,160,44.8,2,bmw
+ 1 Series,2015,14391,Semi-Auto,42770,Diesel,125,61.4,2,bmw
+ X3,2015,19540,Semi-Auto,39370,Diesel,145,54.3,2,bmw
+ 3 Series,2015,12217,Manual,58943,Diesel,125,61.4,2,bmw
+ 3 Series,2016,19400,Semi-Auto,19060,Diesel,145,53.3,3,bmw
+ 3 Series,2018,19357,Semi-Auto,15893,Diesel,145,64.2,2,bmw
+ 1 Series,2019,16980,Manual,4905,Petrol,145,53.3,1.5,bmw
+ 3 Series,2019,26480,Semi-Auto,5500,Petrol,145,42.2,2,bmw
+ 4 Series,2019,24780,Semi-Auto,6251,Petrol,145,48.7,2,bmw
+ 3 Series,2019,27780,Automatic,4586,Diesel,145,52.3,2,bmw
+ X1,2019,25280,Semi-Auto,6153,Petrol,145,35.3,2,bmw
+ 2 Series,2019,25980,Semi-Auto,5072,Diesel,145,48.7,2,bmw
+ 4 Series,2016,21280,Semi-Auto,16635,Diesel,160,50.4,3,bmw
+ 3 Series,2018,22480,Semi-Auto,18620,Diesel,145,62.8,2,bmw
+ X1,2018,22780,Semi-Auto,11520,Petrol,145,37.7,2,bmw
+ 5 Series,2017,18980,Semi-Auto,43169,Petrol,145,48.7,2,bmw
+ 3 Series,2019,25780,Semi-Auto,7254,Petrol,150,42.2,2,bmw
+ 1 Series,2018,15980,Manual,19093,Diesel,150,50.4,2,bmw
+ 3 Series,2019,33950,Semi-Auto,5039,Diesel,150,52.3,2,bmw
+ X7,2020,71980,Semi-Auto,8695,Diesel,150,31.4,3,bmw
+ 2 Series,2019,20450,Automatic,6269,Petrol,145,50.4,2,bmw
+ 8 Series,2019,55980,Semi-Auto,3489,Diesel,145,39.8,3,bmw
+ 1 Series,2017,16990,Manual,32000,Diesel,30,62.8,2,bmw
+ 3 Series,2018,18980,Semi-Auto,19408,Diesel,150,65.7,2,bmw
+ 1 Series,2016,12609,Manual,22991,Diesel,20,72.4,1.5,bmw
+ 1 Series,2017,17894,Semi-Auto,14684,Petrol,145,54.3,1.5,bmw
+ 4 Series,2015,17310,Semi-Auto,31911,Diesel,125,57.6,2,bmw
+ 1 Series,2017,18890,Semi-Auto,21744,Diesel,150,65.7,2,bmw
+ 3 Series,2019,25940,Semi-Auto,8646,Diesel,150,53.3,2,bmw
+ 1 Series,2019,20440,Semi-Auto,3567,Petrol,150,47.9,2,bmw
+ 1 Series,2019,18440,Semi-Auto,3605,Diesel,150,47.9,1.5,bmw
+ 3 Series,2019,19750,Semi-Auto,5888,Petrol,150,51.4,1.5,bmw
+ 3 Series,2019,25940,Semi-Auto,7779,Diesel,150,53.3,2,bmw
+ 2 Series,2019,21450,Semi-Auto,3803,Petrol,145,39.2,1.5,bmw
+ X2,2019,31970,Automatic,3740,Petrol,145,34,2,bmw
+ 3 Series,2019,24997,Semi-Auto,6429,Diesel,145,64.2,2,bmw
+ 2 Series,2020,25603,Semi-Auto,2880,Petrol,145,50.4,1.5,bmw
+ 2 Series,2020,26883,Semi-Auto,101,Petrol,145,40.9,1.5,bmw
+ 3 Series,2020,36693,Semi-Auto,2725,Petrol,145,40.4,2,bmw
+ 4 Series,2016,21104,Semi-Auto,36741,Petrol,200,41.5,3,bmw
+ M5,2019,58991,Semi-Auto,16529,Petrol,145,26.9,4.4,bmw
+ 3 Series,2019,23480,Semi-Auto,4611,Diesel,150,65.7,2,bmw
+ 8 Series,2019,51980,Semi-Auto,5529,Diesel,150,40.4,3,bmw
+ X3,2019,32480,Semi-Auto,5495,Diesel,145,54.3,2,bmw
+ 2 Series,2019,21850,Automatic,4389,Petrol,145,40.9,1.5,bmw
+ 1 Series,2019,19980,Manual,2557,Petrol,145,44.1,1.5,bmw
+ 3 Series,2019,28940,Automatic,1550,Petrol,145,42.2,2,bmw
+ 2 Series,2019,22480,Automatic,105,Petrol,145,47.9,2,bmw
+ 3 Series,2017,19980,Semi-Auto,10154,Diesel,145,56.5,3,bmw
+ i8,2019,67940,Automatic,1110,Hybrid,135,141.2,1.5,bmw
+ 2 Series,2018,18980,Manual,12769,Petrol,145,52.3,1.5,bmw
+ X1,2019,26450,Semi-Auto,7835,Diesel,150,60.1,2,bmw
+ 2 Series,2019,22480,Semi-Auto,5869,Diesel,150,51.4,2,bmw
+ 1 Series,2019,17780,Manual,7287,Diesel,150,72.4,1.5,bmw
+ 5 Series,2019,26380,Semi-Auto,8257,Petrol,150,50.4,2,bmw
+ X3,2015,19795,Semi-Auto,51451,Diesel,200,47.1,3,bmw
+ 5 Series,2017,21720,Automatic,26946,Diesel,145,65.7,2,bmw
+ 3 Series,2013,7550,Manual,78650,Petrol,125,53.3,1.6,bmw
+ 3 Series,2016,19367,Automatic,25666,Diesel,160,51.4,3,bmw
+ X1,2016,18990,Automatic,18604,Diesel,145,55.4,2,bmw
+ 1 Series,2014,10970,Automatic,26423,Diesel,30,64.2,2,bmw
+ 4 Series,2018,21470,Automatic,40553,Petrol,145,41.5,3,bmw
+ 5 Series,2020,33980,Semi-Auto,1500,Hybrid,135,156.9,2,bmw
+ 4 Series,2016,19880,Semi-Auto,34171,Diesel,145,55.4,3,bmw
+ 4 Series,2018,21064,Semi-Auto,19447,Diesel,145,65.7,2,bmw
+ 3 Series,2016,15980,Semi-Auto,16000,Diesel,30,67.3,2,bmw
+ 2 Series,2020,30980,Semi-Auto,1500,Petrol,145,42.2,1.5,bmw
+ 2 Series,2019,22980,Automatic,2869,Diesel,145,49.6,2,bmw
+ X1,2019,27980,Automatic,105,Petrol,145,40.9,1.5,bmw
+ 1 Series,2019,23440,Manual,4729,Petrol,145,41.5,1.5,bmw
+ 3 Series,2019,31980,Automatic,4869,Diesel,145,50.4,2,bmw
+ 5 Series,2019,39480,Automatic,4859,Petrol,145,29.1,3,bmw
+ 1 Series,2020,23980,Semi-Auto,1500,Petrol,145,40.4,1.5,bmw
+ 1 Series,2020,30440,Semi-Auto,1500,Petrol,145,34.5,2,bmw
+ 1 Series,2020,30440,Semi-Auto,1500,Petrol,145,34.5,2,bmw
+ 4 Series,2018,22470,Semi-Auto,1998,Diesel,145,60.1,2,bmw
+ 5 Series,2017,22980,Automatic,21687,Diesel,145,53.3,3,bmw
+ 4 Series,2018,20980,Semi-Auto,11403,Petrol,145,48.7,2,bmw
+ 4 Series,2016,18860,Semi-Auto,15422,Diesel,30,65.7,2,bmw
+ 3 Series,2016,18656,Semi-Auto,27621,Diesel,145,56.5,3,bmw
+ 3 Series,2016,20584,Semi-Auto,36137,Diesel,145,53.3,3,bmw
+ 1 Series,2015,11180,Manual,43424,Diesel,20,72.4,1.5,bmw
+ 3 Series,2020,34993,Semi-Auto,6250,Diesel,145,47.9,3,bmw
+ 5 Series,2015,15995,Semi-Auto,31309,Diesel,30,62.8,2,bmw
+ 4 Series,2016,22431,Semi-Auto,31663,Diesel,160,51.4,3,bmw
+ X1,2016,19480,Semi-Auto,19829,Diesel,125,57.6,2,bmw
+ 3 Series,2019,25780,Semi-Auto,9354,Petrol,145,45.6,2,bmw
+ 5 Series,2019,26380,Semi-Auto,7609,Diesel,145,65.7,2,bmw
+ X5,2019,56980,Semi-Auto,12173,Diesel,145,33.6,3,bmw
+ 1 Series,2018,22761,Semi-Auto,24866,Petrol,150,32.5,3,bmw
+ X5,2019,56980,Semi-Auto,9029,Diesel,145,33.6,3,bmw
+ 2 Series,2018,16780,Semi-Auto,21204,Petrol,145,40.9,1.5,bmw
+ 4 Series,2019,26990,Semi-Auto,4278,Diesel,150,52.3,3,bmw
+ X1,2019,25990,Semi-Auto,8989,Diesel,150,60.1,2,bmw
+ 2 Series,2019,24490,Manual,8615,Diesel,150,60.1,2,bmw
+ X4,2019,36990,Semi-Auto,8454,Diesel,150,42.8,2,bmw
+ M5,2019,63980,Semi-Auto,5000,Petrol,150,26.9,4.4,bmw
+ 2 Series,2017,21000,Semi-Auto,25435,Petrol,200,39.8,3,bmw
+ 3 Series,2016,16886,Automatic,24081,Diesel,145,54.3,3,bmw
+ 1 Series,2016,18866,Automatic,20581,Petrol,200,39.8,3,bmw
+ X4,2019,38182,Semi-Auto,2316,Diesel,145,42.8,2,bmw
+ 3 Series,2018,21512,Automatic,21045,Diesel,145,62.8,2,bmw
+ M4,2016,34932,Semi-Auto,23765,Petrol,300,34,3,bmw
+ 1 Series,2014,12222,Semi-Auto,11463,Petrol,125,50.4,1.6,bmw
+ 3 Series,2017,15652,Semi-Auto,68299,Diesel,150,62.8,2,bmw
+ 5 Series,2018,22601,Semi-Auto,50628,Diesel,150,60.1,2,bmw
+ 3 Series,2015,13990,Manual,30441,Diesel,30,64.2,2,bmw
+ 4 Series,2019,32990,Semi-Auto,2403,Diesel,145,60.1,2,bmw
+ X1,2017,17370,Manual,29575,Diesel,145,58.9,2,bmw
+ X4,2015,18390,Manual,53197,Diesel,160,52.3,2,bmw
+ 3 Series,2015,11560,Automatic,60803,Diesel,30,67.3,2,bmw
+ 3 Series,2018,19990,Automatic,23494,Diesel,145,57.6,2,bmw
+ 3 Series,2018,21232,Semi-Auto,16219,Diesel,145,64.2,2,bmw
+ X1,2019,26190,Semi-Auto,7137,Diesel,145,65.7,2,bmw
+ X3,2015,18192,Manual,33269,Diesel,160,52.3,2,bmw
+ 7 Series,2017,30972,Semi-Auto,15405,Diesel,145,54.3,3,bmw
+ X2,2019,25980,Semi-Auto,6521,Petrol,145,39.2,2,bmw
+ X5,2016,21986,Automatic,54425,Diesel,200,47.9,3,bmw
+ X4,2019,41376,Automatic,9095,Diesel,145,37.2,3,bmw
+ X7,2019,69146,Automatic,2567,Petrol,145,24.8,3,bmw
+ X3,2019,42836,Semi-Auto,6881,Diesel,145,36.7,3,bmw
+ X4,2019,35694,Semi-Auto,4832,Diesel,145,42.8,2,bmw
+ X1,2017,22052,Semi-Auto,13217,Petrol,145,44.8,2,bmw
+ 4 Series,2017,19961,Semi-Auto,22100,Diesel,150,65.7,2,bmw
+ 4 Series,2019,26592,Semi-Auto,7038,Diesel,150,52.3,3,bmw
+ X5,2019,49991,Semi-Auto,6927,Diesel,150,37.7,3,bmw
+ 1 Series,2015,13111,Manual,23320,Diesel,20,70.6,2,bmw
+ 2 Series,2016,21211,Semi-Auto,26182,Petrol,260,37.2,3,bmw
+ 3 Series,2017,19702,Semi-Auto,27225,Diesel,30,62.8,2,bmw
+ 5 Series,2017,33122,Semi-Auto,11817,Diesel,145,51.4,3,bmw
+ X3,2017,28562,Semi-Auto,14557,Diesel,145,47.9,3,bmw
+ X6,2019,59990,Semi-Auto,2137,Diesel,145,34.9,3,bmw
+ X2,2019,29990,Semi-Auto,4137,Petrol,145,39.2,2,bmw
+ 2 Series,2019,25490,Automatic,3339,Diesel,145,49.6,2,bmw
+ 3 Series,2016,18212,Semi-Auto,9020,Diesel,30,65.7,2,bmw
+ 3 Series,2015,16276,Automatic,31238,Diesel,145,55.4,2,bmw
+ X2,2020,34990,Automatic,2137,Petrol,145,34,2,bmw
+ 5 Series,2020,42990,Semi-Auto,2137,Diesel,145,60.1,3,bmw
+ X1,2016,19682,Semi-Auto,41455,Diesel,125,57.6,2,bmw
+ X3,2020,54990,Semi-Auto,2137,Hybrid,135,5.5,2,bmw
+ 3 Series,2013,8492,Manual,73428,Diesel,20,68.9,2,bmw
+ 5 Series,2019,37540,Automatic,4562,Diesel,145,60.1,3,bmw
+ X2,2019,29970,Automatic,3760,Petrol,145,36.2,2,bmw
+ 1 Series,2019,29680,Automatic,8388,Diesel,145,48.7,2,bmw
+ X2,2019,31980,Automatic,4804,Petrol,145,34,2,bmw
+ 5 Series,2019,29140,Semi-Auto,1499,Petrol,145,47.9,2,bmw
+ 4 Series,2019,33230,Semi-Auto,6427,Petrol,145,44.8,2,bmw
+ 2 Series,2019,24110,Semi-Auto,4348,Diesel,145,49.6,2,bmw
+ 3 Series,2019,32550,Automatic,10984,Diesel,145,49.6,2,bmw
+ 3 Series,2017,19082,Semi-Auto,31144,Diesel,145,62.8,2,bmw
+ 2 Series,2019,20896,Automatic,15462,Diesel,145,67.3,2,bmw
+ X7,2019,62990,Semi-Auto,2137,Diesel,145,33.6,3,bmw
+ 1 Series,2019,18840,Semi-Auto,10000,Petrol,145,54.3,1.5,bmw
+ X5,2019,46440,Semi-Auto,1438,Diesel,145,37.7,3,bmw
+ 3 Series,2019,25940,Semi-Auto,7821,Diesel,145,53.3,2,bmw
+ X6,2020,52990,Semi-Auto,3200,Diesel,145,34.9,3,bmw
+ 5 Series,2019,26980,Automatic,105,Petrol,145,50.4,2,bmw
+ 3 Series,2019,37940,Semi-Auto,1581,Petrol,145,34.9,3,bmw
+ X2,2020,33940,Automatic,2182,Petrol,145,34,2,bmw
+ 2 Series,2019,20480,Automatic,8719,Diesel,145,52.3,2,bmw
+ 3 Series,2019,26998,Semi-Auto,12327,Diesel,145,48.7,2,bmw
+ 5 Series,2018,23998,Semi-Auto,31649,Diesel,145,45.6,2,bmw
+ 3 Series,2018,15901,Manual,13759,Petrol,150,52.3,1.5,bmw
+ X5,2017,26822,Automatic,25288,Diesel,145,50.4,2,bmw
+ X1,2017,19912,Semi-Auto,25917,Diesel,125,57.6,2,bmw
+ 1 Series,2019,21116,Semi-Auto,6742,Diesel,145,65.7,2,bmw
+ X1,2014,12702,Automatic,28375,Diesel,160,52.3,2,bmw
+ X3,2014,15112,Semi-Auto,69382,Diesel,145,54.3,2,bmw
+ X4,2019,35109,Semi-Auto,509,Diesel,145,42.8,2,bmw
+ X5,2016,28172,Automatic,69798,Diesel,200,47.1,3,bmw
+ X1,2016,19391,Semi-Auto,20761,Diesel,125,60.1,2,bmw
+ 2 Series,2017,16172,Manual,13357,Diesel,20,74.3,1.5,bmw
+ 2 Series,2020,23990,Semi-Auto,10,Petrol,150,39.2,1.5,bmw
+ X2,2020,24490,Semi-Auto,1,Diesel,145,52.3,2,bmw
+ 1 Series,2019,18498,Manual,10624,Diesel,145,65.7,2,bmw
+ 3 Series,2019,16698,Manual,12824,Diesel,150,67.3,2,bmw
+ X3,2018,34990,Semi-Auto,16202,Petrol,145,34.5,3,bmw
+ 3 Series,2019,28980,Semi-Auto,5441,Petrol,145,41.5,2,bmw
+ 3 Series,2019,30690,Automatic,4404,Diesel,145,50.4,2,bmw
+ 5 Series,2018,22912,Semi-Auto,16530,Diesel,145,68.9,2,bmw
+ 1 Series,2018,23052,Semi-Auto,19959,Petrol,145,39.8,3,bmw
+ 4 Series,2019,29540,Semi-Auto,14137,Diesel,145,49.6,3,bmw
+ 3 Series,2019,36740,Automatic,4137,Petrol,145,39.8,2,bmw
+ X1,2016,19752,Semi-Auto,18326,Diesel,125,57.6,2,bmw
+ X5,2019,54550,Automatic,8143,Diesel,145,37.7,3,bmw
+ 1 Series,2019,19798,Semi-Auto,16406,Diesel,150,67.3,2,bmw
+ 3 Series,2019,22998,Semi-Auto,20175,Diesel,145,60.1,2,bmw
+ 5 Series,2014,15995,Semi-Auto,28500,Diesel,160,51.4,3,bmw
+ X1,2015,16250,Semi-Auto,46216,Diesel,125,57.6,2,bmw
+ 4 Series,2016,20681,Semi-Auto,12531,Petrol,145,48.7,2,bmw
+ 2 Series,2017,21862,Semi-Auto,29150,Petrol,200,39.8,3,bmw
+ 1 Series,2017,19761,Semi-Auto,39681,Petrol,200,39.8,3,bmw
+ X1,2016,19572,Semi-Auto,32603,Diesel,125,60.1,2,bmw
+ X2,2018,32012,Semi-Auto,12652,Diesel,145,58.9,2,bmw
+ 3 Series,2017,17701,Semi-Auto,51983,Diesel,145,62.8,2,bmw
+ 4 Series,2015,15331,Manual,21324,Petrol,200,39.8,2,bmw
+ X5,2016,41211,Semi-Auto,46180,Petrol,570,25.4,4.4,bmw
+ X1,2016,18761,Semi-Auto,16755,Diesel,145,55.4,2,bmw
+ X5,2016,27852,Automatic,57501,Hybrid,0,85.6,2,bmw
+ 1 Series,2019,14498,Manual,15598,Diesel,150,72.4,1.5,bmw
+ 1 Series,2014,8310,Manual,80664,Diesel,30,64.2,2,bmw
+ 1 Series,2017,15490,Manual,25763,Petrol,145,46.3,2,bmw
+ 3 Series,2014,11180,Automatic,60015,Diesel,30,62.8,2,bmw
+ X3,2015,19370,Semi-Auto,41312,Diesel,145,54.3,2,bmw
+ X1,2016,19158,Automatic,13090,Petrol,160,44.8,2,bmw
+ X5,2015,24250,Automatic,42966,Diesel,200,47.1,3,bmw
+ X5,2016,31990,Automatic,47814,Diesel,240,42.8,3,bmw
+ 1 Series,2019,18499,Semi-Auto,748,Diesel,150,70.6,2,bmw
+ 3 Series,2016,17980,Semi-Auto,33475,Diesel,30,64.2,2,bmw
+ X2,2020,26780,Semi-Auto,1500,Diesel,145,61.4,2,bmw
+ 2 Series,2019,18880,Manual,6225,Petrol,145,52.3,1.5,bmw
+ X3,2019,31780,Semi-Auto,7281,Diesel,145,54.3,2,bmw
+ 1 Series,2019,17980,Manual,8159,Diesel,145,70.6,1.5,bmw
+ 3 Series,2019,27440,Semi-Auto,4376,Petrol,145,42.2,2,bmw
+ 5 Series,2019,26850,Semi-Auto,7079,Diesel,145,65.7,2,bmw
+ 2 Series,2019,18950,Manual,6311,Petrol,145,42.8,1.5,bmw
+ 3 Series,2019,23980,Semi-Auto,1489,Petrol,145,47.9,2,bmw
+ 3 Series,2019,24450,Semi-Auto,9522,Diesel,145,62.8,2,bmw
+ 4 Series,2017,19000,Semi-Auto,26289,Petrol,145,48.7,2,bmw
+ 1 Series,2017,18390,Automatic,4237,Petrol,145,54.3,1.5,bmw
+ 3 Series,2016,17998,Semi-Auto,23106,Hybrid,0,134.5,2,bmw
+ X2,2020,29990,Semi-Auto,5,Petrol,145,42.8,1.5,bmw
+ M4,2020,45990,Semi-Auto,6,Petrol,145,34,3,bmw
+ X3,2015,19990,Semi-Auto,53700,Diesel,145,54.3,2,bmw
+ 2 Series,2018,31990,Semi-Auto,99,Petrol,145,38.2,3,bmw
+ X1,2019,23980,Manual,2953,Petrol,145,51.4,1.5,bmw
